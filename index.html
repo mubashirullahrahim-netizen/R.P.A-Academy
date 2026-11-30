@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rahim Online Professional Academy — Special Speaking Class Exam</title>
+<style>
+  :root {
+    --bg-dark: #0B0D17;
+    --card-bg: #15192B;
+    --card-border: #252B45;
+    --accent-blue: #3B82F6;
+    --accent-purple: #8B5CF6;
+    --accent-green: #10B981;
+    --accent-red: #EF4444;
+    --accent-amber: #F59E0B;
+    --text-main: #F8FAFC;
+    --text-muted: #94A3B8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+  body { background: var(--bg-dark); color: var(--text-main); line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
+
+  /* Header */
+  header {
+    background: linear-gradient(90deg, #111526 0%, #1D1636 100%);
+    border-bottom: 2px solid var(--accent-purple);
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .brand h1 { font-size: 1.2rem; font-weight: 700; color: #fff; letter-spacing: 0.3px; }
+  .brand span { font-size: 0.85rem; color: #C4B5FD; font-weight: 500; }
+  .header-right { display: flex; align-items: center; gap: 12px; }
+  .timer-badge {
+    background: rgba(245, 158, 11, 0.15);
+    border: 1px solid var(--accent-amber);
+    color: #FCD34D;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: none;
+  }
+  .btn-trainer {
+    background: rgba(139, 92, 246, 0.18);
+    border: 1px solid var(--accent-purple);
+    color: #DDD6FE;
+    padding: 7px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: 0.2s;
+  }
+  .btn-trainer:hover { background: var(--accent-purple); color: #fff; }
+
+  /* Container */
+  main { flex: 1; max-width: 900px; width: 100%; margin: 28px auto; padding: 0 18px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 14px;
+    padding: 26px;
+    margin-bottom: 22px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+  }
+  .card h2 { font-size: 1.4rem; margin-bottom: 8px; color: #fff; }
+  .subtitle { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px; }
+
+  /* Form Inputs */
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
+  @media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
+  label { display: block; font-size: 0.88rem; font-weight: 600; color: #CBD5E1; margin-bottom: 6px; }
+  input[type="text"], input[type="tel"], input[type="password"], textarea {
+    width: 100%;
+    background: #0D101D;
+    border: 1px solid #334155;
+    color: #fff;
+    padding: 12px 14px;
+    border-radius: 9px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.2s;
+  }
+  input:focus, textarea:focus { border-color: var(--accent-blue); box-shadow: 0 0 0 3px rgba(59,130,246,0.2); }
+
+  /* Mic Check Box */
+  .mic-box {
+    background: #0F1322;
+    border: 1px dashed #475569;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 20px;
+  }
+  .mic-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+  .mic-status { font-size: 0.88rem; font-weight: 600; padding: 4px 10px; border-radius: 6px; background: #1E293B; color: #94A3B8; }
+  .mic-status.ok { background: rgba(16,185,129,0.18); color: #34D399; }
+  .mic-status.err { background: rgba(239,68,68,0.18); color: #F87171; }
+  .meter-wrap { height: 10px; background: #1E293B; border-radius: 6px; overflow: hidden; margin: 12px 0; }
+  .meter-bar { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent-blue), var(--accent-green)); transition: width 0.08s; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 12px 22px; border-radius: 9px; font-weight: 600; font-size: 0.96rem;
+    border: none; cursor: pointer; transition: 0.2s; text-decoration: none;
+  }
+  .btn-primary { background: linear-gradient(90deg, var(--accent-blue), var(--accent-purple)); color: #fff; }
+  .btn-primary:hover:not(:disabled) { opacity: 0.92; transform: translateY(-1px); }
+  .btn-primary:disabled { opacity: 0.4; cursor: not-allowed; }
+  .btn-secondary { background: #1E293B; color: #E2E8F0; border: 1px solid #334155; }
+  .btn-secondary:hover { background: #273549; }
+  .btn-record { background: var(--accent-red); color: #fff; padding: 9px 16px; font-size: 0.88rem; }
+  .btn-stop { background: #F59E0B; color: #000; padding: 9px 16px; font-size: 0.88rem; }
+  .btn-whatsapp { background: #25D366; color: #052E16; font-weight: 700; }
+
+  /* Questions */
+  .section-banner {
+    background: linear-gradient(90deg, rgba(59,130,246,0.18), rgba(139,92,246,0.18));
+    border-left: 4px solid var(--accent-purple);
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin: 28px 0 18px;
+  }
+  .section-banner h3 { font-size: 1.15rem; color: #fff; }
+  .section-banner p { font-size: 0.88rem; color: #CBD5E1; }
+
+  .q-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+  .q-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+  .q-num {
+    background: rgba(59,130,246,0.2);
+    color: #93C5FD;
+    font-weight: 700;
+    font-size: 0.82rem;
+    padding: 3px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+  .q-text { font-size: 1.03rem; font-weight: 600; color: #F1F5F9; flex: 1; }
+  .options { display: grid; gap: 9px; }
+  .opt-label {
+    display: flex; align-items: center; gap: 10px;
+    background: #0E1220; border: 1px solid #262E4A;
+    padding: 11px 14px; border-radius: 8px; cursor: pointer; transition: 0.15s;
+    font-weight: 400; margin: 0;
+  }
+  .opt-label:hover { border-color: var(--accent-blue); background: #13192E; }
+  .opt-label input { accent-color: var(--accent-purple); width: 17px; height: 17px; }
+
+  /* Speaking Controls */
+  .rec-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+  .rec-dot { width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block; animation: blink 1s infinite; }
+  @keyframes blink { 50% { opacity: 0.2; } }
+  audio { height: 36px; max-width: 260px; }
+
+  /* Progress Sticky Bar */
+  .progress-wrap {
+    background: #111526; border: 1px solid var(--card-border);
+    padding: 12px 18px; border-radius: 10px; margin-bottom: 20px;
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+  }
+
+  /* Results & Review */
+  .score-box {
+    text-align: center;
+    background: linear-gradient(135deg, #171C33 0%, #231942 100%);
+    border: 1px solid var(--accent-purple);
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 22px;
+  }
+  .score-big { font-size: 2.8rem; font-weight: 800; color: #34D399; }
+  .review-item { padding: 12px; border-radius: 8px; margin-bottom: 10px; background: #0E1220; border-left: 4px solid #475569; }
+  .review-item.correct { border-left-color: var(--accent-green); }
+  .review-item.wrong { border-left-color: var(--accent-red); }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.78);
+    display: none; align-items: center; justify-content: center; padding: 16px; z-index: 200;
+  }
+  .modal-box { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 14px; max-width: 420px; width: 100%; padding: 24px; }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 18px;
+    border-top: 1px solid var(--card-border);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    background: #090B14;
+  }
+  footer strong { color: #DDD6FE; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <h1>Rahim Online Professional Academy</h1>
+    <span>Online Special Speaking Class — Final Assessment (100 Marks)</span>
+  </div>
+  <div class="header-right">
+    <div id="timerDisplay" class="timer-badge">60:00</div>
+    <button class="btn-trainer" onclick="openTrainerLogin()">Trainer Mode</button>
+  </div>
+</header>
+
+<main>
+  <!-- VIEW 1: START & MIC CHECK -->
+  <section id="startView" class="card">
+    <h2>Welcome to Your Online Speaking Exam</h2>
+    <p class="subtitle">Please enter your full name and WhatsApp phone number, then test your microphone to begin.</p>
+
+    <div class="form-grid">
+      <div>
+        <label for="studentName">Student Full Name *</label>
+        <input type="text" id="studentName" placeholder="e.g., Ahmadullah Stanikzai" oninput="validateStart()">
+      </div>
+      <div>
+        <label for="studentPhone">WhatsApp / Phone Number *</label>
+        <input type="tel" id="studentPhone" placeholder="e.g., 078XXXXXXX" oninput="validateStart()">
+      </div>
+    </div>
+
+    <div class="mic-box">
+      <div class="mic-header">
+        <strong>Step 2: Microphone Check (Required for Questions 36–50)</strong>
+        <span id="micStatus" class="mic-status">Not Checked Yet</span>
+      </div>
+      <p style="font-size:0.88rem; color:#94A3B8; margin-bottom:12px;">
+        Click <strong>Check Microphone</strong>, allow browser permission, and say <em>"Hello, my name is..."</em> for 3 seconds to test your voice.
+      </p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+        <button type="button" id="btnTestMic" class="btn btn-secondary" onclick="runMicTest()">Check Microphone</button>
+        <audio id="testPlayback" controls class="hidden"></audio>
+      </div>
+      <div class="meter-wrap"><div id="micMeter" class="meter-bar"></div></div>
+      <label style="display:flex; align-items:center; gap:8px; margin-top:10px; font-weight:400; font-size:0.86rem; color:#94A3B8; cursor:pointer;">
+        <input type="checkbox" id="noMicFallback" onchange="validateStart()">
+        My device does not have a working microphone (I will type my speaking answers instead).
+      </label>
+    </div>
+
+    <div style="background:#0F1322; padding:14px 16px; border-radius:10px; margin-bottom:20px; font-size:0.9rem; color:#CBD5E1;">
+      <strong>Exam Structure:</strong> 50 Questions &times; 2 Marks = <strong>100 Marks</strong> (60 Minutes)<br>
+      &bull; <strong>Part 1 (Q1–Q20):</strong> Vocabulary Multiple Choice (40 Marks — Auto-Graded)<br>
+      &bull; <strong>Part 2 (Q21–Q35):</strong> Spoken Structures Multiple Choice (30 Marks — Auto-Graded)<br>
+      &bull; <strong>Part 3 (Q36–Q50):</strong> Quotes &amp; Speaking Practice (30 Marks — Voice Recorded for Trainer)
+    </div>
+
+    <button id="btnStartExam" class="btn btn-primary" disabled onclick="startExam()">Start Exam Now</button>
+  </section>
+
+  <!-- VIEW 2: EXAM PAPER -->
+  <section id="examView" class="hidden">
+    <div class="progress-wrap">
+      <div>
+        <strong id="displayStudentInfo" style="color:#fff;"></strong><br>
+        <span id="progressText" style="font-size:0.86rem; color:#94A3B8;">Answered: 0 / 50</span>
+      </div>
+      <button type="button" class="btn btn-primary" onclick="confirmSubmit()">Submit Exam</button>
+    </div>
+
+    <div id="questionsContainer"></div>
+
+    <div class="card" style="text-align:center;">
+      <p class="subtitle" style="margin-bottom:14px;">Make sure you have answered all 35 multiple-choice questions and recorded your voice for Questions 36–50.</p>
+      <button type="button" class="btn btn-primary" style="font-size:1.05rem; padding:14px 32px;" onclick="confirmSubmit()">Finish &amp; Submit Exam</button>
+    </div>
+  </section>
+
+  <!-- VIEW 3: STUDENT RESULT -->
+  <section id="resultView" class="hidden">
+    <div class="score-box">
+      <div style="font-size:0.95rem; color:#C4B5FD; margin-bottom:6px;">Exam Submitted Successfully!</div>
+      <h2 id="resStudentName" style="font-size:1.5rem; margin-bottom:12px;"></h2>
+      <div class="score-big"><span id="resMcqScore">0</span> / 70</div>
+      <p style="color:#CBD5E1; margin-top:6px;">
+        Auto-Graded Score (Parts 1 &amp; 2) &bull; <strong>+30 Marks</strong> Pending Trainer Voice Review (Total = <strong>100 Marks</strong>)
+      </p>
+      <p id="resVoiceCount" style="font-size:0.9rem; color:#93C5FD; margin-top:6px;"></p>
+
+      <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:22px;">
+        <button type="button" class="btn btn-primary" onclick="downloadSubmission()">1. Download Exam File (.json)</button>
+        <a id="whatsappSendBtn" href="#" target="_blank" class="btn btn-whatsapp">2. Send Summary to Trainer on WhatsApp</a>
+      </div>
+      <p style="font-size:0.82rem; color:#94A3B8; margin-top:12px;">
+        Important: Download your exam file first, then attach and send it to <strong>Eng. Mubashir Ullah Rahim (0783589828)</strong> on WhatsApp so he can listen to your voice recordings and give your final score out of 100.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Part 1 &amp; Part 2 Answer Review</h3>
+      <p class="subtitle">Check your auto-graded answers below.</p>
+      <div id="reviewContainer"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: TRAINER GRADING PORTAL -->
+  <section id="trainerView" class="hidden">
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+        <div>
+          <h2>Trainer Grading Portal</h2>
+          <p class="subtitle" style="margin-bottom:0;">Load a student's submitted <code>.json</code> exam file to listen to their voice answers and grade out of 100.</p>
+        </div>
+        <button class="btn btn-secondary" onclick="exitTrainerMode()">Exit Trainer Mode</button>
+      </div>
+
+      <div style="background:#0F1322; border:1px dashed #475569; padding:18px; border-radius:10px; margin-top:16px;">
+        <label for="studentFileInput">Upload Student Exam File (.json)</label>
+        <input type="file" id="studentFileInput" accept=".json" onchange="loadStudentFile(event)" style="margin-top:6px;">
+      </div>
+    </div>
+
+    <div id="gradingWorkspace" class="hidden">
+      <div class="score-box">
+        <h3 id="trStudentHeader" style="font-size:1.3rem; margin-bottom:8px;"></h3>
+        <div class="score-big"><span id="trTotalScore">0</span> / 100</div>
+        <p id="trBreakdown" style="color:#CBD5E1; margin-top:6px;"></p>
+        <div style="margin-top:18px;">
+          <a id="trSendBackBtn" href="#" target="_blank" class="btn btn-whatsapp">Send Final Grade to Student on WhatsApp</a>
+        </div>
+      </div>
+
+      <div id="trSpeakingList"></div>
+    </div>
+  </section>
+</main>
+
+<!-- TRAINER PIN MODAL -->
+<div id="pinModal" class="modal-backdrop">
+  <div class="modal-box">
+    <h3 style="margin-bottom:8px;">Trainer Verification</h3>
+    <p style="font-size:0.9rem; color:#94A3B8; margin-bottom:14px;">Enter Trainer PIN to access grading mode.</p>
+    <input type="password" id="pinInput" placeholder="Enter PIN" onkeyup="if(event.key==='Enter') checkPin()">
+    <p id="pinError" style="color:#F87171; font-size:0.85rem; margin-top:8px; display:none;">Incorrect PIN. Try again.</p>
+    <div style="display:flex; gap:10px; justify-content:flex-end; margin-top:18px;">
+      <button class="btn btn-secondary" onclick="closeTrainerLogin()">Cancel</button>
+      <button class="btn btn-primary" onclick="checkPin()">Unlock</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  Trainer: <strong>Eng. Mubashir Ullah Rahim</strong> &bull; Rahim Online Professional Academy
+</footer>
+
+<script>
+const TRAINER_PIN = "2026";
+const TRAINER_WHATSAPP = "93783589828"; // +93 78 358 9828
+
+const QUESTIONS = [
+  // PART 1: VOCABULARY (1-20)
+  { id: 1, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "Which word means 'able to be trusted or depended on'?", opts: ["Reliable", "Reluctant", "Oblivious", "Complicated"], ans: 0 },
+  { id: 2, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "What does the verb 'acquire' mean?", opts: ["To lose something important", "To get or gain something through effort or experience", "To refuse an offer politely", "To argue with someone"], ans: 1 },
+  { id: 3, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "Working well without wasting time or resources is being ________.", opts: ["Pernicious", "Lonely", "Efficient", "Controversial"], ans: 2 },
+  { id: 4, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "Exercise helps ________ good health.", opts: ["diminish", "eliminate", "refuse", "maintain"], ans: 3 },
+  { id: 5, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "To make someone believe or agree with you is to ________ them.", opts: ["convince", "detect", "derive", "decline"], ans: 0 },
+  { id: 6, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "The final result of a project or action is called the ________.", opts: ["chaos", "outcome", "intent", "policy"], ans: 1 },
+  { id: 7, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "The report contains ________ information, meaning it is correct and without mistakes.", opts: ["abundant", "reluctant", "accurate", "urgent"], ans: 2 },
+  { id: 8, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "Reading books every day will ________ your English vocabulary.", opts: ["mitigate", "forbid", "ignore", "enhance"], ans: 3 },
+  { id: 9, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "He made ________ progress in his speaking class this month.", opts: ["significant", "oblivious", "inferior", "spilled"], ans: 0 },
+  { id: 10, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "We have ________ time to finish the test, so do not rush.", opts: ["pernicious", "sufficient", "complicated", "controversial"], ans: 1 },
+  { id: 11, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "Without a teacher, the classroom was in total ________ (confusion and no order).", opts: ["nobility", "consent", "chaos", "reliability"], ans: 2 },
+  { id: 12, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "Do not ________ a person before you talk to them and understand their situation.", opts: ["allocate", "facilitate", "generate", "judge"], ans: 3 },
+  { id: 13, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "Good parents and teachers always ________ students to work hard.", opts: ["encourage", "refuse", "diminish", "decline"], ans: 0 },
+  { id: 14, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "This is an ________ message that needs an answer right now.", opts: ["inevitable", "urgent", "abundant", "sustainable"], ans: 1 },
+  { id: 15, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "He was ________ to accept the job offer because the salary was too low.", opts: ["meticulous", "generous", "reluctant", "competent"], ans: 2 },
+  { id: 16, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "Smoking has ________ (gradually harmful) effects on your health.", opts: ["practical", "sufficient", "accurate", "pernicious"], ans: 3 },
+  { id: 17, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "He walked across the busy street completely ________ to the approaching traffic.", opts: ["oblivious", "resilient", "essential", "generous"], ans: 0 },
+  { id: 18, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "People must learn to ________ quickly when moving to a new country.", opts: ["imply", "adapt", "convey", "evaluate"], ans: 1 },
+  { id: 19, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "The accountant is very ________ in his work and checks every single number twice.", opts: ["lonely", "controversial", "meticulous", "reluctant"], ans: 2 },
+  { id: 20, part: "Part 1: Vocabulary (2 Marks Each)", type: "mcq", q: "It is important to ________ between real news and online rumors.", opts: ["eliminate", "allocate", "anticipate", "distinguish"], ans: 3 },
+
+  // PART 2: SPOKEN STRUCTURES (21-35)
+  { id: 21, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "Complete the sentence based on current information: '________, the math exam is next Monday.'", opts: ["As far as I know", "There is no point in", "I didn't mean to", "It's no use"], ans: 0 },
+  { id: 22, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "'________ arguing with him; he never listens.'", opts: ["I'm looking forward to", "There is no point in", "As far as I know", "I used to"], ans: 1 },
+  { id: 23, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "'I'm looking forward to ________ from university this year.'", opts: ["graduate", "graduated", "graduating", "graduates"], ans: 2 },
+  { id: 24, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "Give polite advice: 'If I were you, I ________ the morning flight.'", opts: ["will take", "took", "taking", "would take"], ans: 3 },
+  { id: 25, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "'I want to go to the park, but ________ the weather.'", opts: ["it depends on", "I'm about to", "I didn't mean to", "don't hesitate to"], ans: 0 },
+  { id: 26, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "'I'm thinking of ________ a new phone next week.'", opts: ["buy", "buying", "bought", "to buy"], ans: 1 },
+  { id: 27, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "For an action happening right now: 'I am about to ________ lunch.'", opts: ["eating", "ate", "eat", "eats"], ans: 2 },
+  { id: 28, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "'It is no use ________ about things you cannot change.'", opts: ["worry", "to worry", "worried", "worrying"], ans: 3 },
+  { id: 29, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "'I feel like ________ pizza tonight.'", opts: ["eating", "to eat", "eat", "ate"], ans: 0 },
+  { id: 30, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "Make a polite request: 'I would like ________ a cup of hot tea, please.'", opts: ["ordering", "to order", "ordered", "orders"], ans: 1 },
+  { id: 31, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "'________ you ever ________ to Herat?'", opts: ["Did / went", "Have / go", "Have / been", "Do / been"], ans: 2 },
+  { id: 32, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "'________ master a new spoken language, so be patient.'", opts: ["I didn't mean to", "There is no point in", "I have no idea", "It takes time to"], ans: 3 },
+  { id: 33, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "For a regular past habit: 'I ________ play cricket every Friday when I was younger.'", opts: ["used to", "am used to", "get used to", "use to"], ans: 0 },
+  { id: 34, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "Make a suggestion: '________ going for a walk after dinner?'", opts: ["As far as I know", "How about", "No matter what", "It seems to me"], ans: 1 },
+  { id: 35, part: "Part 2: Spoken Structures (2 Marks Each)", type: "mcq", q: "Encourage someone politely: 'Please ________ call me if you need any help.'", opts: ["I can't afford to", "I didn't mean to", "don't hesitate to", "you don't have to"], ans: 2 },
+
+  // PART 3: QUOTES & SPEAKING PRACTICE (36-50)
+  { id: 36, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "Explain this quote in your own words: 'Life isn't about finding yourself; life is about creating yourself.'" },
+  { id: 37, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "Explain the meaning of this quote: 'Stars can't shine without darkness.'" },
+  { id: 38, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "Explain this quote: 'No one can make you feel inferior without your consent.'" },
+  { id: 39, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "What does this quote mean to you? 'We suffer more often in imagination than in reality.'" },
+  { id: 40, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "Explain this quote: 'A smooth sea never made a skilled sailor.'" },
+  { id: 41, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "Explain this quote: 'Yesterday is history, tomorrow is a mystery, today is a gift of God, which is why we call it the present.'" },
+  { id: 42, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "Explain this Hadith: 'The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger.'" },
+  { id: 43, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "Which is better: living in a big, busy city or a quiet, peaceful village? Why?" },
+  { id: 44, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "What are the pros and cons of using social media?" },
+  { id: 45, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "Do you prefer learning from a teacher in a classroom or studying online by yourself? Use the O.R.E.O. framework (Opinion, Reason, Example, Opinion Restated)." },
+  { id: 46, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "Agree or Disagree: 'Schools should emphasize practical life skills more than memorizing facts from textbooks.' Explain your view." },
+  { id: 47, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "Agree or Disagree: 'A person's actions tell us more about their true character than their words.' Why?" },
+  { id: 48, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "Hypothetical Question: If you could master any skill or language overnight without studying, what would you choose and why?" },
+  { id: 49, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "Situational Question: What would you do if you found a wallet full of money on the street with no ID inside?" },
+  { id: 50, part: "Part 3: Quotes & Speaking Practice — Record Your Voice (2 Marks Each)", type: "speak", q: "Situational Question: What would you do if you were late for an important exam and saw an old man needing help to cross the road?" }
+];
+
+let micVerified = false;
+let studentAnswers = {}; // { qId: optionIndex }
+let studentAudio = {};   // { qId: base64DataUrl }
+let studentNotes = {};   // { qId: text }
+let activeRecorder = null;
+let activeRecId = null;
+let timerInterval = null;
+let secondsRemaining = 60 * 60;
+let finalSubmissionData = null;
+let loadedTrainerData = null;
+
+function validateStart() {
+  const name = document.getElementById("studentName").value.trim();
+  const phone = document.getElementById("studentPhone").value.trim();
+  const fallback = document.getElementById("noMicFallback").checked;
+  const ready = name.length >= 2 && phone.length >= 5 && (micVerified || fallback);
+  document.getElementById("btnStartExam").disabled = !ready;
+}
+
+async function runMicTest() {
+  const statusEl = document.getElementById("micStatus");
+  const meterEl = document.getElementById("micMeter");
+  const playbackEl = document.getElementById("testPlayback");
+  const btn = document.getElementById("btnTestMic");
+
+  try {
+    btn.disabled = true;
+    statusEl.className = "mic-status";
+    statusEl.textContent = "Listening (3s)... Speak now!";
+
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const source = audioCtx.createMediaStreamSource(stream);
+    const analyser = audioCtx.createAnalyser();
+    analyser.fftSize = 256;
+    source.connect(analyser);
+    const dataArray = new Uint8Array(analyser.frequencyBinCount);
+
+    let maxLevel = 0;
+    const meterTimer = setInterval(() => {
+      analyser.getByteFrequencyData(dataArray);
+      const avg = dataArray.reduce((a, b) => a + b, 0) / dataArray.length;
+      const pct = Math.min(100, Math.round(avg * 2.2));
+      if (pct > maxLevel) maxLevel = pct;
+      meterEl.style.width = pct + "%";
+    }, 80);
+
+    const recorder = new MediaRecorder(stream);
+    const chunks = [];
+    recorder.ondataavailable = e => chunks.push(e.data);
+    recorder.onstop = () => {
+      clearInterval(meterTimer);
+      meterEl.style.width = "0%";
+      stream.getTracks().forEach(t => t.stop());
+      audioCtx.close();
+
+      const blob = new Blob(chunks, { type: "audio/webm" });
+      playbackEl.src = URL.createObjectURL(blob);
+      playbackEl.classList.remove("hidden");
+
+      micVerified = true;
+      statusEl.className = "mic-status ok";
+      statusEl.textContent = maxLevel > 5 ? "Microphone Working!" : "Mic Connected (Speak Louder)";
+      btn.textContent = "Test Again";
+      btn.disabled = false;
+      validateStart();
+    };
+
+    recorder.start();
+    setTimeout(() => { if (recorder.state === "recording") recorder.stop(); }, 3200);
+  } catch (err) {
+    statusEl.className = "mic-status err";
+    statusEl.textContent = "Mic Blocked or Not Found";
+    btn.disabled = false;
+    alert("Could not access microphone. Please allow microphone permission in your browser settings, or check the fallback box below.");
+  }
+}
+
+function startExam() {
+  const name = document.getElementById("studentName").value.trim();
+  const phone = document.getElementById("studentPhone").value.trim();
+
+  document.getElementById("startView").classList.add("hidden");
+  document.getElementById("examView").classList.remove("hidden");
+  document.getElementById("timerDisplay").style.display = "block";
+  document.getElementById("displayStudentInfo").textContent = `${name} (${phone})`;
+
+  renderQuestions();
+  startTimer();
+  window.scrollTo(0, 0);
+}
+
+function startTimer() {
+  timerInterval = setInterval(() => {
+    secondsRemaining--;
+    const mins = Math.floor(secondsRemaining / 60);
+    const secs = secondsRemaining % 60;
+    document.getElementById("timerDisplay").textContent =
+      `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+    if (secondsRemaining <= 0) {
+      clearInterval(timerInterval);
+      alert("Time is up! Your exam is being submitted automatically.");
+      submitExam();
+    }
+  }, 1000);
+}
+
+function renderQuestions() {
+  const container = document.getElementById("questionsContainer");
+  container.innerHTML = "";
+  let currentPart = "";
+
+  QUESTIONS.forEach(item => {
+    if (item.part !== currentPart) {
+      currentPart = item.part;
+      const banner = document.createElement("div");
+      banner.className = "section-banner";
+      banner.innerHTML = `<h3>${currentPart}</h3>`;
+      container.appendChild(banner);
+    }
+
+    const qDiv = document.createElement("div");
+    qDiv.className = "q-card";
+
+    if (item.type === "mcq") {
+      const letters = ["A", "B", "C", "D"];
+      const optsHtml = item.opts.map((opt, idx) => `
+        <label class="opt-label">
+          <input type="radio" name="q_${item.id}" value="${idx}" onchange="selectMcq(${item.id}, ${idx})">
+          <span><strong>${letters[idx]})</strong> ${opt}</span>
+        </label>
+      `).join("");
+
+      qDiv.innerHTML = `
+        <div class="q-top">
+          <span class="q-num">Q${item.id} &bull; 2 Marks</span>
+          <div class="q-text">${item.q}</div>
+        </div>
+        <div class="options">${optsHtml}</div>
+      `;
+    } else {
+      qDiv.innerHTML = `
+        <div class="q-top">
+          <span class="q-num" style="background:rgba(139,92,246,0.25); color:#DDD6FE;">Q${item.id} &bull; 2 Marks</span>
+          <div class="q-text">${item.q}</div>
+        </div>
+        <div class="rec-controls">
+          <button type="button" id="recBtn_${item.id}" class="btn btn-record" onclick="toggleRecording(${item.id})">Record Answer</button>
+          <span id="recBadge_${item.id}" class="hidden" style="font-size:0.86rem; color:#FCA5A5;"><span class="rec-dot"></span> Recording...</span>
+          <audio id="audio_${item.id}" controls class="hidden"></audio>
+        </div>
+        <div style="margin-top:10px;">
+          <textarea rows="2" placeholder="Optional written summary (or full answer if your device has no mic)..." oninput="saveNote(${item.id}, this.value)"></textarea>
+        </div>
+      `;
+    }
+    container.appendChild(qDiv);
+  });
+}
+
+function selectMcq(qId, idx) {
+  studentAnswers[qId] = idx;
+  updateProgress();
+}
+
+function saveNote(qId, val) {
+  studentNotes[qId] = val.trim();
+  updateProgress();
+}
+
+function updateProgress() {
+  let count = 0;
+  QUESTIONS.forEach(q => {
+    if (q.type === "mcq" && studentAnswers[q.id] !== undefined) count++;
+    if (q.type === "speak" && (studentAudio[q.id] || (studentNotes[q.id] && studentNotes[q.id].length > 0))) count++;
+  });
+  document.getElementById("progressText").textContent = `Completed: ${count} / 50`;
+}
+
+async function toggleRecording(qId) {
+  if (activeRecorder && activeRecorder.state === "recording") {
+    const prevId = activeRecId;
+    activeRecorder.stop();
+    if (prevId === qId) return;
+  }
+
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const recorder = new MediaRecorder(stream);
+    const chunks = [];
+    activeRecorder = recorder;
+    activeRecId = qId;
+
+    const btn = document.getElementById(`recBtn_${qId}`);
+    const badge = document.getElementById(`recBadge_${qId}`);
+    btn.className = "btn btn-stop";
+    btn.textContent = "Stop Recording";
+    badge.classList.remove("hidden");
+
+    recorder.ondataavailable = e => chunks.push(e.data);
+    recorder.onstop = () => {
+      stream.getTracks().forEach(t => t.stop());
+      btn.className = "btn btn-record";
+      btn.textContent = "Re-record Answer";
+      badge.classList.add("hidden");
+
+      const blob = new Blob(chunks, { type: "audio/webm" });
+      const reader = new FileReader();
+      reader.onloadend = () => {
+        studentAudio[qId] = reader.result;
+        const audioEl = document.getElementById(`audio_${qId}`);
+        audioEl.src = reader.result;
+        audioEl.classList.remove("hidden");
+        updateProgress();
+      };
+      reader.readAsDataURL(blob);
+    };
+
+    recorder.start();
+  } catch (err) {
+    alert("Microphone access failed. Please check browser permissions or type your answer in the text box below the question.");
+  }
+}
+
+function confirmSubmit() {
+  if (activeRecorder && activeRecorder.state === "recording") {
+    alert("Please stop your active voice recording before submitting.");
+    return;
+  }
+  if (confirm("Are you sure you want to submit your exam now?")) {
+    submitExam();
+  }
+}
+
+function submitExam() {
+  clearInterval(timerInterval);
+  document.getElementById("timerDisplay").style.display = "none";
+
+  const name = document.getElementById("studentName").value.trim();
+  const phone = document.getElementById("studentPhone").value.trim();
+
+  let mcqScore = 0;
+  const reviewContainer = document.getElementById("reviewContainer");
+  reviewContainer.innerHTML = "";
+  const letters = ["A", "B", "C", "D"];
+
+  QUESTIONS.filter(q => q.type === "mcq").forEach(q => {
+    const chosen = studentAnswers[q.id];
+    const isCorrect = chosen === q.ans;
+    if (isCorrect) mcqScore += 2;
+
+    const div = document.createElement("div");
+    div.className = `review-item ${isCorrect ? "correct" : "wrong"}`;
+    div.innerHTML = `
+      <strong>Q${q.id}:</strong> ${q.q}<br>
+      <span style="font-size:0.88rem; color:${isCorrect ? "#34D399" : "#F87171"};">
+        Your Answer: ${chosen !== undefined ? letters[chosen] + ") " + q.opts[chosen] : "No Answer"}
+      </span>
+      ${!isCorrect ? `<br><span style="font-size:0.88rem; color:#93C5FD;">Correct Answer: ${letters[q.ans]}) ${q.opts[q.ans]}</span>` : ""}
+    `;
+    reviewContainer.appendChild(div);
+  });
+
+  const recordedCount = Object.keys(studentAudio).length;
+
+  finalSubmissionData = {
+    academy: "Rahim Online Professional Academy",
+    course: "Online Special Speaking Class",
+    trainer: "Eng. Mubashir Ullah Rahim",
+    submittedAt: new Date().toLocaleString(),
+    studentName: name,
+    studentPhone: phone,
+    mcqScore: mcqScore,
+    mcqMax: 70,
+    speakingMax: 30,
+    totalMax: 100,
+    answers: studentAnswers,
+    audioRecordings: studentAudio,
+    writtenNotes: studentNotes
+  };
+
+  document.getElementById("examView").classList.add("hidden");
+  document.getElementById("resultView").classList.remove("hidden");
+  document.getElementById("resStudentName").textContent = `${name} (${phone})`;
+  document.getElementById("resMcqScore").textContent = mcqScore;
+  document.getElementById("resVoiceCount").textContent = `Voice Recordings Attached: ${recordedCount} / 15 Speaking Questions`;
+
+  const msg = encodeURIComponent(
+    `*Rahim Online Professional Academy*
+` +
+    `*Special Speaking Class — Exam Result*
+
+` +
+    `Student Name: ${name}
+` +
+    `Phone Number: ${phone}
+` +
+    `Auto-Graded Score (Q1–35): *${mcqScore} / 70*
+` +
+    `Speaking Recordings (Q36–50): *${recordedCount} / 15 recorded*
+
+` +
+    `I am attaching my downloaded exam file (.json) now for your voice grading out of 100.`
+  );
+  document.getElementById("whatsappSendBtn").href = `https://wa.me/${TRAINER_WHATSAPP}?text=${msg}`;
+  window.scrollTo(0, 0);
+}
+
+function downloadSubmission() {
+  if (!finalSubmissionData) return;
+  const safeName = finalSubmissionData.studentName.replace(/[^a-z0-9]/gi, "_");
+  const blob = new Blob([JSON.stringify(finalSubmissionData)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `Exam_${safeName}_${finalSubmissionData.studentPhone}.json`;
+  a.click();
+}
+
+// TRAINER MODE FUNCTIONS
+function openTrainerLogin() {
+  document.getElementById("pinInput").value = "";
+  document.getElementById("pinError").style.display = "none";
+  document.getElementById("pinModal").style.display = "flex";
+}
+
+function closeTrainerLogin() {
+  document.getElementById("pinModal").style.display = "none";
+}
+
+function checkPin() {
+  const val = document.getElementById("pinInput").value.trim();
+  if (val === TRAINER_PIN) {
+    closeTrainerLogin();
+    document.getElementById("startView").classList.add("hidden");
+    document.getElementById("examView").classList.add("hidden");
+    document.getElementById("resultView").classList.add("hidden");
+    document.getElementById("trainerView").classList.remove("hidden");
+  } else {
+    document.getElementById("pinError").style.display = "block";
+  }
+}
+
+function exitTrainerMode() {
+  document.getElementById("trainerView").classList.add("hidden");
+  document.getElementById("startView").classList.remove("hidden");
+}
+
+function loadStudentFile(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    try {
+      loadedTrainerData = JSON.parse(e.target.result);
+      renderTrainerGrading();
+    } catch (err) {
+      alert("Invalid exam file. Please select the .json file submitted by the student.");
+    }
+  };
+  reader.readAsText(file);
+}
+
+function renderTrainerGrading() {
+  const data = loadedTrainerData;
+  document.getElementById("gradingWorkspace").classList.remove("hidden");
+  document.getElementById("trStudentHeader").textContent = `${data.studentName} — Phone: ${data.studentPhone}`;
+
+  const list = document.getElementById("trSpeakingList");
+  list.innerHTML = "";
+
+  QUESTIONS.filter(q => q.type === "speak").forEach(q => {
+    const audioSrc = data.audioRecordings ? data.audioRecordings[q.id] : null;
+    const noteText = data.writtenNotes ? data.writtenNotes[q.id] : "";
+
+    const card = document.createElement("div");
+    card.className = "q-card";
+    card.innerHTML = `
+      <div class="q-top">
+        <span class="q-num">Q${q.id}</span>
+        <div class="q-text">${q.q}</div>
+      </div>
+      ${audioSrc
+        ? `<audio controls src="${audioSrc}" style="width:100%; max-width:400px; margin:8px 0;"></audio>`
+        : `<p style="color:#F87171; font-size:0.88rem; margin:6px 0;">No voice recording submitted for this question.</p>`}
+      ${noteText ? `<p style="background:#0E1220; padding:10px; border-radius:8px; font-size:0.9rem; color:#CBD5E1; margin-top:6px;"><strong>Written Note:</strong> ${noteText}</p>` : ""}
+      <div style="margin-top:12px; display:flex; align-items:center; gap:12px;">
+        <label style="margin:0;">Assign Marks:</label>
+        <select class="tr-grade-select" data-qid="${q.id}" onchange="recalcTrainerTotal()" style="background:#0D101D; color:#fff; border:1px solid #475569; padding:7px 12px; border-radius:8px; font-weight:600;">
+          <option value="0">0 Marks</option>
+          <option value="1">1 Mark</option>
+          <option value="2" selected>2 Marks</option>
+        </select>
+      </div>
+    `;
+    list.appendChild(card);
+  });
+
+  recalcTrainerTotal();
+}
+
+function recalcTrainerTotal() {
+  if (!loadedTrainerData) return;
+  let speakingScore = 0;
+  document.querySelectorAll(".tr-grade-select").forEach(sel => {
+    speakingScore += parseInt(sel.value, 10) || 0;
+  });
+  const total = loadedTrainerData.mcqScore + speakingScore;
+  document.getElementById("trTotalScore").textContent = total;
+  document.getElementById("trBreakdown").textContent =
+    `MCQ Score: ${loadedTrainerData.mcqScore} / 70  +  Speaking Score: ${speakingScore} / 30  =  Final Score: ${total} / 100`;
+
+  let cleanPhone = (loadedTrainerData.studentPhone || "").replace(/[^0-9]/g, "");
+  if (cleanPhone.startsWith("0")) cleanPhone = "93" + cleanPhone.slice(1);
+
+  const replyMsg = encodeURIComponent(
+    `*Rahim Online Professional Academy*
+` +
+    `*Official Exam Scorecard*
+
+` +
+    `Student: ${loadedTrainerData.studentName}
+` +
+    `Grammar & Vocabulary (Q1–35): ${loadedTrainerData.mcqScore} / 70
+` +
+    `Speaking & Quotes (Q36–50): ${speakingScore} / 30
+` +
+    `*Final Total Score: ${total} / 100*
+
+` +
+    `Trainer: Eng. Mubashir Ullah Rahim`
+  );
+  document.getElementById("trSendBackBtn").href = `https://wa.me/${cleanPhone}?text=${replyMsg}`;
+}
+</script>
+</body>
+</html>
