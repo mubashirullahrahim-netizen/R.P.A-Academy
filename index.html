@@ -3,6 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0B0D17">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="RPA Academy">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>Rahim Online Professional Academy — Special Speaking Class Exam</title>
 <style>
   :root {
@@ -856,6 +864,13 @@ function recalcTrainerTotal() {
     `Trainer: Eng. Mubashir Ullah Rahim`
   );
   document.getElementById("trSendBackBtn").href = `https://wa.me/${cleanPhone}?text=${replyMsg}`;
+}
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function() {
+    navigator.serviceWorker.register('sw.js').catch(function(e){ console.log('SW failed', e); });
+  });
 }
 </script>
 </body>
