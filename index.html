@@ -1,279 +1,2677 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0B0D17">
-<meta property="og:title" content="Rahim Online Professional Academy — Learn English Online">
-<meta property="og:description" content="Learn English, practice speaking & grammar, play word games, and book live Speaking and Grammar classes on Google Meet.">
-<meta property="og:image" content="https://mubashirullahrahim-netizen.github.io/R.P.A-Academy/icon-512.png">
-<meta property="og:url" content="https://mubashirullahrahim-netizen.github.io/R.P.A-Academy/">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/octet-stream;base64,eyJiYWNrZ3JvdW5kX2NvbG9yIjoiI0ZBRjlGNiIsImRlc2NyaXB0aW9uIjoiTGVhcm4gRW5nbGlzaCB3aXRoIFRlYWNoZXIgTXViYXNoaXI6IDEwMDAgd29yZHMgd2l0aCBQYXNodG8gbWVhbmluZ3MsIDEwMDAgc2VudGVuY2VzLCBncmFtbWFyLCBsaXZlIG9ubGluZSBjbGFzc2VzIGFuZCB0aGUgbW9udGhseSBPbmxpbmUgQ2xhc3MgRXhhbS4iLCJkaXNwbGF5Ijoic3RhbmRhbG9uZSIsImljb25zIjpbeyJwdXJwb3NlIjoiYW55Iiwic2l6ZXMiOiIxOTJ4MTkyIiwic3JjIjoiaWNvbi0xOTIucG5nIiwidHlwZSI6ImltYWdlL3BuZyJ9LHsicHVycG9zZSI6ImFueSIsInNpemVzIjoiNTEyeDUxMiIsInNyYyI6Imljb24tNTEyLnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifSx7InB1cnBvc2UiOiJtYXNrYWJsZSIsInNpemVzIjoiNTEyeDUxMiIsInNyYyI6Imljb24tNTEyLnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifV0sImxhbmciOiJlbiIsIm5hbWUiOiJSYWhpbSBPbmxpbmUgUHJvZmVzc2lvbmFsIEFjYWRlbXkiLCJvcmllbnRhdGlvbiI6InBvcnRyYWl0Iiwic2NvcGUiOiIuLi8iLCJzaG9ydF9uYW1lIjoiUlBBIEFjYWRlbXkiLCJzdGFydF91cmwiOiIuLi9pbmRleC5odG1sIiwidGhlbWVfY29sb3IiOiIjRkZEOTNEIn0=">
+<meta name="theme-color" content="#FFD93D">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="RPA Academy">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-<link rel="apple-touch-icon" href="icon-192.png">
-<title>Rahim Online Professional Academy — Learn English Online</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>RPA Academy — Learn English with Teacher Mubashir</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Public+Sans:wght@400;600;700;800;900&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0B0D17;--card:#15192B;--border:#252B45;--blue:#3B82F6;--purple:#8B5CF6;--green:#10B981;--red:#EF4444;--amber:#F59E0B;--text:#F8FAFC;--muted:#94A3B8}
-*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',system-ui,sans-serif}
-body{background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh}
-header{background:linear-gradient(90deg,#111526,#1D1636);border-bottom:2px solid var(--purple);padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;position:sticky;top:0;z-index:100}
-header h1{font-size:1.15rem} header span{font-size:.85rem;color:#C4B5FD}
-main{max-width:900px;margin:0 auto;padding:20px 16px 60px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px;margin-bottom:20px}
-h2{font-size:1.35rem;margin-bottom:8px} h3{margin:14px 0 8px}
-p{color:var(--muted)} p b,li b{color:var(--text)}
-.btn{display:inline-block;background:var(--blue);color:#fff;padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem;margin:6px 6px 0 0}
-.btn.green{background:#25D366;color:#052E16} .btn.purple{background:var(--purple)} .btn.ghost{background:transparent;border:1px solid var(--purple);color:#DDD6FE}
-.hero{text-align:center;background:linear-gradient(135deg,#1D1636,#0B0D17);border:1px solid var(--purple)}
-.hero h2{font-size:1.7rem} .points{display:inline-block;background:rgba(245,158,11,.15);border:1px solid var(--amber);color:#FCD34D;padding:6px 14px;border-radius:20px;font-weight:700;margin-top:10px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px} @media(max-width:640px){.grid{grid-template-columns:1fr}}
-.class-card{border:1px solid var(--border);border-radius:12px;padding:16px;background:#0F1322}
-.class-card h3{margin-top:0} .price{color:#34D399;font-weight:700}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-.tab{padding:9px 16px;border-radius:20px;border:1px solid var(--purple);background:transparent;color:#DDD6FE;cursor:pointer;font-weight:600}
-.tab.active{background:var(--purple);color:#fff}
-.flash{border:1px dashed #475569;border-radius:12px;padding:20px;text-align:center;min-height:130px;cursor:pointer;background:#0F1322}
-.flash .word{font-size:1.6rem;font-weight:700} .flash .mean{color:#C4B5FD;margin-top:8px}
-.q{margin:14px 0;padding:14px;border:1px solid var(--border);border-radius:10px;background:#0F1322}
-.opt{display:block;width:100%;text-align:left;background:#0D101D;border:1px solid #334155;color:#fff;padding:11px;border-radius:9px;margin:7px 0;cursor:pointer}
-.opt.correct{background:rgba(16,185,129,.25);border-color:var(--green)} .opt.wrong{background:rgba(239,68,68,.25);border-color:var(--red)}
-input,select{width:100%;background:#0D101D;border:1px solid #334155;color:#fff;padding:12px;border-radius:9px;font-size:1rem;margin:8px 0}
-.score{font-size:1.2rem;font-weight:700;color:#34D399}
-.small{font-size:.9rem}
-.match-btn{padding:10px 12px;margin:5px;border-radius:9px;border:1px solid #334155;background:#0D101D;color:#fff;cursor:pointer}
-.match-btn.sel{border-color:var(--amber);background:rgba(245,158,11,.2)}
-.match-btn.done{background:rgba(16,185,129,.25);border-color:var(--green)}
-footer{text-align:center;color:var(--muted);padding:20px;font-size:.9rem}
+:root{--bg:#FAF9F6;--ink:#111;--yellow:#FFD93D;--yellow-soft:#FFF3B0;--blue:#2D5BFF;--blue-soft:#DCE6FF;--mint:#3ED6A5;--mint-soft:#D2F5E7;--pink:#FF8FA3;--pink-soft:#FFE0E6;--card:#fff;--muted:#444}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,input,select,textarea{font:inherit}
+button,[role=button],select,summary{min-height:40px}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px 70px}
+nav{position:-webkit-sticky;position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:2px solid var(--ink)}
+.nav-in{max-width:1180px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-family:"Archivo Black",sans-serif;font-size:20px;letter-spacing:.2px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand-mark{background:var(--blue);color:#fff;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);border-radius:10px;padding:3px 9px;font-size:15px}
+.nav-links{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.nav-links a{text-decoration:none;font-weight:800;font-size:14px;padding:9px 11px;border-radius:999px;transition:background .15s ease}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--yellow-soft)}
+.nav-cta{background:var(--mint);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.nav-links a.nav-cta:hover,.nav-links a.nav-cta:focus-visible,.nav-links a.nav-cta.active{background:var(--yellow)}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:24px;transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 var(--ink)}
+.hero{grid-column:span 3;background:var(--yellow);padding:36px}
+.hero h1{font-family:"Archivo Black",sans-serif;font-size:clamp(38px,6vw,68px);line-height:.98;margin:10px 0 14px;text-transform:uppercase}
+.hero p{font-size:18px;font-weight:600;max-width:560px;line-height:1.5;margin:0 0 22px}
+.tag{display:inline-block;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:5px 13px;font-weight:900;font-size:13px;box-shadow:3px 3px 0 var(--ink)}
+.tag.blue{background:var(--blue);color:#fff}.tag.mint{background:var(--mint)}.tag.pink{background:var(--pink)}
+.progress-card .tag,.about-main .tag{color:var(--ink)}
+.searchbar{display:flex;gap:10px;max-width:600px;position:relative}
+.searchbar input{flex:1;min-width:0;border:2px solid var(--ink);border-radius:14px;padding:14px 16px;font-size:16px;background:#fff;box-shadow:4px 4px 0 var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid var(--ink);border-radius:14px;padding:12px 20px;font-weight:900;cursor:pointer;background:#fff;box-shadow:4px 4px 0 var(--ink);text-decoration:none;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.blue{background:var(--blue);color:#fff}.btn.mint{background:var(--mint)}.btn.yellow{background:var(--yellow)}.btn.pink{background:var(--pink)}
+.btn.small{padding:8px 14px;font-size:14px;border-radius:11px}
+#searchResults{position:absolute;top:calc(100% + 10px);left:0;right:0;background:#fff;border:2px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);overflow:hidden;z-index:20;display:none}
+#searchResults button{display:flex;width:100%;justify-content:space-between;gap:10px;text-align:left;background:#fff;border:0;border-bottom:1px solid #ddd;padding:12px 16px;cursor:pointer;font-weight:700}
+#searchResults button:hover{background:var(--yellow-soft)}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.stat{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:9px 14px;font-weight:900;font-size:14px}
+.stat b{font-size:19px}
+.word-day{background:var(--mint-soft)}
+.card h2{font-family:"Archivo Black",sans-serif;font-size:21px;margin:12px 0 8px;line-height:1.15}
+.card h3{margin:0 0 8px;font-size:17px}
+.big-word{font-family:"Archivo Black",sans-serif;font-size:40px;margin:8px 0 2px;word-break:break-word}
+.pashto{font-family:"Noto Naskh Arabic",serif;font-size:22px;font-weight:700}
+.phon{color:var(--muted);font-weight:700}
+.muted{color:var(--muted);line-height:1.55}
+.example-box{background:#fff;border:2px dashed var(--ink);border-radius:14px;padding:13px 15px;margin-top:14px;font-weight:700;line-height:1.5;display:none}
+.example-box.show{display:block}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.builder{background:var(--blue-soft);grid-column:span 2}
+.answer-line{min-height:58px;background:#fff;border:2px dashed var(--ink);border-radius:14px;padding:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border:2px solid var(--ink);background:var(--yellow);border-radius:999px;padding:9px 15px;font-weight:900;cursor:pointer;box-shadow:3px 3px 0 var(--ink);min-height:40px}
+.chip.used{opacity:.25;pointer-events:none}
+.chip.in-answer{background:var(--mint)}
+.feedback{font-weight:900;min-height:24px;margin-top:10px}
+.grammar-bite{background:var(--pink-soft);grid-column:span 2}
+.quiz-opts{display:grid;gap:9px;margin-top:14px}
+.quiz-opts button{text-align:left;border:2px solid var(--ink);background:#fff;border-radius:12px;padding:11px 15px;font-weight:800;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.quiz-opts button.correct{background:var(--mint)}
+.quiz-opts button.wrong{background:var(--pink)}
+.progress-card{background:#111;color:#fff}
+.progress-card .muted{color:#ddd}
+.progress-num{font-family:"Archivo Black",sans-serif;font-size:52px;line-height:1}
+.bar{height:20px;border:2px solid #fff;border-radius:999px;overflow:hidden;background:#333;margin:14px 0}
+.bar i{display:block;height:100%;width:0;background:var(--yellow);transition:width .4s}
+section{margin-top:64px}
+section,.exam-panel,.exam-result{scroll-margin-top:96px}
+.sec-head{max-width:760px}
+.sec-head h2{font-family:"Archivo Black",sans-serif;font-size:clamp(30px,4.5vw,46px);line-height:1.05;margin:12px 0 10px;text-transform:uppercase}
+.sec-head p{font-size:17px;line-height:1.6;color:var(--muted);font-weight:600}
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;margin-top:26px}
+.about-main{background:var(--blue);color:#fff}
+.about-main h3{font-family:"Archivo Black",sans-serif;font-size:34px;line-height:1.1;margin:12px 0}
+.about-main p{line-height:1.65;font-size:16.5px;font-weight:600}
+.fact-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fact-list li{border:2px solid var(--ink);border-radius:14px;padding:14px 16px;font-weight:700;line-height:1.5;background:#fff}
+.fact-list li:nth-child(1){background:var(--yellow-soft)}.fact-list li:nth-child(2){background:var(--mint-soft)}.fact-list li:nth-child(3){background:var(--pink-soft)}.fact-list li:nth-child(4){background:var(--blue-soft)}
+.booking-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.class-card{padding:26px}
+.class-card.speaking{background:var(--yellow)}.class-card.grammar-c{background:var(--mint)}
+.class-card h3{font-family:"Archivo Black",sans-serif;font-size:26px;margin:10px 0}
+.class-card ul{line-height:1.9;font-weight:700;padding-left:20px}
+form.booking{margin-top:18px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{font-weight:900;font-size:14px;display:block}
+label input,label select,label textarea{width:100%;margin-top:7px;border:2px solid var(--ink);border-radius:12px;padding:12px 14px;background:#fff;font-weight:600}
+.full{grid-column:1/-1}
+.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:26px 0 16px}
+.tab{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:10px 18px;font-weight:900;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.tab.active{background:var(--ink);color:#fff}
+.lib-tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.lib-tools input,.lib-tools select{border:2px solid var(--ink);border-radius:12px;padding:12px 15px;background:#fff;font-weight:700;box-shadow:3px 3px 0 var(--ink)}
+.lib-tools input{flex:1;min-width:200px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.item{background:#fff;border:2px solid var(--ink);border-radius:17px;box-shadow:5px 5px 0 var(--ink);padding:19px}
+.item .num{font-size:12px;font-weight:900;background:var(--yellow-soft);border:1.5px solid var(--ink);border-radius:999px;padding:2px 9px}
+.item h3{font-size:21px;margin:10px 0 4px;word-break:break-word}
+.item p{line-height:1.55;color:var(--muted);font-weight:600;margin:7px 0}
+.item .ex{color:var(--ink);background:var(--bg);border-radius:10px;padding:9px 12px}
+.listen{border:2px solid var(--ink);background:var(--blue-soft);border-radius:999px;padding:7px 14px;font-weight:900;cursor:pointer;min-height:38px}
+.learned-btn{border:2px solid var(--ink);background:var(--mint-soft);border-radius:999px;padding:7px 14px;font-weight:900;cursor:pointer;min-height:38px}
+.learned-btn.done{background:var(--mint)}
+.more-wrap{text-align:center;margin-top:26px}
+.count-line{font-weight:900;margin-bottom:14px}
+.grammar-nav{display:flex;gap:9px;flex-wrap:wrap;margin:24px 0}
+.grammar-nav a{text-decoration:none;font-weight:900;border:2px solid var(--ink);border-radius:999px;padding:9px 16px;background:#fff;box-shadow:3px 3px 0 var(--ink)}
+.g-block{margin-top:26px}
+.g-block>h3{font-family:"Archivo Black",sans-serif;font-size:28px;margin:0 0 6px}
+.g-block .intro{line-height:1.65;font-weight:600;color:var(--muted);max-width:820px}
+.pos-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
+.pos{background:#fff;border:2px solid var(--ink);border-radius:17px;box-shadow:5px 5px 0 var(--ink);padding:21px}
+.pos:nth-child(4n+1){background:var(--yellow-soft)}.pos:nth-child(4n+2){background:var(--mint-soft)}.pos:nth-child(4n+3){background:var(--blue-soft)}.pos:nth-child(4n+4){background:var(--pink-soft)}
+.pos h4{font-size:20px;margin:0 0 6px}
+.pos p,.pos li{line-height:1.6;font-weight:600}
+.pos ul{padding-left:19px;margin:8px 0}
+.table-wrap{overflow-x:auto;border:2px solid var(--ink);border-radius:16px;box-shadow:5px 5px 0 var(--ink);background:#fff;margin-top:18px}
+table{border-collapse:collapse;width:100%;min-width:640px}
+th{background:var(--ink);color:#fff;text-align:left;padding:13px 15px;font-size:14px}
+td{padding:12px 15px;border-top:1.5px solid #ddd;line-height:1.5;font-weight:600;vertical-align:top}
+tr:nth-child(even) td{background:var(--bg)}
+.rule-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.rule{background:#fff;border:2px solid var(--ink);border-radius:16px;box-shadow:5px 5px 0 var(--ink);padding:20px;line-height:1.6;font-weight:600}
+.rule h4{margin:0 0 8px;font-size:17px}
+.nav-exam{background:var(--pink);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.nav-links a.nav-exam:hover,.nav-links a.nav-exam:focus-visible,.nav-links a.nav-exam.active{background:var(--yellow)}
+.exam-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-top:26px}
+.exam-info{background:var(--pink-soft)}
+.exam-info h3{font-family:"Archivo Black",sans-serif;font-size:28px;line-height:1.15;margin:12px 0 8px}
+.exam-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.exam-meta div{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:13px 15px;font-weight:700;line-height:1.5}
+.exam-meta b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.4px}
+.exam-steps{line-height:1.9;font-weight:700;padding-left:22px;margin:12px 0}
+.teacher-update{background:#fff;border:2px dashed var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:22px}
+.teacher-update summary{font-family:"Archivo Black",sans-serif;font-size:20px;cursor:pointer;padding:6px 0;line-height:1.25}
+.teacher-update summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.teacher-preview{display:none;margin-top:16px;background:var(--pink-soft);border:2px solid var(--ink);border-radius:14px;padding:15px 17px;font-weight:700;line-height:1.65;white-space:pre-wrap}
+.teacher-preview.show{display:block}
+.exam-panel{margin-top:18px;background:#fff}
+.exam-top{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.exam-timer{font-family:"Archivo Black",sans-serif;font-size:28px;background:var(--yellow);border:2px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink);padding:6px 16px}
+.exam-timer.low{background:var(--pink)}
+.exam-bar{height:18px;border:2px solid var(--ink);border-radius:999px;overflow:hidden;background:var(--bg);margin:16px 0}
+.exam-bar i{display:block;height:100%;width:0;background:var(--mint);transition:width .3s}
+.exam-q{font-size:22px;font-weight:900;line-height:1.45;margin:14px 0}
+.exam-opts{display:grid;gap:10px}
+.exam-opt{text-align:left;border:2px solid var(--ink);background:#fff;border-radius:13px;padding:13px 16px;font-weight:800;cursor:pointer;box-shadow:3px 3px 0 var(--ink);line-height:1.45}
+.exam-opt:hover{background:var(--yellow-soft)}
+.exam-opt.chosen{background:var(--blue);color:#fff}
+.q-grid{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.q-grid button{width:42px;height:42px;min-height:42px;padding:0;border:2px solid var(--ink);border-radius:11px;background:#fff;font-weight:900;cursor:pointer}
+.q-grid button.answered{background:var(--mint)}
+.q-grid button.current{background:var(--ink);color:#fff}
+.exam-warn{display:none;background:var(--pink-soft);border:2px solid var(--ink);border-radius:14px;padding:15px 17px;font-weight:800;line-height:1.55;margin-top:16px}
+.exam-warn.show{display:block}
+.exam-result{margin-top:18px;background:var(--mint-soft);display:none}
+.exam-result.show{display:block}
+.exam-score{font-family:"Archivo Black",sans-serif;font-size:clamp(44px,8vw,72px);line-height:1;margin:12px 0}
+.review-list{display:grid;gap:12px;margin-top:20px}
+.review-item{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:15px 17px;line-height:1.6;font-weight:600}
+.review-item.right{background:var(--mint-soft)}
+.review-item.wrong{background:var(--pink-soft)}
+[hidden]{display:none!important}
+.install-card{margin-top:18px;background:var(--mint-soft);display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.install-card img{width:72px;height:72px;border:2px solid var(--ink);border-radius:16px;box-shadow:4px 4px 0 var(--ink)}
+.install-card .grow{flex:1;min-width:230px}
+.install-card h2{margin-top:0}
+.install-help{display:none;width:100%;background:#fff;border:2px dashed var(--ink);border-radius:14px;padding:15px 18px;font-weight:700;line-height:1.7}
+.install-help.show{display:block}
+footer{margin-top:80px;border-top:2px solid var(--ink);padding-top:26px;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;font-weight:700}
+#backToTop{position:fixed;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;width:44px;height:44px;min-height:44px;padding:0;display:grid;place-items:center;border:2px solid var(--ink);border-radius:999px;background:var(--yellow);color:var(--ink);box-shadow:3px 3px 0 var(--ink);font-size:20px;font-weight:900;line-height:1;cursor:pointer;animation:backToTopIn .2s ease}
+#backToTop[hidden]{display:none}
+@keyframes backToTopIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+#backToTop:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+#backToTop:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+#backToTop:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media(max-width:900px){
+ .bento{grid-template-columns:1fr 1fr}.hero{grid-column:span 2}.builder,.grammar-bite{grid-column:span 2}
+ .grid{grid-template-columns:1fr 1fr}.about-grid,.booking-grid,.exam-grid{grid-template-columns:1fr}.rule-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+ .wrap{padding:0 13px 60px}.bento{grid-template-columns:1fr}.hero,.builder,.grammar-bite{grid-column:span 1;padding:24px}
+ .grid,.pos-grid,.rule-grid,.form-grid,.exam-meta{grid-template-columns:1fr}
+ .exam-q{font-size:19px}
+ section,.exam-panel,.exam-result{scroll-margin-top:196px}
+ .searchbar{flex-direction:column}.nav-links a{padding:8px 8px;font-size:13px}
+ .card{padding:20px}.hero h1{font-size:40px}
+ .table-wrap{overflow-x:visible}
+ table{min-width:0}
+ thead{display:none}
+ tr{display:block;border-top:2px solid var(--ink);padding:8px 0}
+ tr:first-child{border-top:0}
+ td{display:block;border-top:0;padding:6px 15px}
+ td:first-child{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<header>
-  <div><h1>Rahim Online Professional Academy</h1><span>Learn English • Speak with Confidence</span></div>
-  <a class="btn green" href="https://wa.me/93783589828?text=Hello%2C%20I%20want%20to%20learn%20English%20at%20Rahim%20Online%20Professional%20Academy." target="_blank">WhatsApp: 078 358 9828</a>
-</header>
-<main>
+<nav><div class="nav-in">
+<a class="brand" href="#top"><span class="brand-mark">RPA</span> Academy</a>
+<div class="nav-links">
+<a href="#about">About Teacher</a><a href="#book">Book a Class</a><a class="nav-exam" id="navExam" href="#exam">Online Class Exam</a><a href="#library">Library</a><a href="#grammar">Grammar</a>
+<a class="nav-cta" id="navJoin" href="#book">Join Online Class</a>
+</div></div></nav>
 
-<section class="card hero">
-  <h2>Learn English Online — Practice Every Day</h2>
-  <p>Learn new words, learn grammar, practice speaking, answer questions and play word games. Practice here, and learn live with your tutor on Google Meet.</p>
-  <div class="points">⭐ My Points: <span id="points">0</span></div>
-  <div><a class="btn" href="#learn">Start Learning</a><a class="btn purple" href="#games">Play Word Games</a></div>
-</section>
-
-<section class="card" id="classes">
-  <h2>Online Classes with a Live Tutor</h2>
-  <p>Choose a class. Tap the button, send me a message on WhatsApp, and I will deal with you and take your class online on Google Meet.</p>
-  <div class="grid">
-    <div class="class-card">
-      <h3>🗣️ Online Special Speaking Class</h3>
-      <p>Speak English with confidence. Practice speaking with your tutor, live on Google Meet. For beginners and intermediate students.</p>
-      <p class="price">Live on Google Meet • With online tutor</p>
-      <a class="btn green" href="https://wa.me/93783589828?text=Hello%2C%20I%20want%20to%20join%20the%20Online%20Special%20Speaking%20Class%20with%20a%20live%20tutor%20on%20Google%20Meet." target="_blank">Book Speaking Class on WhatsApp</a>
+<main class="wrap" id="top">
+<div class="bento">
+  <div class="card hero">
+    <span class="tag">Rahim Online Professional Academy</span>
+    <h1>Learn English.<br>Speak with confidence.</h1>
+    <p>1000 words with Pashto meanings, 1000 common sentences, 100 spoken structures, 100 speaking questions, 50 easy topics and full grammar — free for every student, with live online classes from Teacher Mubashir.</p>
+    <div class="searchbar">
+      <input id="heroSearch" type="search" placeholder="Search a word or grammar rule… e.g. brave, passive, tenses" aria-label="Search words and grammar">
+      <button class="btn blue" id="heroSearchBtn" type="button">Search</button>
+      <div id="searchResults"></div>
     </div>
-    <div class="class-card">
-      <h3>📖 Online Special Grammar Class</h3>
-      <p>Learn grammar step by step — tenses, articles, prepositions — with easy examples and practice questions.</p>
-      <p class="price">Live on Google Meet • With online tutor</p>
-      <a class="btn green" href="https://wa.me/93783589828?text=Hello%2C%20I%20want%20to%20join%20the%20Online%20Special%20Grammar%20Class%20with%20a%20live%20tutor%20on%20Google%20Meet." target="_blank">Book Grammar Class on WhatsApp</a>
+    <div class="stats">
+      <span class="stat"><b>1000</b> words</span><span class="stat"><b>1000</b> sentences</span>
+      <span class="stat"><b>100</b> structures</span><span class="stat"><b>100</b> questions</span><span class="stat"><b>50</b> topics</span>
     </div>
   </div>
-  <p class="small">Trainer: <b>Eng. Mubashir Ullah Rahim</b> • WhatsApp: 078 358 9828 • Classes on Google Meet — I will send you the Meet link after you book on WhatsApp.</p>
-</section>
 
-<section class="card" id="learn">
-  <h2>Learn &amp; Practice English</h2>
-  <div class="tabs">
-    <button class="tab active" onclick="showTab('vocab',this)">Vocabulary</button>
-    <button class="tab" onclick="showTab('grammar',this)">Grammar</button>
-    <button class="tab" onclick="showTab('speaking',this)">Speaking</button>
+  <div class="card word-day">
+    <span class="tag mint">Word of the Day</span>
+    <div class="big-word" id="wotdWord">brave</div>
+    <div class="phon" id="wotdPhon">adjective</div>
+    <div class="pashto" id="wotdPashto" dir="rtl" lang="ps">زړور</div>
+    <p class="muted" id="wotdDef">Not afraid. Ready to face danger or difficulty.</p>
+    <div class="row">
+      <button class="btn small blue" id="wotdListen" type="button">▶ Listen</button>
+      <button class="btn small" id="wotdToggle" type="button">Show example</button>
+    </div>
+    <div class="example-box" id="wotdExample"></div>
   </div>
 
-  <div id="tab-vocab">
-    <p>Tap a card to see the meaning. Learn 5 words, then try the quiz below.</p>
-    <div class="grid" id="flashcards"></div>
-    <button class="btn" onclick="nextWords()">Next 5 Words →</button>
+  <div class="card builder">
+    <span class="tag blue">Sentence Builder</span>
+    <h2>Put the words in order</h2>
+    <p class="muted">Tap the words to build a correct sentence. Tap a word in your answer to take it back.</p>
+    <div class="answer-line" id="builderAnswer" aria-label="Your sentence"></div>
+    <div class="row" id="builderBank"></div>
+    <div class="feedback" id="builderFeedback"></div>
+    <div class="row">
+      <button class="btn small mint" id="builderCheck" type="button">Check</button>
+      <button class="btn small" id="builderNext" type="button">New sentence</button>
+      <span class="muted" id="builderScore" style="font-weight:900"></span>
+    </div>
   </div>
 
-  <div id="tab-grammar" style="display:none">
-    <h3>Present Simple — for habits and facts</h3>
-    <p><b>I speak</b> English every day. <b>She speaks</b> English every day. <b>He plays</b> football on Friday.</p>
-    <p>Use <b>-s / -es</b> for he, she, it: speak → speaks, watch → watches.</p>
-    <h3>Past Simple — for finished time</h3>
-    <p><b>I studied</b> English yesterday. <b>She went</b> to school last week. <b>They played</b> football.</p>
-    <h3>Articles — a / an / the</h3>
-    <p><b>a</b> book (one, any book), <b>an</b> apple (a + vowel sound), <b>the</b> book (the book we know).</p>
-    <button class="btn" onclick="addPoints(5);alert('Good! +5 points for reading grammar. Now try the quiz.')">I finished reading grammar (+5 points)</button>
+  <div class="card progress-card">
+    <span class="tag">Your Progress</span>
+    <h2 style="color:#fff">Words learned today</h2>
+    <div class="progress-num"><span id="learnedCount">0</span><span style="font-size:22px"> / 20 goal</span></div>
+    <div class="bar"><i id="progressBar"></i></div>
+    <p class="muted" id="progressMsg">Open the word library below and tap “I learned this” on each new word. Small steps every day make strong English.</p>
+    <a class="btn yellow small" href="#library">Start learning ↓</a>
   </div>
 
-  <div id="tab-speaking" style="display:none">
-    <h3>Practice speaking — say it out loud</h3>
-    <p>1. Hello, my name is ______. I am from Afghanistan.<br>2. I learn English every day because I want to speak well.<br>3. My favourite subject is English. I like speaking practice.</p>
-    <p>Tap "Start Recording", speak for 10 seconds, then listen to yourself.</p>
-    <button class="btn" id="recBtn" onclick="toggleRec()">🎤 Start Recording</button>
-    <audio id="recAudio" controls style="display:none;width:100%;margin-top:10px"></audio>
-    <p class="small" id="recMsg"></p>
+  <div class="card grammar-bite">
+    <span class="tag pink">Quick Grammar Bites</span>
+    <h2 id="biteTitle">Affect vs. Effect</h2>
+    <p class="muted" id="biteText" style="font-size:16px"></p>
+    <p style="font-weight:900" id="biteQ"></p>
+    <div class="quiz-opts" id="biteOpts"></div>
+    <div class="feedback" id="biteFeedback"></div>
+    <div class="row"><button class="btn small" id="biteNext" type="button">Next bite →</button></div>
+  </div>
+
+  <div class="card" style="background:var(--blue-soft)">
+    <span class="tag blue">Live Online Classes</span>
+    <h2>Learn with Teacher Mubashir on Google Meet</h2>
+    <p class="muted">Special Speaking Class and Special Grammar Class, taught live by your teacher. Book your seat on WhatsApp in one minute.</p>
+    <div class="row"><a class="btn blue" href="#book">Book my class</a></div>
+  </div>
+</div>
+
+<div class="card install-card" id="installCard">
+  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAARbUlEQVR4nO2de3QUVZ7Hv91JOt15JyQQTQKBAIYAroFBwiuIhhAJERVYeYke1mF1xDmHHUZ0RtFhznoc3NnxuDgoOA7OcdmRqIDIKwjIOoHAqiBgDGBICCEEA6FD55109/7RTafT3VVd1bceqc7vc/ijqbp963bdT373Vd1XZz83DQQRKHq1C0BoGxKIYIIEIpgggQgmSCCCCRKIYIIEIpgggQgmSCCCCRKIYCJU7gsk5JyV+xIEP41lY+TLXCfTWhh50weRwySJBSJvNIGEJkkmEKmjOSTRSBqB+O2RtQ0m+JG7aiQQyGcRSZo+iBw1xSQQqaNFpK21wAXyLgepoyGkqr4AJxLJHq3jXV+BDYMCEYjsCQ4kcYh1JprU0TSO6mOZghEdgWi+J7gRW7/iBPLIncJPcOBRj6IcEiEQ2RPEBOxQgKMwsif4kHcYT12f/obAGg8kAlH4CVYCqFl6IpFgQpBA7tGMwk9w416/QloxikAEEyQQwYR/gWj81Z/xW/viIhB1gPoDomqZmjCCCRKIYIIEIpgggQgmSCCCCRKIYIIEIpgggQgmSCCCCRKIYIIEIpgggQgmZP+JO35oqZ8ddVe41RGIvJEQ181UxSSlBSJ15MNxbxXWSNE+ENmjAArfZOUikM8Pljq7UbECBCu1exI8jiTknFUsDikkkLc9pI5UOO6kh0aKOaSEQB72kDpy4K2RMg7J3gcie5TE4/Yq0B9StBNN9iiAwg7JKxANu/oCstaCchGIwo9ieN9q+RyitbD+gkwOySiQe4kp/CiMYjecIlA/Qo4gRAIRTJBABBMkUP9C8lZM5QfKHNw/Hm+uEprYZkdbB1rb0daOuuuouorKKzh2BpevyXhRAHY7WtrR3IrmNly+hvIqlFfjxPfo6BJ3XQfDU/Hp637SfF6K32wMJHMl6RMCiUKvQ6QRkUYAGJyMnNurPT/W4uND2HYQ3VZZrqvTIcqEKBMADE/FjPEAYGnFnqP4+wFUXhGX20MC9kjKm4B//yta2sWXVUGCpwkbnooXlmHnevzTCOUuGh2Bx/JQ/BpWzkeY4D9GvR6FU/wnMxow816W0ilB8AjkIG0QNr+ISco+2xkaghUP44OXnfHJL5PHIilOUEohgUpdgk0gAEYD/rAScVFKX3dMBt5eDaPBf8q5uULzHJ+JlCSWQslOEAoEIC4KK+ercN3su7DiYT9poiNw3zihGep0fT0IBadAAGblICREhesue9BPzCjIQXiYiAyLpkKnYyyUjGhgFLbidZTdnrzQ6xFpROpATBqLpQVIjOV8V2wU7h6Ok+ckuCgAnQ6RJqTfgdx7sDgfMZGcbzSE4ZHp2PAxZwKxESV1ILJH4ttAP4jcaCwC2WywtOKHary/C/NfxJUGvsRpAyW7rt2O5lacrcSfP8EjL6D6Kl/i3GzOU0OSOQeJ5mbOdwnvMymPxgRyp/EWNu/kSzCAOz6x0HATz2+A3c6ZIHMI53CMR4W3P0aD2fep/ImC+uaqoGGBAHxdwXfWIFv7XHEJ5dV8CXy6q9dhDsf0T7cV+8tQctz32UgjHpggroSKoW2BbrUEfpaRi7xTzwm+BJqQheQBvtOXnoa5GbuPcmbYZ8di2haIf7LnYp2Ml9aLHxnxtF97jgLA2UrUcKzoTRyNQZ7fH+wTaFugCaM4T3V04WyljJcelsJ39kaT55EII/I4mqHWdhz+xvl67zHfafQ6FE0VVUCF0LBAibF4ai7n2ZLjMi5DZqYjcwhfghtmzyP593J2hA9/g/ZO5+s9WmvFNCaQXoeoCIxKx/IiFL+GOzi6FO2dePsTucqQFI/1z/JN7lVU+3CXp/rduz5Vdaio9p0s/Q6MzRBcSqXQwETiphfEpbfZsXYT6niniMSi0yHSiCHJyM3Gkll8E4kAjpzyPJKShPGZvhPfvIVjvZ/x2nMMmem+E8/NxRk52+UA0IBAomhuw9pN+OL/WPMRa62Lzi7sOOJ58KFpnBGr5ASsvR9g2nsMqxb6Tl+Qg/UfojOgR9hkQmNNGA9WKz77Co++IIE9LPxtr4/5cZ7+7+5SzyPXGjkXLmIiRSzEKkOQCFT7E5atw0vvov6GmsX47gI27fA8OO4upHIsqtQ14NQFH8c11JUOEoFSB+Jva7HmcRjELHRLy/dVeOaNnvGUC77pH45Be8kJzgdzp97Nt4SsPEEiEICQECyZhY3PI1zxZSOrFe/vwpPr0NzqeSrcgPyJnG/kmnpuakbpad+nBD4OqxjBI5CDCaPw+58rd7nmVhQfwoLf4s2PfH89I2+C8/l/b87XoLKWM2ettGIaGIW5Hs0JD8OgBEwcjScKMXgQZ/qCSfjqO+z6h8TFsNvR1oHmNlhaUXsN5dX4/iKOl6PDq81yh6eyRw7G6Q8DKcmINGSmc04XKYwGBHLR0YWaa6i5hs/+gT/+Ern3cKZcvRhffguLV4MiHI8HygLDobsczJ3WVwTSZBPW0YnVb/HF//gYLC9SsEAcFE0NZM1VCIWTEarGA7veaFIgAO2dWLuZ76muxflIiFGwQL6Qb/kzLhrT7pErc1FoVSAAZyqxv4zzrCkcTxYqWBovxmZg6J0y5t9HutIaFgjAxu2wcQehx/IQF61gaXoj94PM07PV/HQutC1QVR1K+IPQbAVL44YhDAU58l4iNASzJ8l7CUHFULsArLy7A7NyOJcqF87Elt18X3iQifvGca7Y2+x4YKWPJ864eOlJ/HOe71MPTcPWkkCKJyHajkAAKq/wrZ5GGLFMjSDE00H5+gcR9gDYz/GkPYCsochIFZGVHGheIADvbOcbji3KR6yy35MfEIspYznPcn31gotvKviEm6t2VzoYBLpwGYe+4TwbacTjBQqWBpgzhfNb1TYbDoh82sRmx0HutxROgV7VOgwGgQC8u53v7GJ/zxBKC0/7daIcN2+JzrDkBOeppDhM5o52ChAkAlVcwpFvOc9GmbBUqSCUmY4RaZxneTo0PHxdgUZu7dSdEAoSgQC8wxuEls5CdIQSxeDplFitfI0RDzYb30BhxniFPppPdPZzfgR2/11PUftP0S/Vq4v3ToYOhFSi8EoPnghEqAIJRDBBAhFMkEAEEyQQwQQJRDBBAhFMyCiQ+/wB15wEIROK3XCKQAQTyglEQUgxlLzV8gokaumD0CKKNmEUhBSA/yZL/ictu0AeJSaHZEX526vEQ/WNZWPcV3cdH5LW56VFrb9Mhb6V4eEQSCPpEK6OHF1S5b7W4+0QqEXTPop2omlQpiIy3XylJxLJIVWQ77arMBNNDimMrDdcnaUMckgx5L7Vqq2FkUMKoMBNVvPHFRwfz3toRrCj2N+n+r/O4fqoZBI7ysd19QVyQY2aFqHngQgmSCCCCRKIYIIEIpgggQgmSCCCCRKIYIIEIpgggQgmSCCCCRKIYIIEIpjoQ4upj6+p2X2k59dsy/4+YmR6uM+Ube22rbvNB45azpxvb2zqDgvVJcWHDk0zzLg3al5+XHKi54cSkvOFSx0TH+vZgjs0RGcw6OKiQ9KSw7JHmRYVxo8daeRJ70GIXtdwdLTPlJnDwo9uHeGeuKvbPuahcw2N3a4jVQdGGcP1U5dcqLzcCUCnw75NwyaM7fktVrsdc56pOnaqxfHfzevS5uWrs5dzX4lAZov1wFGL+5Ft+8w+Ux4+3nzPo+d//UZdSanlakNXR6e9udVWdaXzUFnzy2/V7/1fzx9UFp6zO91We2ubre6nruOnW9/56Mb0ZT8+9fLlljabqA/lk4qLHaUnW9yP7DzY5G6Pg3CD7k8vpjg2kbHbser1um5rz34OWz+/6bInb1K0Wvag7wi044umzq5eG14U7zN774BRUmpZsKracbuTE0M3vpJ6Yd+oK19mnfhoxIfrBy8ujDeGe34igTm78+QjCY1lYy4fzip5b9iCWXGOg58eaJr7bFVHp493OtK7/3OFH5+893Ejz39dTB0XubQo3vG6vLL9z1tvOF7fMFtf2VDveB1h0v9xjZz72vmjrwjkigrhYc6dmy7Xd5V91+sv1Wyx/uurtTYbAMRGh+zdNOyxB+MGxIWYjPrhQ8Jn58ZseDllUWFcADn7JNKk/9mYiHd/l7rmqYGOI9+Wt63bWB/Ap/Ngz5Fb1647Q86Z8+0nznDuDrzuueRBt1vkP/zlp5qrnQDW/tfVxiar4+BLTw9KSw5jL1LA9AmBaq52Hj/tvIlPL0x0RZFt+3ptU/P+J41NFueN+7cnkobcaZAqZ35WL09KTzG4ynDzllX4ez0Yl2UC0NVt37LDGXU2FTvjyvjRJu/0sdEh63/lDDBt7bbn/+Nq6cmW/9ltduW2YsGAgAsjCX1CoG37mlxtyoKC2AdynNsz7TzYq/Vx78o8nCeo1ReYMz8hel3RDOcGvh2d9q++9h+9uJiXH5cQGwLggx2N3Va72WL9pKQJwLBUwwM5vjewLJoRM+c+59VLSi3L1tQ4XoeF6t76bYq6W/WgjwhUfLuVGZpiyMowzs513i+zxVpS2iPNjzUdjhcRJr3AuC0wZ7/cNbRn1Hb+UofH2S3bGxNyzrr/++VrV3zmYzTolhTFA6i/3r3niOXDz262d9gA/Mu8AVybLgJYv/rOmCjnBlKu+Pfc0sSsDCPne5RCfYFO/tB24XaVzJkRA6BgWnRoiPN2FruNmJoszkFQVISgYgvP2S9Rpp4NwCwtgTdhAJY/muAIG5uKb7z/aSMAk1G/eE4cz1uSE0NffXaQ+5GMweG/Xj6QpRhSob5A2/aaXa/nTI8BEB8TMjnbOedRUmpx9Xtio52lbWkVNJwWnrNfLK09KV3BwIX3KOyt36RwZTXkTkPepGgAR0+2VF/pBDA/PzY2mmOHuts88XCCo//kYP2v7gg3cIcsBVFZIKvN/ukXzv7soMTQn41x1m7h9Nt9ji77zkPOqZ3hg53tSEub7XJ9l4Q5+6XiYk+zNXKI7+lN4fy8d8/3qfn+O8I6HTLSeq6bMdj/AEIZVJ6JPny82TWHdu1694BJPr4atm2fednceAAzJ0e7hlQ7vmh6bmmiVDnzY7XZP//SqVq4QTd1POvuh/dPjBqWarhY2wlg4t0RHnPc2kLlCCRkOH3sVEttfReA5fMSXKH+Tx80XKrrlCpnft74S8+1ls9LiI/x09z4RafD8nnOH0YSEn76MmpGoJY2m2uJ6tGZse/9vtdWkeerO3IWXgBgt6N4v3nVE0lx0SHvvJK65PlLNhvMFuuDKy6+ujJ55uRoU7iurqH7x0sdu768NSU7cuHsOLE5+yxea5utvLJ9c3Fj8X6z48i4LNPaZ5Il+ey/WJT4i0V8EVQrqCnQrsO32tqd3WFX18TFyPTwjDSDYzVx2z5nNc+aGr3tP9Of+V1tw83u+uvdT79a6/GucaNMgeXszpbtjVu2ey4vzMuPffPFFJ9dV5/pD/41I3uUj7nBIENNgVyLDIYwnWNg4sGDuTEb/vs6gHNVHafPt9890gjg/pyoU9tHbt1tLim1nDnfdrPJGhqqS0oIHZpqmHFvVMG06IBzdkevR7hBHx8TkpYcNi7LtHhO/OjhGu6pyIeMe6YS2oX2TCUUggQimCCBCCZIIIIJEohgggQimCCBCCbECUS/g9kfEFXL/gWiycP+jN/apyaMYIIEIpgQJJB7HKNuUHAjdumTIhDBRCACURAKVgKoWaEC0VisvyGwxgNswigIBR+B1akIgTyUJIeCCY/aFN7giItA5FBQErA9CKAJo85QcCO2flkfqnfIS1ZpFPY2JJBOtLcu1JZpEe9aCyAQBDgKI4e0jiT2QMjXekQVIuByEIohba0xCeSANNIKctSUBALBX/tFMqmI3FUjjUCgPpAGkeQPWzKBHJBGmkDCNkFigVyQSX0QOfoScgnkgkxSHVn7oLILRAQ39EQiwQQJRDBBAhFMkEAEEyQQwQQJRDBBAhFMkEAEEyQQwcT/A0QXN5Emcx9jAAAAAElFTkSuQmCC" alt="RPA Academy app icon">
+  <div class="grow">
+    <span class="tag mint">Free App for Students</span>
+    <h2>Install RPA Academy on your phone</h2>
+    <p class="muted" style="margin:0">Free for every student. Install it once from your browser, then open RPA Academy from your home screen like a real app — words, grammar, classes and your monthly exam in one place.</p>
+  </div>
+  <button class="btn mint" id="installBtn" type="button">Install App — Free</button>
+  <div class="install-help" id="installHelp">
+    <b>Android (Chrome):</b> tap the ⋮ menu at the top of Chrome, then tap <b>Install app</b> or <b>Add to Home screen</b>.<br>
+    <b>iPhone (Safari):</b> tap the Share button, then tap <b>Add to Home Screen</b>.<br>
+    Then open <b>RPA Academy</b> from your home screen.
+  </div>
+</div>
+
+<section id="about">
+  <div class="sec-head"><span class="tag mint">About Your Teacher</span>
+  <h2>Meet Teacher Mubashir</h2>
+  <p>The founder of Rahim Online Professional Academy — an English teacher who believes every student can speak English with confidence, step by step.</p></div>
+  <div class="about-grid">
+    <div class="card about-main">
+      <span class="tag">Founder · RPA Academy</span>
+      <h3>Engineer Mubashirullah Rahim</h3>
+      <p>Mubashirullah Rahim, son of Engineer Rahimullah Rahim, is from Sokhrud district of Nangarhar and currently lives in Zerani village. He is an English teacher and is learning AI engineering.</p>
+      <p>He also graduated from Nangarhar school. He graduated in English from Aghas Educational Center in 2018 and from Noor Academy in 2023. He has been teaching English for three years in different courses, and he currently teaches at Nice Institute. He can teach all levels — basic, intermediate and high level, as well as Special Speaking and Special Grammar.</p>
+      <p>He is studying at Nangarhar Mechanical Institute, with his major focus on learning AI. Through his computer science field, he loves building websites and applications that give online learners and English students more support and information. Three months ago, he launched RPA Academy as a professional website for English learners.</p>
+    </div>
+    <ul class="fact-list">
+      <li><b>Education:</b> Graduate of Nangarhar school; English graduate of Aghas Educational Center (2018) and Noor Academy (2023).</li>
+      <li><b>Teaching:</b> Three years of experience; currently teaching at Nice Institute, from basic to high level, including Special Speaking and Special Grammar.</li>
+      <li><b>Studying:</b> At Nangarhar Mechanical Institute, with a major focus on AI engineering and computer science.</li>
+      <li><b>RPA Academy:</b> Launched three months ago to help online learners and English students learn with confidence.</li>
+    </ul>
   </div>
 </section>
 
-<section class="card" id="quiz">
-  <h2>Quick Quiz — Answer the Questions</h2>
-  <p>10 questions. Tap an answer — you get the result at once. +2 points for each correct answer.</p>
-  <div id="quizBox"></div>
-  <p class="score" id="quizScore"></p>
+<section id="book">
+  <div class="sec-head"><span class="tag">Online Class Booking</span>
+  <h2>Book your online class</h2>
+  <p>Choose your class, fill the short form, and send it to Teacher Mubashir on WhatsApp. He will reply with your class time and Google Meet link.</p></div>
+  <div class="booking-grid">
+    <div class="card class-card speaking"><span class="tag">Most Popular</span>
+      <h3>Online Special Speaking Class</h3>
+      <ul><li>Speak English every lesson — questions, topics and discussion</li><li>100 spoken structures and 100 speaking questions</li><li>Pronunciation and sentence correction by your teacher</li><li>Live on Google Meet</li></ul>
+    </div>
+    <div class="card class-card grammar-c"><span class="tag mint">Build Strong Grammar</span>
+      <h3>Online Special Grammar Class</h3>
+      <ul><li>Parts of speech, all 12 tenses, active &amp; passive voice</li><li>Direct &amp; indirect speech and clauses, in full detail</li><li>Clear rules, many examples, practice in every lesson</li><li>Live on Google Meet</li></ul>
+    </div>
+  </div>
+  <form class="card booking" id="bookingForm">
+    <h3 style="font-family:'Archivo Black',sans-serif;font-size:24px;margin-top:0">Booking form</h3>
+    <div class="form-grid">
+      <label>Your name<input id="bkName" required placeholder="e.g. Ahmad Rahimi"></label>
+      <label>Your WhatsApp number<input id="bkPhone" placeholder="e.g. 07xx xxx xxx"></label>
+      <label>Choose your class<select id="bkClass">
+        <option>Online Special Speaking Class</option><option>Online Special Grammar Class</option>
+        <option>Speaking + Grammar (both)</option><option>Exam preparation</option></select></label>
+      <label>Your English level<select id="bkLevel">
+        <option>Beginner (A1–A2)</option><option>Intermediate (B1–B2)</option><option>Advanced (C1)</option><option>I don't know my level</option></select></label>
+      <label>Best day for you<select id="bkDay">
+        <option>Saturday</option><option>Sunday</option><option>Monday</option><option>Tuesday</option>
+        <option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Any day</option></select></label>
+      <label>Best time for you<input id="bkTime" placeholder="e.g. 7:00 PM Kabul time"></label>
+      <label class="full">Your goal (optional)<textarea id="bkGoal" rows="2" placeholder="e.g. I want to speak English fluently for my job."></textarea></label>
+    </div>
+    <div class="row">
+      <button class="btn mint" type="submit">Send booking on WhatsApp</button>
+      <button class="btn" type="button" id="bkCopy">Copy booking message</button>
+      <span class="feedback" id="bkFeedback" style="margin:0"></span>
+    </div>
+    <p class="muted">Teacher's WhatsApp: <b>+93 783 589 828</b>. Classes are live on Google Meet with Teacher Mubashir.</p>
+  </form>
 </section>
 
-<section class="card" id="games">
-  <h2>Word Games — Learn While You Play</h2>
-  <h3>Game 1: Word Scramble</h3>
-  <p>Unscramble the letters to make an English word.</p>
-  <p><b>Scrambled:</b> <span id="scrambled" style="font-size:1.4rem;letter-spacing:4px">—</span></p>
-  <input id="scrambleAns" placeholder="Type the word here">
-  <button class="btn" onclick="checkScramble()">Check</button>
-  <button class="btn ghost" onclick="newScramble()">New Word</button>
-  <p id="scrambleMsg"></p>
-  <h3>Game 2: Match the Word to its Meaning</h3>
-  <p>Tap a word, then tap its correct meaning.</p>
-  <div id="matchWords"></div>
-  <div id="matchMeans"></div>
-  <p id="matchMsg"></p>
-  <button class="btn ghost" onclick="newMatch()">New Match Game</button>
+<section id="exam">
+  <div class="sec-head"><span class="tag pink">Special Menu · Monthly Exam</span>
+  <h2>Online Class Exam</h2>
+  <p>Every month, Teacher Mubashir puts the new exam information here. Read this month's exam information, then take your exam when your teacher tells you to start.</p></div>
+
+  <div class="exam-grid">
+    <div class="card exam-info">
+      <span class="tag pink">This Month's Exam</span>
+      <h3 id="examTitle">Speaking Class Monthly Exam</h3>
+      <p class="muted" id="examIntro" style="font-size:16px">This month's exam checks your speaking answers, grammar and vocabulary from your online class lessons. Answer all 50 questions carefully.</p>
+      <div class="exam-meta">
+        <div><b>Month</b><span id="examMonth">December 2026</span></div>
+        <div><b>Class</b><span id="examClassInfo">Online Special Speaking Class</span></div>
+        <div><b>Date &amp; time</b><span id="examWhen">Announced by Teacher Mubashir in class and on WhatsApp</span></div>
+        <div><b>Topics</b><span id="examTopics">Speaking answers, grammar and vocabulary from this month's lessons</span></div>
+        <div><b>Questions</b>50 questions</div>
+        <div><b>Marks &amp; time</b>100 marks · 60 minutes</div>
+      </div>
+      <p class="muted" id="examInstructions" style="margin-top:16px"><b>Instructions:</b> Choose one answer for every question. Each correct answer gives you 2 marks. Work alone and do not use a dictionary.</p>
+    </div>
+
+    <div class="card" id="examStartCard">
+      <span class="tag blue">Take Your Exam</span>
+      <h2>Ready, student?</h2>
+      <ol class="exam-steps">
+        <li>Write your name and choose your class.</li>
+        <li>Tap <b>Start exam</b> — your 60 minutes will begin.</li>
+        <li>Answer all 50 questions, then submit.</li>
+        <li>See your marks and send your result to your teacher on WhatsApp.</li>
+      </ol>
+      <div class="form-grid" style="grid-template-columns:1fr">
+        <label>Your full name<input id="examName" placeholder="e.g. Ahmad Rahimi" autocomplete="name"></label>
+        <label>Your class<select id="examClass">
+          <option>Online Special Speaking Class</option><option>Online Special Grammar Class</option>
+          <option>Speaking + Grammar (both)</option></select></label>
+      </div>
+      <div class="row">
+        <button class="btn pink" id="examStart" type="button">Start exam · 60 minutes</button>
+        <span class="feedback" id="examStartFeedback" style="margin:0"></span>
+      </div>
+      <p class="muted">50 questions · 100 marks · 2 marks for each correct answer.</p>
+    </div>
+  </div>
+
+  <div class="card exam-panel" id="examPanel" hidden>
+    <div class="exam-top">
+      <div><span class="tag pink" id="examQCat">Grammar</span>
+      <h3 style="font-family:'Archivo Black',sans-serif;font-size:24px;margin:10px 0 0" id="examQCount">Question 1 of 50</h3></div>
+      <div class="exam-timer" id="examTimer" aria-label="Time remaining">60:00</div>
+    </div>
+    <div class="exam-bar"><i id="examBar"></i></div>
+    <div class="count-line" id="examAnswered">0 of 50 answered</div>
+    <p class="exam-q" id="examQuestion"></p>
+    <div class="exam-opts" id="examOpts"></div>
+    <div class="row">
+      <button class="btn small" id="examPrev" type="button">← Previous</button>
+      <button class="btn small blue" id="examNext" type="button">Next →</button>
+      <button class="btn small mint" id="examSubmit" type="button">Submit exam</button>
+    </div>
+    <div class="exam-warn" id="examWarn"></div>
+    <div class="q-grid" id="examQGrid" aria-label="Go to a question"></div>
+  </div>
+
+  <div class="card exam-result" id="examResult" aria-live="polite">
+    <span class="tag mint">Your Result</span>
+    <div class="exam-score"><span id="examScore">0</span><span style="font-size:26px"> / 100 marks</span></div>
+    <p style="font-weight:900;font-size:18px;line-height:1.55" id="examResultMsg"></p>
+    <p class="muted" id="examResultDetail"></p>
+    <div class="row">
+      <button class="btn mint" id="examSend" type="button">Send result to teacher on WhatsApp</button>
+      <button class="btn" id="examCopy" type="button">Copy result</button>
+      <button class="btn yellow" id="examRetake" type="button">Take exam again</button>
+      <span class="feedback" id="examCopyFeedback" style="margin:0"></span>
+    </div>
+    <h3 style="font-family:'Archivo Black',sans-serif;font-size:24px;margin:28px 0 0">Check your answers</h3>
+    <div class="review-list" id="examReview"></div>
+  </div>
 </section>
 
-<section class="card">
-  <h2>Speaking Exam — 50 Questions, 100 Marks</h2>
-  <p>Ready for your exam? Take the Special Speaking Class Exam — 60 minutes, with microphone check and voice recording.</p>
-  <a class="btn purple" href="exam.html">Take the Speaking Exam →</a>
+<section id="library">
+  <div class="sec-head"><span class="tag blue">Free Student Library</span>
+  <h2>Learn every day</h2>
+  <p>Search, listen and practise. Tap <b>Listen</b> to hear the English, and tap <b>I learned this</b> to grow your daily progress.</p></div>
+  <div class="tabs" id="libTabs">
+    <button class="tab active" data-tab="words" type="button">1000 Words · Pashto</button>
+    <button class="tab" data-tab="sentences" type="button">1000 Sentences</button>
+    <button class="tab" data-tab="structures" type="button">100+ Spoken Structures</button>
+    <button class="tab" data-tab="questions" type="button">100 Questions</button>
+    <button class="tab" data-tab="topics" type="button">50 Topics</button>
+  </div>
+  <div class="lib-tools">
+    <input id="libSearch" type="search" placeholder="Search in this section…" aria-label="Search library">
+    <select id="libFilter" aria-label="Filter"></select>
+  </div>
+  <div class="count-line" id="libCount"></div>
+  <div class="grid" id="libGrid"></div>
+  <div class="more-wrap"><button class="btn yellow" id="libMore" type="button">Show more</button></div>
 </section>
 
-</main>
+<section id="grammar">
+  <div class="sec-head"><span class="tag pink">Modern Grammar · Full Details</span>
+  <h2>Grammar, explained deeply</h2>
+  <p>From standard grammar books, in simple English: parts of speech with all their kinds, all 12 tenses, active and passive voice, direct and indirect speech, and clauses.</p></div>
+  <div class="grammar-nav">
+    <a href="#g-pos">Parts of Speech</a><a href="#g-tenses">12 Tenses</a><a href="#g-voice">Active &amp; Passive</a>
+    <a href="#g-speech">Direct &amp; Indirect</a><a href="#g-clauses">Clauses</a>
+  </div>
+
+  <div class="g-block" id="g-pos"><h3>1 · Parts of Speech</h3>
+  <p class="intro">Every English word does a job in a sentence. There are 8 main parts of speech. Learn each part, its kinds, and how to use it — this is the foundation of all grammar.</p>
+  <div class="pos-grid">
+    <div class="pos"><h4>1. Noun — a person, place, thing or idea</h4>
+      <ul><li><b>Proper noun</b> (special name, capital letter): Kabul, Ahmad, Pashto.</li>
+      <li><b>Common noun</b> (general name): city, boy, language.</li>
+      <li><b>Abstract noun</b> (idea you cannot touch): love, freedom, happiness, knowledge.</li>
+      <li><b>Collective noun</b> (a group as one): team, family, class, group.</li>
+      <li><b>Material noun</b> (what things are made of): gold, wood, water, glass.</li>
+      <li><b>Countable</b> (one, two, three…): book/books, student/students. <b>Uncountable</b> (no plural): water, rice, information, advice.</li></ul>
+      <p>Example: <i>The <b>students</b> of <b>Kabul</b> love <b>knowledge</b>.</i></p></div>
+    <div class="pos"><h4>2. Pronoun — replaces a noun</h4>
+      <ul><li><b>Personal:</b> I, you, he, she, it, we, they / me, him, her, us, them.</li>
+      <li><b>Possessive:</b> mine, yours, his, hers, ours, theirs. (my/your/his are possessive adjectives.)</li>
+      <li><b>Reflexive:</b> myself, yourself, himself, herself, ourselves, themselves — <i>He taught <b>himself</b>.</i></li>
+      <li><b>Demonstrative:</b> this, that, these, those.</li>
+      <li><b>Interrogative:</b> who, whom, whose, what, which.</li>
+      <li><b>Relative:</b> who, whom, whose, which, that — joins clauses.</li>
+      <li><b>Indefinite:</b> someone, anyone, nobody, everything, each, many.</li></ul>
+      <p>Example: <i>Ahmad is my friend. <b>He</b> helps <b>me</b> every day.</i></p></div>
+    <div class="pos"><h4>3. Verb — an action or a state</h4>
+      <ul><li><b>Action verb:</b> run, write, teach. <b>Linking verb:</b> be, seem, become, feel — <i>She <b>is</b> happy.</i></li>
+      <li><b>Auxiliary (helping) verb:</b> be, have, do — <i>He <b>has</b> finished.</i></li>
+      <li><b>Modal verb:</b> can, could, may, might, must, should, will, would — ability, permission, duty, advice.</li>
+      <li><b>Transitive</b> (needs an object): <i>She reads <b>a book</b>.</i> <b>Intransitive</b> (no object): <i>She sleeps.</i></li>
+      <li><b>Regular:</b> play–played–played. <b>Irregular:</b> go–went–gone, teach–taught–taught.</li>
+      <li><b>Phrasal verb:</b> verb + particle: wake up, look after, give up, find out.</li></ul>
+      <p>Example: <i>We <b>must practise</b> speaking every day.</i></p></div>
+    <div class="pos"><h4>4. Adjective — describes a noun</h4>
+      <ul><li><b>Descriptive:</b> a <b>brave</b> student, a <b>beautiful</b> city.</li>
+      <li><b>Quantitative:</b> many students, much water, few books, some time.</li>
+      <li><b>Demonstrative:</b> this book, those students.</li>
+      <li><b>Possessive:</b> my book, their house.</li>
+      <li><b>Interrogative:</b> Which class? Whose pen?</li>
+      <li><b>Degrees:</b> big → bigger → the biggest; good → better → the best.</li>
+      <li><b>Order before a noun:</b> opinion–size–age–colour–origin–material: <i>a beautiful big old red Afghan carpet</i>.</li></ul>
+      <p>Example: <i>It is a <b>useful, modern</b> book.</i></p></div>
+    <div class="pos"><h4>5. Adverb — describes a verb, adjective or adverb</h4>
+      <ul><li><b>Manner</b> (how?): quickly, carefully, well — <i>He speaks <b>clearly</b>.</i></li>
+      <li><b>Time</b> (when?): now, yesterday, soon, already.</li>
+      <li><b>Place</b> (where?): here, there, everywhere, abroad.</li>
+      <li><b>Frequency</b> (how often?): always, usually, often, sometimes, never.</li>
+      <li><b>Degree</b> (how much?): very, quite, too, enough, almost.</li>
+      <li><b>Reason / result:</b> therefore, consequently, so.</li></ul>
+      <p>Example: <i>She <b>usually</b> studies <b>carefully</b> at night.</i></p></div>
+    <div class="pos"><h4>6. Preposition — shows relation</h4>
+      <ul><li><b>Place:</b> in Kabul, on the table, at school, under the tree, between two houses.</li>
+      <li><b>Time:</b> at 7 o'clock, on Friday, in June, since 2020, for two years, until tomorrow.</li>
+      <li><b>Direction:</b> to school, from home, into the room, through the city.</li>
+      <li><b>Other:</b> with a pen, without fear, about English, for my family, by bus.</li></ul>
+      <p>Example: <i>The class starts <b>at</b> seven <b>on</b> Friday <b>in</b> the evening.</i></p></div>
+    <div class="pos"><h4>7. Conjunction — joins words and clauses</h4>
+      <ul><li><b>Coordinating</b> (FANBOYS): for, and, nor, but, or, yet, so — <i>I study hard, <b>so</b> I improve.</i></li>
+      <li><b>Subordinating:</b> because, although, if, when, while, since, unless, so that — <i><b>Although</b> it was hard, he continued.</i></li>
+      <li><b>Correlative</b> (pairs): both…and, either…or, neither…nor, not only…but also.</li></ul>
+      <p>Example: <i><b>Both</b> speaking <b>and</b> grammar are important.</i></p></div>
+    <div class="pos"><h4>8. Interjection — strong feeling</h4>
+      <ul><li>Wow! Oh! Alas! Hurrah! Bravo! Ouch!</li>
+      <li>It stands alone and takes an exclamation mark: <i><b>Wow!</b> Your English is excellent.</i></li>
+      <li><b>Also know:</b> articles <b>a / an / the</b> and determiners (this, some, every) come before nouns: <i><b>the</b> book, <b>a</b> student, <b>every</b> day</i>.</li></ul>
+      <p>Example: <i><b>Bravo!</b> You passed the exam.</i></p></div>
+  </div></div>
+
+  <div class="g-block" id="g-tenses"><h3>2 · All 12 Tenses</h3>
+  <p class="intro">Three times (present, past, future) × four forms (simple, continuous, perfect, perfect continuous) = 12 tenses. Learn the structure, the use, and the signal words for each one.</p>
+  <div class="table-wrap"><table><thead><tr><th>Tense</th><th>Structure</th><th>Use</th><th>Example</th><th>Signal words</th></tr></thead>
+  <tbody id="tenseBody"></tbody></table></div></div>
+
+  <div class="g-block" id="g-voice"><h3>3 · Active &amp; Passive Voice</h3>
+  <p class="intro"><b>Active:</b> the subject does the action — <i>The teacher explains the lesson.</i> <b>Passive:</b> the subject receives the action — <i>The lesson is explained by the teacher.</i> Use the passive when the action is more important than the doer, or the doer is unknown.</p>
+  <div class="table-wrap"><table><thead><tr><th>Tense</th><th>Passive structure (be + past participle)</th><th>Active → Passive example</th></tr></thead><tbody>
+    <tr><td>Present simple</td><td>am / is / are + V3</td><td>He writes letters. → Letters <b>are written</b> by him.</td></tr>
+    <tr><td>Present continuous</td><td>am / is / are being + V3</td><td>She is teaching English. → English <b>is being taught</b> by her.</td></tr>
+    <tr><td>Present perfect</td><td>has / have been + V3</td><td>They have built a school. → A school <b>has been built</b>.</td></tr>
+    <tr><td>Past simple</td><td>was / were + V3</td><td>He wrote the book. → The book <b>was written</b> by him.</td></tr>
+    <tr><td>Past continuous</td><td>was / were being + V3</td><td>We were playing football. → Football <b>was being played</b>.</td></tr>
+    <tr><td>Past perfect</td><td>had been + V3</td><td>She had finished the work. → The work <b>had been finished</b>.</td></tr>
+    <tr><td>Future simple</td><td>will be + V3</td><td>They will open the academy. → The academy <b>will be opened</b>.</td></tr>
+    <tr><td>Future perfect</td><td>will have been + V3</td><td>He will have completed the course. → The course <b>will have been completed</b>.</td></tr>
+    <tr><td>Modal verbs</td><td>can / must / should + be + V3</td><td>You must do homework. → Homework <b>must be done</b>.</td></tr>
+    <tr><td>Questions</td><td>Be-verb + subject + V3?</td><td>Did he write it? → <b>Was it written</b> by him?</td></tr>
+  </tbody></table></div>
+  <div class="rule-grid">
+    <div class="rule"><h4>How to change active → passive</h4>1. The object becomes the new subject.<br>2. Use the correct form of <b>be</b> in the same tense.<br>3. Add the <b>past participle (V3)</b>.<br>4. Add <b>by + doer</b> only if it is important.</div>
+    <div class="rule"><h4>When to use the passive</h4>• The doer is unknown: <i>My phone was stolen.</i><br>• The action matters more: <i>English is spoken here.</i><br>• In news, science and formal writing.</div>
+    <div class="rule"><h4>Common mistakes</h4>• Forgetting <b>be</b>: ✗ The lesson explained. ✓ The lesson <b>is</b> explained.<br>• Using V2 instead of V3: ✗ was wrote ✓ was <b>written</b>.<br>• Intransitive verbs (sleep, arrive) have no passive.</div>
+  </div></div>
+
+  <div class="g-block" id="g-speech"><h3>4 · Direct &amp; Indirect Speech</h3>
+  <p class="intro"><b>Direct:</b> the speaker's exact words — <i>He said, “I am busy today.”</i> <b>Indirect (reported):</b> we report the meaning — <i>He said that he was busy that day.</i> Pronouns, tenses and time words usually change.</p>
+  <div class="table-wrap"><table><thead><tr><th>Direct tense</th><th>Indirect (backshift)</th><th>Example</th></tr></thead><tbody>
+    <tr><td>Present simple</td><td>Past simple</td><td>“I study English.” → He said he <b>studied</b> English.</td></tr>
+    <tr><td>Present continuous</td><td>Past continuous</td><td>“I am reading.” → She said she <b>was reading</b>.</td></tr>
+    <tr><td>Present perfect</td><td>Past perfect</td><td>“I have finished.” → He said he <b>had finished</b>.</td></tr>
+    <tr><td>Past simple</td><td>Past perfect</td><td>“I saw him.” → She said she <b>had seen</b> him.</td></tr>
+    <tr><td>Will / can / may</td><td>Would / could / might</td><td>“I will help you.” → He said he <b>would help</b> me.</td></tr>
+    <tr><td>Must</td><td>Had to</td><td>“You must study.” → The teacher said we <b>had to study</b>.</td></tr>
+  </tbody></table></div>
+  <div class="rule-grid">
+    <div class="rule"><h4>Time &amp; place words change</h4>today → that day · tomorrow → the next day · yesterday → the day before · now → then · here → there · this → that · ago → before</div>
+    <div class="rule"><h4>Questions</h4>Yes/no: use <b>if / whether</b> — <i>He asked <b>if</b> I was ready.</i><br>Wh-questions keep the question word, but word order becomes normal: <i>She asked where I <b>lived</b>.</i> (not “where did I live”)</div>
+    <div class="rule"><h4>Commands &amp; requests</h4>Use <b>told / asked + object + to + verb</b>:<br>“Open your book.” → The teacher told us <b>to open</b> our books.<br>“Please help me.” → He asked me <b>to help</b> him.</div>
+  </div></div>
+
+  <div class="g-block" id="g-clauses"><h3>5 · Clauses</h3>
+  <p class="intro">A clause is a group of words with a subject and a verb. An <b>independent clause</b> is a complete sentence alone. A <b>dependent clause</b> cannot stand alone — it needs the main clause. Sentences are <b>simple</b> (one independent clause), <b>compound</b> (two independent, joined by and/but/so) or <b>complex</b> (independent + dependent).</p>
+  <div class="pos-grid">
+    <div class="pos"><h4>Noun clause — works as a noun</h4>
+      <p>Begins with that, what, whether, who, where, how…</p>
+      <ul><li><i><b>What he said</b> was true.</i> (subject)</li>
+      <li><i>I know <b>that English is important</b>.</i> (object)</li>
+      <li><i>The question is <b>whether he will come</b>.</i></li></ul></div>
+    <div class="pos"><h4>Adjective (relative) clause — describes a noun</h4>
+      <p>Begins with who (people), which (things), whose (possession), where (place), when (time), that.</p>
+      <ul><li><i>The student <b>who studies daily</b> improves fast.</i></li>
+      <li><i>This is the book <b>which I bought</b>.</i></li>
+      <li><i>Kabul is the city <b>where I live</b>.</i></li></ul></div>
+    <div class="pos"><h4>Adverb clause — shows time, reason, condition…</h4>
+      <ul><li><b>Time:</b> when, while, before, after, until — <i>Call me <b>when you arrive</b>.</i></li>
+      <li><b>Reason:</b> because, since, as — <i>He stayed home <b>because he was sick</b>.</i></li>
+      <li><b>Condition:</b> if, unless — <i><b>If you practise</b>, you will improve.</i></li>
+      <li><b>Contrast:</b> although, though, even if — <i><b>Although it was difficult</b>, she continued.</i></li>
+      <li><b>Purpose:</b> so that, in order that — <i>He studies hard <b>so that he can pass</b>.</i></li>
+      <li><b>Result:</b> so…that, such…that — <i>It was <b>so cold that</b> we stayed inside.</i></li></ul></div>
+    <div class="pos"><h4>Sentence types — see the difference</h4>
+      <ul><li><b>Simple:</b> <i>The students practise speaking daily.</i></li>
+      <li><b>Compound:</b> <i>The students practise daily, <b>and</b> their English improves.</i></li>
+      <li><b>Complex:</b> <i><b>Because they practise daily</b>, their English improves.</i></li>
+      <li><b>Compound-complex:</b> <i>Because they practise daily, their English improves, and they feel confident.</i></li></ul></div>
+  </div></div>
+</section>
+
+<section id="teacher">
+  <details class="teacher-update" id="teacherDetails">
+    <summary id="teacherSummary">Teacher area: prepare this month's exam information</summary>
+    <p class="muted">Write the new month's exam information. Preview it in this tab only, and copy the announcement to send to your students. <b>Preview does not publish it</b> — to publish a new month's exam on the website for every student, the site must be updated with this information.</p>
+    <div class="form-grid">
+      <label>Exam title<input id="tuTitle" value="Speaking Class Monthly Exam"></label>
+      <label>Month<input id="tuMonth" value="December 2026"></label>
+      <label>Class<input id="tuClass" value="Online Special Speaking Class"></label>
+      <label>Date &amp; time<input id="tuWhen" value="Announced by Teacher Mubashir in class and on WhatsApp"></label>
+      <label class="full">Topics<textarea id="tuTopics" rows="2">Speaking answers, grammar and vocabulary from this month's lessons</textarea></label>
+      <label class="full">Instructions<textarea id="tuInstructions" rows="2">Choose one answer for every question. Each correct answer gives you 2 marks. Work alone and do not use a dictionary.</textarea></label>
+    </div>
+    <div class="row">
+      <button class="btn small pink" id="tuApply" type="button">Preview only in this tab — does not publish</button>
+      <button class="btn small" id="tuCopy" type="button">Copy announcement</button>
+      <span class="feedback" id="tuFeedback" style="margin:0"></span>
+    </div>
+    <div class="teacher-preview" id="tuPreview" aria-live="polite"></div>
+  </details>
+</section>
+
 <footer>
-  <b>Rahim Online Professional Academy</b><br>
-  Eng. Mubashir Ullah Rahim • WhatsApp: 078 358 9828<br>
-  Online Speaking &amp; Grammar Classes on Google Meet
+  <span>RPA Academy · Rahim Online Professional Academy</span>
+  <span>Teacher Mubashir · WhatsApp +93 783 589 828</span>
+  <a href="#teacher" id="teacherLink" style="font-weight:900">Teacher area</a>
+  <a href="#top" style="font-weight:900">Back to top ↑</a>
 </footer>
+</main>
+<button id="backToTop" type="button" aria-label="Back to top" title="Back to top" hidden>↑</button>
 <script>
-let points = parseInt(localStorage.getItem('rpa_points')||'0');
-function showPoints(){document.getElementById('points').textContent=points;localStorage.setItem('rpa_points',points)}
-function addPoints(n){points+=n;showPoints()}
-showPoints();
-function showTab(id,btn){document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));btn.classList.add('active');['vocab','grammar','speaking'].forEach(x=>document.getElementById('tab-'+x).style.display = x===id?'block':'none')}
-
-const WORDS=[
-['confident','sure of yourself — "I am confident to speak English."'],
-['practice','to do something many times to learn it'],
-['improve','to become better'],
-['vocabulary','all the words you know in a language'],
-['grammar','the rules of a language'],
-['fluent','speaking easily and well'],
-['pronunciation','how you say a word'],
-['conversation','talking with another person'],
-['courage','being brave, not afraid'],
-['success','when you do well, you win / you reach your goal'],
-['teacher','a person who teaches students'],
-['student','a person who learns at school'],
-['language','English, Pashto, Dari — a way people speak'],
-['understand','to know the meaning'],
-['daily','every day'],
-];
-let wStart=0;
-function renderWords(){
-  const box=document.getElementById('flashcards');box.innerHTML='';
-  WORDS.slice(wStart,wStart+5).forEach(w=>{
-    const d=document.createElement('div');d.className='flash';
-    d.innerHTML='<div class="word">'+w[0]+'</div><div class="mean" style="display:none">'+w[1]+'</div><div class="small">Tap to see meaning</div>';
-    d.onclick=()=>{const m=d.querySelector('.mean');m.style.display=m.style.display==='none'?'block':'none';addPoints(1)};
-    box.appendChild(d);
-  });
+"use strict";
+function speak(text){try{var u=new SpeechSynthesisUtterance(text);u.lang="en-US";u.rate=.92;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+var learned=new Set();
+function updateProgress(){
+  document.getElementById("learnedCount").textContent=learned.size;
+  document.getElementById("progressBar").style.width=Math.min(100,learned.size/20*100)+"%";
+  var m=document.getElementById("progressMsg");
+  if(learned.size>=20)m.textContent="Excellent! You reached today's goal of 20 words. Keep going, champion!";
+  else if(learned.size>=10)m.textContent="Great work — halfway to today's goal. Your English is growing!";
+  else if(learned.size>0)m.textContent="Good start! Learn "+(20-learned.size)+" more words to reach today's goal.";
 }
-function nextWords(){wStart=(wStart+5)%WORDS.length;renderWords()}
-renderWords();
-
-const QUIZ=[
-['She ___ English every day.',['speak','speaks','speaking','spoke'],1],
-['I ___ to school yesterday.',['go','goes','went','going'],2],
-['This is ___ apple.',['a','an','the','is'],1],
-['Choose the correct word: I am ___ to learn English.',['happy','happily','happiness','happier'],0],
-['He ___ football on Friday.',['play','plays','playing','played'],1],
-['What is the past of "buy"?',['buyed','bought','buying','buys'],1],
-['___ book on the table is mine.',['A','An','The','Is'],2],
-['They ___ happy today.',['is','am','are','be'],2],
-['I want ___ speak English well.',['for','to','at','in'],1],
-['"Fluent" means:',['speaking easily and well','speaking slowly','not speaking','writing only'],0],
+</script>
+<script>
+var WORDS_RAW=`
+I|زه|o|I am a student.
+you|ته / تاسو|o|You speak English well.
+he|هغه (نر)|o|He is my teacher.
+she|هغه (ښځه)|o|She studies every day.
+we|موږ|o|We learn together.
+they|دوی|o|They are my friends.
+me|ما ته / ما|o|Please help me.
+him|هغه ته|o|I know him.
+her|هغې ته|o|I saw her yesterday.
+us|موږ ته|o|Teach us English.
+them|دوی ته|o|I met them at school.
+my|زما|o|My book is new.
+your|ستا / ستاسو|o|Your English is good.
+his|د هغه|o|His name is Ahmad.
+our|زموږ|o|Our class is online.
+their|د دوی|o|Their house is big.
+mine|زما (خپل)|o|This pen is mine.
+yours|ستا (خپل)|o|Is this book yours?
+this|دا|o|This is my academy.
+that|هغه|o|That is a good idea.
+these|دا (جمع)|o|These words are useful.
+those|هغه (جمع)|o|Those students are clever.
+who|څوک|o|Who is your teacher?
+what|څه|o|What is your name?
+where|چیرته|o|Where do you live?
+when|کله|o|When does the class start?
+why|ولې|o|Why do you learn English?
+how|څنګه|o|How are you today?
+which|کوم|o|Which book do you like?
+whose|د چا|o|Whose pen is this?
+and|او|o|Speaking and grammar are important.
+but|خو|o|It is hard, but I can learn it.
+or|یا|o|Tea or coffee?
+because|ځکه چې|o|I study because I want a good job.
+so|نو / نو ځکه|o|I practise daily, so I improve.
+if|که|o|If you practise, you will speak well.
+although|که څه هم|o|Although it was hard, he continued.
+however|خو / سره له دې|o|It was late; however, we finished.
+therefore|له همدې امله|o|He studied hard; therefore, he passed.
+in|په ... کې|o|I live in Kabul.
+on|پر|o|The book is on the table.
+at|په|o|The class is at seven.
+to|ته|o|I go to school.
+from|څخه|o|I am from Afghanistan.
+with|سره|o|I study with my friend.
+without|پرته له|o|Do not go without me.
+for|لپاره|o|This gift is for you.
+about|په اړه|o|Tell me about your family.
+before|مخکې|o|Wash your hands before eating.
+after|وروسته|o|After class, I go home.
+between|ترمنځ|o|Kabul is between mountains.
+under|لاندې|o|The cat is under the chair.
+over|پر سر / پورته|o|The plane flew over the city.
+behind|شاته|o|He sits behind me.
+near|نږدې|o|My house is near the school.
+far|لرې|o|The village is far from here.
+inside|دننه|o|Come inside, please.
+outside|بهر|o|The children play outside.
+through|له لارې|o|We walked through the market.
+during|په جریان کې|o|Do not talk during the exam.
+until|تر ... پورې|o|Wait until I return.
+since|راهیسې|o|I have studied English since 2023.
+a|یو|o|I have a book.
+an|یو|o|She eats an apple.
+the|هغه / دا (معرفه)|o|The teacher is kind.
+some|ځینې / لږ|o|I need some water.
+any|هر / کوم|o|Do you have any questions?
+many|ډیر (شمیرل کیدونکی)|o|Many students joined the class.
+much|ډیر (نه شمیرل کیدونکی)|o|Thank you very much.
+few|لږ|o|Few people know this.
+little|لږ / کوچنی|o|I have a little time.
+all|ټول|o|All students passed.
+every|هر|o|I practise every day.
+each|هر یو|o|Each student has a book.
+other|بل|o|The other class is tomorrow.
+another|یو بل|o|Give me another example.
+same|هماغه / یو شان|o|We are in the same class.
+first|لومړی|o|This is my first lesson.
+second|دویم|o|The second question is easy.
+very|ډیر|o|English is very useful.
+too|هم / ډیر زیات|o|I want to join too.
+also|هم|o|She also speaks Pashto.
+only|یوازې|o|I have only one book.
+just|یوازې / همدا اوس|o|I just arrived.
+already|لا دمخه|o|I have already finished.
+still|لا هم|o|He is still studying.
+yet|لا تر اوسه|o|I have not finished yet.
+always|تل|o|She always helps others.
+never|هیڅکله نه|o|Never give up.
+often|اکثر|o|We often speak English in class.
+sometimes|کله کله|o|Sometimes I study at night.
+usually|معمولا|o|I usually wake up early.
+rarely|په ندرت سره|o|He rarely makes mistakes.
+now|اوس|o|Start now.
+today|نن|o|Today is a good day.
+tomorrow|سبا|o|Tomorrow we have a class.
+yesterday|پرون|o|Yesterday I learned ten words.
+here|دلته|o|Come here, please.
+there|هلته|o|Your book is there.
+yes|هو|o|Yes, I understand.
+no|نه|o|No, thank you.
+not|نه|o|I do not know.
+please|مهرباني وکړئ|o|Please speak slowly.
+thanks|مننه|o|Thanks for your help.
+hello|سلام|o|Hello, how are you?
+sorry|بخښنه غواړم|o|Sorry, I am late.
+maybe|ښايي|o|Maybe he will come tomorrow.
+really|رښتیا / واقعا|o|I really like English.
+well|ښه|o|You speak well.
+more|نور / ډیر|o|I want more practice.
+most|ډیر زیات|o|Most students like speaking.
+less|لږ|o|Speak less, listen more.
+than|څخه|o|He is taller than me.
+then|بیا / نو|o|First listen, then speak.
+again|بیا|o|Please say it again.
+together|یوځای|o|We learn together.
+alone|یوازې|o|I study alone at night.
+be|کیدل / اوسیدل|v
+have|درلودل|v
+do|کول|v
+say|ویل|v
+go|تلل|v
+get|ترلاسه کول / اخیستل|v
+make|جوړول|v
+know|پوهیدل|v
+think|فکر کول|v
+take|اخیستل|v
+see|لیدل|v
+come|راتلل|v
+want|غوښتل|v
+look|کتل|v
+use|کارول|v
+find|موندل|v
+give|ورکول|v
+tell|ویل / خبر ورکول|v
+work|کار کول|v
+call|زنګ وهل / بلل|v
+try|هڅه کول|v
+ask|پوښتل|v
+need|اړتیا لرل|v
+feel|احساس کول|v
+become|کیدل / جوړیدل|v
+leave|پریښودل / وتل|v
+put|ایښودل|v
+mean|معنی لرل|v
+keep|ساتل|v
+let|اجازه ورکول / پریښودل|v
+begin|پیل کول|v
+help|مرسته کول|v
+talk|خبرې کول|v
+turn|اړول / ګرځیدل|v
+start|پیل کول|v
+show|ښودل|v
+hear|اوریدل|v
+play|لوبې کول|v
+run|منډه وهل|v
+move|حرکت کول|v
+live|ژوند کول / اوسیدل|v
+bring|راوړل|v
+happen|پیښیدل|v
+write|لیکل|v
+sit|کیناستل|v
+stand|دریدل|v
+lose|بایلل / ورکول|v
+pay|تادیه کول|v
+meet|ملاقات کول|v
+continue|دوام ورکول|v
+learn|زده کول|v
+change|بدلول|v
+lead|لارښوونه کول|v
+understand|پوهیدل|v
+watch|کتل|v
+follow|تعقیبول|v
+stop|درول / دریدل|v
+speak|خبرې کول|v
+read|لوستل|v
+allow|اجازه ورکول|v
+add|زیاتول|v
+spend|مصرف کول / تیرول|v
+grow|وده کول / لوییدل|v
+open|پرانستل|v
+walk|ګرځیدل / قدم وهل|v
+win|ګټل|v
+teach|ښوول|v
+offer|وړاندیز کول|v
+remember|یادول / په یاد لرل|v
+love|مینه کول|v
+consider|غور کول|v
+appear|ښکاره کیدل|v
+buy|اخیستل|v
+wait|انتظار کول|v
+serve|خدمت کول|v
+die|مړ کیدل|v
+send|لیږل|v
+build|جوړول|v
+stay|پاتې کیدل|v
+fall|لویدل|v
+cut|پرې کول|v
+reach|رسیدل|v
+remain|پاتې کیدل|v
+suggest|وړاندیز کول|v
+raise|پورته کول|v
+pass|تیریدل / بریالی کیدل|v
+sell|پلورل|v
+require|اړتیا لرل|v
+decide|پریکړه کول|v
+pull|راکاږل|v
+return|راستنیدل|v
+explain|تشریح کول|v
+hope|هیله لرل|v
+develop|پراختیا ورکول|v
+carry|وړل|v
+break|ماتول|v
+receive|ترلاسه کول|v
+agree|موافقه کول|v
+support|ملاتړ کول|v
+hit|وهل|v
+produce|تولیدول|v
+eat|خوړل|v
+drink|څښل|v
+sleep|ویده کیدل|v
+wake|ویښیدل|v
+cook|پخول|v
+drive|موټر چلول|v
+sing|سندرې ویل|v
+dance|نڅا کول|v
+swim|لامبو وهل|v
+draw|رسمول|v
+listen|اوریدل|v
+answer|ځواب ورکول|v
+study|مطالعه کول|v
+practice|تمرین کول|v
+improve|ښه کول|v
+choose|ټاکل|v
+forget|هیرول|v
+forgive|بخښل|v
+smile|موسکا کول|v
+laugh|خندل|v
+cry|ژړل|v
+shout|چیغې وهل|v
+whisper|پسپس کول|v
+pray|لمونځ کول|v
+visit|لیدنه کول|v
+travel|سفر کول|v
+arrive|رسیدل|v
+finish|پای ته رسول|v
+prepare|چمتو کول|v
+clean|پاکول|v
+wash|مینځل|v
+wear|اغوستل|v
+throw|غورځول|v
+catch|نیول|v
+push|ټیل وهل|v
+climb|ختل|v
+jump|ټوپ وهل|v
+hide|پټول|v
+search|لټول|v
+check|چک کول|v
+fix|سمول / جوړول|v
+share|شریکول|v
+join|یوځای کیدل|v
+invite|بلنه ورکول|v
+accept|منل|v
+refuse|رد کول|v
+promise|ژمنه کول|v
+protect|ساتنه کول|v
+save|ژغورل / سپمول|v
+waste|ضایع کول|v
+borrow|پور اخیستل|v
+lend|پور ورکول|v
+earn|ګټل (پیسې)|v
+count|شمیرل|v
+measure|اندازه کول|v
+compare|پرتله کول|v
+describe|تشریح کول|v
+imagine|تصور کول|v
+believe|باور کول|v
+doubt|شک کول|v
+fear|ویریدل|v
+enjoy|خوند اخیستل|v
+prefer|غوره ګڼل|v
+miss|یادول / له لاسه ورکول|v
+marry|واده کول|v
+succeed|بریالی کیدل|v
+fail|ناکامیدل|v
+manage|اداره کول|v
+control|کنټرولول|v
+create|جوړول|v
+design|ډیزاین کول|v
+repair|ترمیم کول|v
+paint|رنګول|v
+plant|کرل|v
+burn|سوځول|v
+shine|ځلیدل|v
+fly|الوتل|v
+ride|سپریدل|v
+cross|تیریدل|v
+enter|ننوتل|v
+exit|وتل|v
+knock|ټکول|v
+lock|بندول|v
+unlock|خلاصول|v
+tie|تړل|v
+remove|لرې کول|v
+pick|پورته کول / ټاکل|v
+drop|غورځول|v
+lift|پورته کول|v
+shake|ښورول|v
+touch|لمس کول|v
+taste|خوند کتل|v
+smell|بوی کول|v
+seem|ښکاریدل|v
+belong|اړه لرل|v
+depend|تړلی کیدل|v
+exist|شتون لرل|v
+include|شاملول|v
+contain|لرل / شاملول|v
+provide|برابرول|v
+prevent|مخنیوی کول|v
+avoid|ډډه کول|v
+escape|تښتیدل|v
+attack|برید کول|v
+defend|دفاع کول|v
+fight|جنګیدل|v
+argue|بحث کول|v
+discuss|بحث کول|v
+complain|شکایت کول|v
+apologize|بخښنه غوښتل|v
+thank|مننه کول|v
+welcome|ښه راغلاست ویل|v
+introduce|معرفي کول|v
+translate|ژباړل|v
+pronounce|تلفظ کول|v
+repeat|تکرارول|v
+correct|سمول|v
+guess|اټکل کول|v
+expect|تمه لرل|v
+wish|هیله کول|v
+dream|خوب لیدل|v
+plan|پلان جوړول|v
+organize|تنظیمول|v
+collect|راټولول|v
+deliver|رسول|v
+order|فرمایش کول / امر کول|v
+book|بک کول|v
+cancel|لغوه کول|v
+confirm|تاییدول|v
+close|بندول|v
+fill|ډکول|v
+pour|اچول (اوبه)|v
+mix|ګډول|v
+boil|جوشول|v
+freeze|کنګل کول|v
+melt|ویلي کول|v
+dig|کیندل|v
+kick|لغته وهل|v
+bite|چیچل|v
+blow|لګیدل / پو کول|v
+breathe|ساه اخیستل|v
+cough|ټوخیدل|v
+sneeze|پرنجیدل|v
+yawn|خوله خلاصول|v
+sweat|خوله کول|v
+bleed|وینه تویول|v
+heal|روغیدل|v
+kill|وژل|v
+steal|غلا کول|v
+lie|دروغ ویل|v
+cheat|دوکه کول|v
+punish|سزا ورکول|v
+reward|انعام ورکول|v
+praise|ستایل|v
+blame|ملامتول|v
+respect|درناوی کول|v
+obey|اطاعت کول|v
+disobey|نافرماني کول|v
+trust|باور کول|v
+distrust|بې باوري کول|v
+admire|ستایل|v
+hate|کرکه کول|v
+like|خوښول|v
+dislike|نه خوښول|v
+care|پام کول|v
+worry|اندیښنه کول|v
+relax|ارام کول|v
+rest|استراحت کول|v
+exercise|ورزش کول|v
+compete|سیالي کول|v
+graduate|فارغیدل|v
+retire|تقاعد کول|v
+hire|ګمارل|v
+fire|له دندې ایستل|v
+resign|استعفا ورکول|v
+promote|ترفيع ورکول|v
+advertise|اعلان کول|v
+announce|اعلان کول|v
+publish|خپرول|v
+print|چاپول|v
+record|ثبتول|v
+film|فلم جوړول|v
+photograph|عکس اخیستل|v
+download|ډاونلوډ کول|v
+upload|اپلوډ کول|v
+delete|حذف کول|v
+copy|کاپي کول|v
+paste|پیسټ کول|v
+type|ټایپ کول|v
+click|کلیک کول|v
+scroll|سکرول کول|v
+charge|چارج کول|v
+connect|نښلول|v
+disconnect|جلا کول|v
+restart|بیا پیل کول|v
+`;
+</script>
+<script>
+var WORDS_RAW2=`
+man|سړی|n
+woman|ښځه|n
+child|ماشوم|n
+boy|هلک|n
+girl|نجلۍ|n
+father|پلار|n
+mother|مور|n
+brother|ورور|n
+sister|خور|n
+son|زوی|n
+daughter|لور|n
+husband|میړه|n
+wife|میرمن|n
+friend|ملګری|n
+teacher|ښوونکی|n
+student|زده کوونکی|n
+doctor|ډاکټر|n
+nurse|نرس|n
+farmer|بزګر|n
+driver|چلوونکی|n
+worker|کارګر|n
+manager|مدیر|n
+leader|مشر|n
+king|پاچا|n
+queen|ملکه|n
+baby|ماشوم (کوچنی)|n
+person|کس|n
+people|خلک|n
+family|کورنۍ|n
+parent|مور او پلار|n
+uncle|تره / ماما|n
+aunt|ترور / خاله|n
+cousin|د تره زوی / لور|n
+grandfather|نیکه|n
+grandmother|انا|n
+neighbour|ګاونډی|n
+guest|میلمه|n
+stranger|پردی|n
+enemy|دښمن|n
+team|ډله / ټیم|n
+group|ډله|n
+class|ټولګی|n
+school|ښوونځی|n
+university|پوهنتون|n
+hospital|روغتون|n
+market|بازار|n
+shop|دوکان|n
+city|ښار|n
+village|کلی|n
+country|هیواد|n
+world|نړۍ|n
+home|کور|n
+house|کور|n
+room|کوټه|n
+door|دروازه|n
+window|کړکۍ|n
+table|میز|n
+chair|څوکۍ|n
+bed|بستره / کټ|n
+kitchen|پخلنځی|n
+bathroom|تشناب|n
+garden|باغ|n
+road|سړک|n
+street|کوڅه|n
+bridge|پل|n
+river|سیند|n
+mountain|غر|n
+tree|ونه|n
+flower|ګل|n
+grass|واښه|n
+animal|حیوان|n
+dog|سپی|n
+cat|پیشو|n
+horse|آس|n
+cow|غوا|n
+sheep|پسه|n
+goat|وزه|n
+chicken|چرګ|n
+bird|مرغه|n
+fish|کب|n
+water|اوبه|a
+food|خواړه|a
+bread|ډوډۍ|a
+rice|وریجې|a
+meat|غوښه|a
+fruit|میوه|a
+apple|مڼه|n
+banana|کیله|n
+orange|نارنج|n
+grape|انګور|a
+tea|چای|a
+milk|شیدې|a
+sugar|بوره|a
+salt|مالګه|a
+egg|هګۍ|n
+breakfast|ناشته|a
+lunch|د غرمې ډوډۍ|a
+dinner|د ماښام ډوډۍ|a
+money|پیسې|a
+price|بیه|n
+book|کتاب|n
+pen|قلم|n
+paper|کاغذ|a
+word|کلمه|n
+sentence|جمله|n
+question|پوښتنه|n
+answer|ځواب|n
+language|ژبه|n
+lesson|درس|n
+exam|ازموینه|n
+homework|کورنی کار|a
+story|کیسه|n
+picture|انځور|n
+phone|ټیلیفون|n
+computer|کمپیوټر|n
+car|موټر|n
+bus|بس|n
+bicycle|بایسکل|n
+train|اورګاډی|n
+plane|الوتکه|n
+time|وخت|a
+day|ورځ|n
+night|شپه|n
+morning|سهار|n
+evening|ماښام|n
+week|اونۍ|n
+month|میاشت|n
+year|کال|n
+hour|ساعت|n
+minute|دقیقه|n
+second|ثانیه|n
+moment|شیبه|n
+life|ژوند|a
+death|مرګ|a
+love|مینه|a
+happiness|خوشحالي|a
+sadness|خپګان|a
+health|روغتیا|a
+body|بدن|n
+head|سر|n
+face|مخ|n
+eye|سترګه|n
+ear|غوږ|n
+nose|پزه|n
+mouth|خوله|n
+hand|لاس|n
+leg|پښه|n
+foot|پښه|n
+heart|زړه|n
+hair|ویښتان|a
+voice|غږ|n
+name|نوم|n
+idea|نظر / فکر|n
+problem|ستونزه|n
+way|لاره / طریقه|n
+thing|شی|n
+place|ځای|n
+part|برخه|n
+kind|ډول|n
+example|بیلګه|n
+reason|دلیل|n
+result|پایله|n
+change|بدلون|n
+power|ځواک|a
+light|رڼا|a
+sound|غږ|n
+air|هوا|a
+fire|اور|a
+earth|ځمکه|a
+sun|لمر|n
+moon|سپوږمۍ|n
+star|ستوری|n
+sky|اسمان|n
+rain|باران|a
+snow|واوره|a
+wind|باد|a
+weather|هوا (موسم)|a
+summer|اوړی|a
+winter|ژمی|a
+spring|پسرلی|a
+autumn|منی|a
+north|شمال|a
+south|جنوب|a
+east|ختیځ|a
+west|لویدیځ|a
+left|کیڼ اړخ|a
+right|ښی اړخ / حق|a
+front|مخکې برخه|a
+back|شا / ملا|a
+top|سر / پورته|a
+bottom|لاندې برخه|a
+side|اړخ|n
+centre|منځ / مرکز|n
+corner|کونج|n
+edge|څنډه|n
+level|کچه|n
+number|شمیره|n
+cost|لګښت|a
+job|دنده|n
+work|کار|a
+business|سوداګري|a
+office|دفتر|n
+company|شرکت|n
+government|حکومت|n
+law|قانون|n
+war|جګړه|a
+peace|سوله|a
+history|تاریخ|a
+future|راتلونکی|a
+past|تیر وخت|a
+present|اوسنی وخت / ډالۍ|a
+gift|ډالۍ|n
+game|لوبه|n
+sport|ورزش|a
+music|موسیقي|a
+song|سندره|n
+film|فلم|n
+news|خبرونه|a
+letter|لیک|n
+message|پیغام|n
+email|بریښنالیک|n
+address|پته|n
+key|کیلي|n
+bag|کڅوړه / بکس|n
+clothes|جامې|a
+shirt|کمیس|n
+shoes|بوټان|a
+hat|خولۍ|n
+watch|ساعت (لاس)|n
+glasses|عینکې|a
+ring|ګوتمه|n
+gold|سره زر|a
+silver|سپین زر|a
+stone|تیږه|n
+wood|لرګی|a
+glass|ښیښه / ګیلاس|a
+plastic|پلاستیک|a
+metal|فلز|a
+wall|دیوال|n
+floor|فرش|n
+roof|بام|n
+stairs|زینې|a
+box|بکس|n
+bottle|بوتل|n
+cup|پیاله|n
+plate|پلیټ|n
+spoon|کاچوغه|n
+knife|چاړه|n
+fork|پنجې (خوراک)|n
+towel|تولیه|n
+soap|صابون|a
+tooth|غاښ|n
+tongue|ژبه|n
+neck|غاړه|n
+shoulder|اوږه|n
+arm|مټ / لاس|n
+finger|ګوته|n
+knee|زنګون|n
+stomach|نس / معده|n
+blood|وینه|a
+bone|هډوکی|n
+skin|پوستکی|a
+brain|مغز|n
+disease|ناروغي|n
+medicine|درمل|a
+pain|درد|a
+fever|تبه|a
+patient|ناروغ|n
+bank|بانک|n
+hotel|هوټل|n
+restaurant|رستورانت|n
+park|پارک|n
+museum|موزیم|n
+library|کتابتون|n
+mosque|جومات|n
+airport|هوایی ډګر|n
+station|تمځای|n
+farm|فارم|n
+field|پټی / ډګر|n
+forest|ځنګل|n
+sea|سمندر|n
+lake|جهیل|n
+island|ټاپو|n
+desert|دښته|n
+valley|دره|n
+hill|غونډۍ|n
+beach|ساحل|n
+cloud|وریځ|n
+storm|طوفان|n
+thunder|تندر|a
+lightning|بریښنا|a
+ice|یخ|a
+heat|ګرمي|a
+cold|یخني|a
+energy|انرژي|a
+electricity|بریښنا|a
+machine|ماشین|n
+tool|وسیله|n
+wheel|څرخ|n
+engine|انجن|n
+boat|کښتۍ|n
+ship|کښتۍ (لویه)|n
+ticket|ټکټ|n
+passport|پاسپورټ|n
+visa|ویزه|n
+map|نقشه|n
+camera|کیمره|n
+radio|راډیو|n
+television|تلویزیون|n
+internet|انټرنیټ|a
+website|ویب پاڼه|n
+program|پروګرام|n
+system|سیستم|n
+information|معلومات|a
+knowledge|پوهه|a
+education|زده کړه|a
+skill|مهارت|n
+experience|تجربه|a
+practice|تمرین|a
+success|بریا|a
+failure|ناکامي|a
+goal|هدف|n
+dream|خوب / هیله|n
+plan|پلان|n
+decision|پریکړه|n
+choice|انتخاب|n
+chance|چانس|n
+opportunity|فرصت|n
+danger|خطر|a
+safety|خوندیتوب|a
+freedom|ازادي|a
+truth|رښتیا|a
+lie|دروغ|n
+mistake|تیروتنه|n
+habit|عادت|n
+custom|دود|n
+culture|کلتور|a
+religion|دین|a
+art|هنر|a
+science|ساینس|a
+math|ریاضي|a
+subject|مضمون|n
+course|کورس|n
+degree|سند / درجه|n
+certificate|سند|n
+salary|معاش|n
+tax|مالیه|a
+debt|پور|a
+loan|پور|n
+profit|ګټه|a
+loss|زیان|a
+customer|پیرودونکی|n
+seller|پلورونکی|n
+product|محصول|n
+quality|کیفیت|a
+size|اندازه|a
+shape|بڼه|n
+colour|رنګ|n
+weight|وزن|a
+height|لوړوالی|a
+length|اوږدوالی|a
+speed|سرعت|a
+distance|واټن|a
+direction|لوری|n
+position|ځای / مقام|n
+situation|حالت|n
+condition|حالت / شرط|n
+event|پیښه|n
+meeting|غونډه|n
+party|محفل|n
+wedding|واده|n
+birthday|کلیزه|n
+holiday|رخصتي|n
+trip|سفر|n
+journey|سفر|n
+visit|لیدنه|n
+police|پولیس|a
+soldier|سرتیری|n
+officer|افسر|n
+judge|قاضي|n
+lawyer|وکیل|n
+engineer|انجنیر|n
+artist|هنرمند|n
+writer|لیکوال|n
+singer|سندرغاړی|n
+player|لوبغاړی|n
+cook|اشپز|n
+baker|نانوایی|n
+tailor|درزي|n
+barber|نایي|n
+mechanic|مستری|n
+electrician|بریښنایی|n
+plumber|نل جوړوونکی|n
+scientist|ساینس پوه|n
+politician|سیاستوال|n
+president|ولسمشر|n
+minister|وزیر|n
+prison|زندان|n
+court|محکمه|n
+army|اردو|n
+border|پوله|n
+flag|بیرغ|n
+capital|پلازمینه|n
+province|ولایت|n
+district|ولسوالي|n
+population|نفوس|a
+society|ټولنه|a
+community|ټولنه|n
+environment|چاپیریال|a
+nature|طبیعت|a
+pollution|ککړتیا|a
+climate|اقلیم|a
+season|موسم|n
+temperature|تودوخه|a
+degree|درجه|n
+`;
+</script>
+<script>
+var WORDS_RAW3=`
+good|ښه|j
+bad|بد|j
+big|لوی|j
+small|کوچنی|j
+large|لوی|j
+long|اوږد|j
+short|لنډ|j
+high|لوړ|j
+low|ټیټ|j
+new|نوی|j
+old|زوړ / عمر لرونکی|j
+young|ځوان|j
+happy|خوشحاله|j
+sad|خپه|j
+hot|ګرم|j
+cold|یخ|j
+warm|تود|j
+cool|سوړ|j
+easy|اسان|j
+difficult|سخت|j
+hard|سخت / کلک|j
+soft|نرم|j
+strong|قوي|j
+weak|کمزوری|j
+fast|چټک|j
+slow|ورو|j
+beautiful|ښکلی|j
+ugly|بدرنګه|j
+clean|پاک|j
+dirty|چټل|j
+rich|شتمن|j
+poor|غریب|j
+busy|بوخت|j
+free|ازاد / وړیا|j
+ready|چمتو|j
+sure|ډاډه|j
+true|رښتیا|j
+false|دروغ / غلط|j
+right|سم|j
+wrong|غلط|j
+important|مهم|j
+different|مختلف|j
+possible|ممکن|j
+impossible|ناممکن|j
+necessary|اړین|j
+careful|پام کوونکی|j
+dangerous|خطرناک|j
+safe|خوندي|j
+healthy|روغ|j
+sick|ناروغ|j
+tired|ستړی|j
+hungry|وږی|j
+thirsty|تږی|j
+angry|غوسه|j
+afraid|ویریدلی|j
+brave|زړور|j
+kind|مهربان|j
+polite|ادبناک|j
+rude|بې ادبه|j
+friendly|ملګرتیا لرونکی|j
+quiet|چوپ / ارام|j
+loud|لوړ غږ|j
+bright|روښانه|j
+dark|تیاره|j
+heavy|دروند|j
+light|سپک / روښانه|j
+full|ډک|j
+empty|خالي|j
+open|خلاص|j
+closed|بند|j
+early|وختي|j
+late|ناوخته|j
+married|واده شوی|j
+single|مجرد / یوازې|j
+famous|مشهور|j
+popular|مشهور / خوښ|j
+modern|عصري|j
+traditional|دودیز|j
+special|ځانګړی|j
+normal|عادي|j
+strange|عجیب|j
+funny|خندونکی|j
+serious|جدي|j
+interesting|په زړه پورې|j
+boring|ستړی کوونکی|j
+useful|ګټور|j
+useless|بې ګټې|j
+expensive|ګران|j
+cheap|ارزانه|j
+delicious|خوندور|j
+sweet|خوږ|j
+sour|تریو|j
+bitter|ترخ|j
+salty|مالګین|j
+fresh|تازه|j
+dry|وچ|j
+wet|لوند|j
+thick|ډبل|j
+thin|نری|j
+wide|پراخ|j
+narrow|تنګ|j
+deep|ژور|j
+shallow|کم ژور|j
+alive|ژوندی|j
+dead|مړ|j
+awake|ویښ|j
+asleep|ویده|j
+proud|ویاړمن|j
+shy|شرمیدونکی|j
+confident|ډاډه / باوري|j
+nervous|اندیښمن|j
+calm|ارام|j
+excited|هیجاني / خوشحاله|j
+surprised|حیران|j
+worried|اندیښمن|j
+grateful|منندوی|j
+glad|خوشحاله|j
+lucky|بختور|j
+unlucky|بې بخته|j
+perfect|کامل|j
+excellent|غوره|j
+wonderful|ښکلی / حیرانوونکی|j
+amazing|حیرانوونکی|j
+terrible|ډیر بد|j
+awful|ډیر بد|j
+nice|ښه|j
+lovely|ښکلی|j
+pretty|ښکلی|j
+handsome|ښکلی (سړی)|j
+smart|هوښیار|j
+stupid|احمق|j
+clever|هوښیار|j
+wise|هوښیار / پوه|j
+foolish|احمق|j
+honest|رښتینی|j
+dishonest|بې ایمانه|j
+lazy|سست|j
+active|فعال|j
+patient|صبرناک|j
+impatient|بې صبره|j
+generous|سخي|j
+selfish|ځان غوښتونکی|j
+helpful|مرستندوی|j
+successful|بریالی|j
+careless|بې پامه|j
+responsible|مسؤل|j
+independent|خپلواک|j
+dependent|تړلی|j
+available|شتون لرونکی|j
+comfortable|ارام|j
+uncomfortable|نارام|j
+convenient|اسان / مناسب|j
+suitable|مناسب|j
+proper|مناسب / سم|j
+common|عام|j
+rare|نادر|j
+ordinary|عادي|j
+usual|معمولي|j
+unusual|غیر معمولي|j
+certain|یقیني|j
+uncertain|نا یقیني|j
+clear|څرګند|j
+unclear|نا څرګند|j
+obvious|څرګند|j
+hidden|پټ|j
+public|عامه|j
+private|شخصي|j
+personal|شخصي|j
+national|ملي|j
+international|نړیوال|j
+local|سیمه ییز|j
+foreign|بهرنی|j
+native|اصلي / ځایي|j
+ancient|لرغونی|j
+recent|وروستی|j
+current|اوسنی|j
+future|راتلونکی|j
+daily|ورځنی|j
+weekly|اونۍ ییز|j
+monthly|میاشتنی|j
+annual|کلنی|j
+quickly|په چټکۍ سره|r
+slowly|په ورو سره|r
+carefully|په پام سره|r
+easily|په اسانۍ سره|r
+happily|په خوشحالۍ سره|r
+sadly|په خپګان سره|r
+quietly|په چوپتیا سره|r
+loudly|په لوړ غږ|r
+badly|په بد ډول|r
+soon|ژر|t
+immediately|سمدستي|t
+finally|په پای کې|t
+recently|په دې وروستیو کې|t
+suddenly|ناڅاپه|r
+probably|ښايي|r
+certainly|یقینا|r
+definitely|یقینا|r
+possibly|ښايي|r
+perhaps|ښايي|r
+almost|نږدې|r
+quite|ډیر / بالکل|r
+rather|ډیر|r
+enough|بس / کافي|r
+nearly|نږدې|r
+exactly|بالکل|r
+especially|په ځانګړي ډول|r
+generally|په عمومي ډول|r
+normally|معمولا|r
+actually|په حقیقت کې|r
+truly|رښتیا|r
+clearly|په څرګند ډول|r
+simply|په ساده ډول|r
+secondly|دویم|r
+next|بل / وروسته|t
+afterwards|وروسته|t
+ago|مخکې|t
+everywhere|هر ځای|t
+somewhere|یو ځای|t
+nowhere|هیڅ ځای|t
+anywhere|هر ځای|t
+upstairs|پورته منزل|t
+downstairs|لاندې منزل|t
+abroad|بهر هیواد کې|t
+forward|مخکې|t
+backward|شاته|t
+away|لرې|t
+back|بیرته|t
+apart|جلا|r
+one|یو|o|I have one brother.
+two|دوه|o|Two students are absent.
+three|درې|o|We have three classes.
+four|څلور|o|Four seasons in a year.
+five|پنځه|o|Five fingers on a hand.
+six|شپږ|o|Class starts at six.
+seven|اووه|o|Seven days in a week.
+eight|اته|o|Eight hours of sleep.
+nine|نهه|o|Nine students passed.
+ten|لس|o|Learn ten words daily.
+eleven|یوولس|o|Eleven players in a team.
+twelve|دولس|o|Twelve months in a year.
+twenty|شل|o|Twenty students in class.
+thirty|دیرش|o|Thirty days in a month.
+forty|څلویښت|o|Forty minutes of practice.
+fifty|پنځوس|o|Fifty topics to speak about.
+hundred|سل|o|One hundred structures.
+thousand|زر|o|One thousand words.
+million|میلیون|o|Millions of people speak English.
+red|سور|j
+blue|ابي|j
+green|شین|j
+yellow|ژیړ|j
+black|تور|j
+white|سپین|j
+brown|نصواري|j
+pink|ګلابي|j
+purple|ارغواني|j
+grey|خړ|j
+Monday|دوشنبه|n
+Tuesday|سه شنبه|n
+Wednesday|چارشنبه|n
+Thursday|پنجشنبه|n
+Friday|جمعه|n
+Saturday|شنبه|n
+Sunday|یکشنبه|n
+January|جنوري|n
+February|فبروري|n
+March|مارچ|n
+April|اپریل|n
+May|می|n
+June|جون|n
+July|جولای|n
+August|اګست|n
+September|سپتمبر|n
+October|اکتوبر|n
+November|نومبر|n
+December|ډسمبر|n
+Afghanistan|افغانستان|n
+Kabul|کابل|n
+Pashto|پښتو|a
+English|انګلیسي|a
+Dari|دري|a
+Afghan|افغان|j
+Muslim|مسلمان|j
+`;
+function parseWords(raw){return raw.trim().split("\n").filter(Boolean).map(function(line){var p=line.split("|");return{word:p[0],pashto:p[1],type:p[2],example:p[3]||""};});}
+var TYPE_NAMES={v:"verb",n:"noun",a:"noun",j:"adjective",r:"adverb",t:"adverb",o:"common word"};
+function wordExample(w){
+  if(w.example)return w.example;
+  if(w.type==="v")return "I can "+w.word+".";
+  if(w.type==="n")return "I see the "+w.word+".";
+  if(w.type==="a")return "I like "+w.word+".";
+  if(w.type==="j")return "It is very "+w.word+".";
+  if(w.type==="r")return "She speaks "+w.word+".";
+  if(w.type==="t")return "I study English "+w.word+".";
+  return "I use the word “"+w.word+"” every day.";
+}
+var seenWords={},WORDS=[];
+parseWords(WORDS_RAW).concat(parseWords(WORDS_RAW2)).concat(parseWords(WORDS_RAW3)).forEach(function(w){
+  var k=w.word.toLowerCase();if(!seenWords[k]){seenWords[k]=1;WORDS.push(w);}
+});
+WORDS=WORDS.slice(0,920).concat(WORDS.slice(-80));
+</script>
+<script>
+var FILL={
+places:["the school","the market","the park","the library","the mosque","my office","the hospital","my friend's house","the city centre","the academy"],
+foods:["bread","rice","fruit","vegetables","chicken","eggs","soup","salad","fish","yogurt"],
+drinks:["tea","water","milk","juice","coffee","green tea","lemon water","fresh juice","warm milk","herbal tea"],
+subjects:["English","grammar","speaking","vocabulary","math","science","history","computer skills","reading","writing"],
+hobbies:["reading","football","cooking","drawing","walking","music","photography","gardening","cricket","learning languages"],
+people:["my friend","my teacher","my brother","my sister","my mother","my father","my classmate","my neighbour","my cousin","my student"],
+objects:["a pen","a notebook","a dictionary","a phone","a bag","a watch","a chair","a table","a computer","a bicycle"],
+jobs:["a teacher","a doctor","an engineer","a nurse","a driver","a farmer","a manager","a writer","a police officer","a businessman"],
+cities:["Kabul","Herat","Kandahar","Mazar-i-Sharif","Jalalabad","Ghazni","Kunduz","Bamyan","Paktia","Badakhshan"],
+feelings:["happy","tired","hungry","busy","ready","confident","calm","excited","grateful","proud"],
+times:["five o'clock","six o'clock","seven o'clock","eight o'clock","nine o'clock","ten o'clock","eleven o'clock","twelve o'clock","four o'clock","three o'clock"],
+days:["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","the weekend","the holiday","the exam day"]
+};
+var SENT_PATTERNS=[
+["Daily Life","I wake up at {times}.","times"],["Daily Life","I drink {drinks} in the morning.","drinks"],
+["Daily Life","I go to {places} every day.","places"],["Daily Life","I study {subjects} at night.","subjects"],
+["Daily Life","I talk with {people} every day.","people"],["Daily Life","I like {hobbies} very much.","hobbies"],
+["Daily Life","I need {objects} for my class.","objects"],["Daily Life","I buy {foods} from the market.","foods"],
+["Daily Life","I visit {places} on Friday.","places"],["Daily Life","I go to bed at {times}.","times"],
+["Home & Family","My mother cooks {foods} at home.","foods"],["Home & Family","I help {people} at home.","people"],
+["Home & Family","We drink {drinks} together in the evening.","drinks"],["Home & Family","I clean my room on {days}.","days"],
+["Home & Family","My family lives in {cities}.","cities"],["Home & Family","I call {people} every week.","people"],
+["Home & Family","We eat {foods} for dinner.","foods"],["Home & Family","I feel {feelings} at home.","feelings"],
+["Home & Family","My father works as {jobs}.","jobs"],["Home & Family","I spend time with {people} on {days}.","people"],
+["School & Learning","I learn {subjects} at the academy.","subjects"],["School & Learning","My teacher explains {subjects} clearly.","subjects"],
+["School & Learning","I practise {subjects} for one hour daily.","subjects"],["School & Learning","I ask {people} when I do not understand.","people"],
+["School & Learning","I write new words in {objects}.","objects"],["School & Learning","Our class starts at {times}.","times"],
+["School & Learning","I read a book about {subjects}.","subjects"],["School & Learning","I feel {feelings} in my English class.","feelings"],
+["School & Learning","I study with {people} after school.","people"],["School & Learning","I want to be {jobs} in the future.","jobs"],
+["Work & Jobs","I work in {cities}.","cities"],["Work & Jobs","He wants to become {jobs}.","jobs"],
+["Work & Jobs","I start work at {times}.","times"],["Work & Jobs","I meet {people} at work.","people"],
+["Work & Jobs","I use {objects} in my office.","objects"],["Work & Jobs","I feel {feelings} after work.","feelings"],
+["Work & Jobs","She studies {subjects} for her job.","subjects"],["Work & Jobs","We have a meeting on {days}.","days"],
+["Work & Jobs","I drink {drinks} during my break.","drinks"],["Work & Jobs","I go to {places} after work.","places"],
+["Food & Health","I eat {foods} for breakfast.","foods"],["Food & Health","Drinking {drinks} is good for health.","drinks"],
+["Food & Health","I feel {feelings} today.","feelings"],["Food & Health","You should eat {foods} every day.","foods"],
+["Food & Health","I go to {places} when I am sick.","places"],["Food & Health","I sleep at {times} to stay healthy.","times"],
+["Food & Health","Exercise makes me feel {feelings}.","feelings"],["Food & Health","I cook {foods} for my family.","foods"],
+["Food & Health","Please give me some {foods}.","foods"],["Food & Health","I like {drinks} without sugar.","drinks"],
+["Travel & Places","I want to visit {cities}.","cities"],["Travel & Places","I travel to {cities} by bus.","cities"],
+["Travel & Places","The bus leaves at {times}.","times"],["Travel & Places","I take {objects} when I travel.","objects"],
+["Travel & Places","I go to {places} with my family.","places"],["Travel & Places","{cities} is a beautiful city.","cities"],
+["Travel & Places","I meet {people} in the city.","people"],["Travel & Places","We visit {places} on {days}.","places"],
+["Travel & Places","I feel {feelings} when I travel.","feelings"],["Travel & Places","I buy {foods} for the journey.","foods"],
+["Feelings & Opinions","I feel {feelings} today.","feelings"],["Feelings & Opinions","Learning {subjects} makes me happy.","subjects"],
+["Feelings & Opinions","I think {hobbies} is interesting.","hobbies"],["Feelings & Opinions","In my opinion, {subjects} is very important.","subjects"],
+["Feelings & Opinions","Today I feel {feelings}, and that is okay.","feelings"],["Feelings & Opinions","Talking with {people} makes me happy.","people"],
+["Feelings & Opinions","I believe {subjects} can change my life.","subjects"],["Feelings & Opinions","I enjoy {hobbies} in my free time.","hobbies"],
+["Feelings & Opinions","{cities} is my favourite city.","cities"],["Feelings & Opinions","I prefer {drinks} in the morning.","drinks"],
+["Future & Plans","I will study {subjects} tomorrow.","subjects"],["Future & Plans","I am going to visit {cities} next month.","cities"],
+["Future & Plans","I will call {people} tonight.","people"],["Future & Plans","I want to become {jobs}.","jobs"],
+["Future & Plans","We will meet at {times}.","times"],["Future & Plans","I am going to buy {objects}.","objects"],
+["Future & Plans","I will practise {hobbies} this week.","hobbies"],["Future & Plans","I will feel {feelings} after my class.","feelings"],
+["Future & Plans","I will go to {places} on {days}.","places"],["Future & Plans","Next year, I will learn {subjects}.","subjects"],
+["Questions & Requests","Can you help me with {subjects}?","subjects"],["Questions & Requests","Where is {places}?","places"],
+["Questions & Requests","What time does the class start on {days}?","days"],["Questions & Requests","Can I have some {foods}, please?","foods"],
+["Questions & Requests","Would you like some {drinks}?","drinks"],["Questions & Requests","How do you feel today — {feelings}?","feelings"],
+["Questions & Requests","Do you like {hobbies}?","hobbies"],["Questions & Requests","Have you visited {cities}?","cities"],
+["Questions & Requests","Can I borrow {objects}?","objects"],["Questions & Requests","Do you know {people}?","people"],
+["Speaking Practice","Let us talk about {subjects}.","subjects"],["Speaking Practice","Tell me about {cities}.","cities"],
+["Speaking Practice","I can speak about {hobbies} for two minutes.","hobbies"],["Speaking Practice","Please repeat the word for {foods}.","foods"],
+["Speaking Practice","I practise speaking with {people}.","people"],["Speaking Practice","My goal is to become {jobs}.","jobs"],
+["Speaking Practice","I feel {feelings} when I speak English.","feelings"],["Speaking Practice","Let us meet at {places}.","places"],
+["Speaking Practice","I will speak English on {days}.","days"],["Speaking Practice","I drink {drinks} and practise English.","drinks"]
 ];
-let qScore=0,qDone=0;
-const qb=document.getElementById('quizBox');
-QUIZ.forEach((q,i)=>{
-  const d=document.createElement('div');d.className='q';
-  d.innerHTML='<b>Q'+(i+1)+'. '+q[0]+'</b>';
-  q[1].forEach((o,j)=>{
-    const b=document.createElement('button');b.className='opt';b.textContent=o;
-    b.onclick=()=>{
-      if(d.dataset.done) return; d.dataset.done='1';
-      if(j===q[2]){b.classList.add('correct');qScore++;addPoints(2)}
-      else{b.classList.add('wrong');d.querySelectorAll('.opt')[q[2]].classList.add('correct')}
-      qDone++;document.getElementById('quizScore').textContent='Your quiz score: '+qScore+' / 10  •  Points: '+points;
-    };
-    d.appendChild(b);
+var SENTENCES=[];
+SENT_PATTERNS.forEach(function(p){
+  FILL[p[2]].forEach(function(f,i){
+    var text=p[1].split("{"+p[2]+"}").join(f);
+    text=text.replace("{days}",FILL.days[i]).replace("{places}",FILL.places[i]);
+    SENTENCES.push({cat:p[0],text:text.charAt(0).toUpperCase()+text.slice(1)});
   });
-  qb.appendChild(d);
+});
+SENTENCES=SENTENCES.slice(0,1000);
+</script>
+<script>
+var STRUCTURES_RAW=`
+I am going to + verb|I am going to study English tonight.
+I have to + verb|I have to finish my homework.
+I want to + verb|I want to speak English fluently.
+I need to + verb|I need to practise speaking daily.
+I would like to + verb|I would like to join your class.
+I used to + verb|I used to be shy, but now I speak confidently.
+I am able to + verb|I am able to understand English movies.
+I am good at + -ing|I am good at speaking English.
+I am interested in + -ing|I am interested in learning languages.
+I am afraid of + -ing/noun|I am afraid of making mistakes.
+I look forward to + -ing|I look forward to meeting you.
+I am tired of + -ing|I am tired of waiting.
+I am busy + -ing|I am busy studying for my exam.
+It is time to + verb|It is time to start the lesson.
+It is important to + verb|It is important to practise every day.
+It is easy to + verb|It is easy to learn with a good teacher.
+It is difficult to + verb|It is difficult to speak without practice.
+There is / There are|There are many students in this class.
+How about + -ing?|How about practising together?
+What about + -ing?|What about speaking English for ten minutes?
+Why don't we + verb?|Why don't we study together?
+Let's + verb|Let's start the speaking practice.
+I think that + sentence|I think that English is very useful.
+I believe that + sentence|I believe that practice makes perfect.
+In my opinion, + sentence|In my opinion, speaking is the most important skill.
+As far as I know, + sentence|As far as I know, the class starts at seven.
+To be honest, + sentence|To be honest, grammar was difficult for me.
+First of all, ... Secondly, ... Finally, ...|First of all, listen. Secondly, repeat. Finally, speak.
+On the one hand, ... On the other hand, ...|On the one hand, online classes are easy. On the other hand, you need internet.
+For example, + sentence|For example, I practise speaking every morning.
+In other words, + sentence|In other words, practice is the key.
+As a result, + sentence|He practised daily. As a result, he speaks fluently.
+However, + sentence|English is difficult. However, it is possible to learn.
+Although + clause, + clause|Although I was tired, I finished my homework.
+Because + clause, + clause|Because I practise daily, my English improves.
+If + present, will + verb|If you study hard, you will pass.
+If + past, would + verb|If I had more time, I would travel.
+If I were you, I would + verb|If I were you, I would join the speaking class.
+I wish I could + verb|I wish I could speak English perfectly.
+I hope to + verb|I hope to visit many countries.
+I decided to + verb|I decided to learn English this year.
+I promise to + verb|I promise to practise every day.
+I forgot to + verb|I forgot to bring my notebook.
+I remember + -ing|I remember meeting him last year.
+I stopped + -ing|I stopped wasting time.
+I started + -ing / to + verb|I started learning English two years ago.
+I keep + -ing|Keep practising and you will improve.
+I enjoy + -ing|I enjoy speaking English with friends.
+I avoid + -ing|Avoid translating every word.
+I suggest + -ing|I suggest reading English stories.
+Would you mind + -ing?|Would you mind speaking slowly?
+Can you please + verb?|Can you please repeat that?
+Could you please + verb?|Could you please help me?
+May I + verb?|May I ask a question?
+Shall we + verb?|Shall we begin the lesson?
+I would rather + verb|I would rather study at home.
+I prefer + noun/-ing to + noun/-ing|I prefer speaking to writing.
+It takes + time + to + verb|It takes one hour to finish this lesson.
+It is worth + -ing|Learning English is worth doing.
+I have just + past participle|I have just finished my homework.
+I have already + past participle|I have already learned this lesson.
+I have never + past participle|I have never visited Herat.
+Have you ever + past participle?|Have you ever spoken with a foreigner?
+I have been + -ing + since/for|I have been learning English for two years.
+I was + -ing when + past|I was studying when he called.
+I am getting better at + -ing|I am getting better at speaking.
+The more ..., the more ...|The more you practise, the better you speak.
+So + adjective + that|The lesson was so interesting that I forgot the time.
+Too + adjective + to + verb|I am too tired to study now.
+Enough + noun + to + verb|I have enough time to practise.
+Not only ... but also ...|He speaks not only Pashto but also English.
+Both ... and ...|Both speaking and grammar are important.
+Either ... or ...|You can join either the morning or the evening class.
+Neither ... nor ...|He speaks neither English nor Dari.
+As soon as + clause|Call me as soon as you arrive.
+As long as + clause|You will improve as long as you practise.
+Unless + clause|You will not improve unless you practise.
+In order to + verb|I study hard in order to get a good job.
+So that + clause|He speaks slowly so that students understand.
+Instead of + -ing|Instead of watching TV, read a book.
+Without + -ing|Do not leave without saying goodbye.
+Before + -ing|Wash your hands before eating.
+After + -ing|After finishing homework, I rest.
+While + -ing/clause|While studying, I listen to English.
+By + -ing|You learn speaking by speaking.
+I am sorry for + -ing|I am sorry for being late.
+Thank you for + -ing|Thank you for teaching us.
+Congratulations on + -ing|Congratulations on passing the exam!
+I am proud of + noun/-ing|I am proud of my students.
+I am responsible for + -ing|I am responsible for teaching this class.
+I depend on + noun|Children depend on their parents.
+I agree with + noun|I agree with you.
+I disagree with + noun|I disagree with that idea.
+It depends on + noun|It depends on the weather.
+What do you think about + noun?|What do you think about online classes?
+How do you feel about + noun?|How do you feel about your progress?
+I have no idea|I have no idea where he is.
+It doesn't matter|It doesn't matter if you make mistakes.
+Never mind|Never mind, we can try again.
+As you know, + sentence|As you know, practice is very important.
+In fact, + sentence|In fact, he speaks three languages.
+By the way, + sentence|By the way, we have a test tomorrow.
+I mean, + sentence|I mean, speaking needs daily practice.
+You know what? + sentence|You know what? I passed my exam!
+`;
+var STRUCTURES=STRUCTURES_RAW.trim().split("\n").filter(Boolean).map(function(l){var p=l.split("|");return{pattern:p[0],example:p[1]};});
+</script>
+<script>
+var QUESTION_GROUPS=[
+{cat:"What If Questions",detail:"Imaginary situations. Answer with: If that happened, I would… Use would + verb.",starter:"If that happened, I would…",qs:[
+"What if you could fly?","What if you won a lot of money?","What if you could speak every language in the world?",
+"What if there was no internet for one month?","What if you met your favourite person tomorrow?",
+"What if you could travel to any country free?","What if you became the president of your country?",
+"What if animals could talk?","What if you lived on the moon?","What if you could go back to your childhood?",
+"What if you had one extra hour every day?","What if English was your first language?",
+"What if you could change one thing in the world?","What if you never needed sleep?",
+"What if you found a bag of money on the street?","What if your phone disappeared forever?",
+"What if you could read people's minds?","What if it rained for one whole year?",
+"What if you became famous tomorrow?","What if you could live in any time in history?"]},
+{cat:"Information Questions",detail:"Asking for facts with who, what, where, when, why, how. Answer with full information, not only yes or no.",starter:"The answer is… because…",qs:[
+"What is your full name and where are you from?","Where do you live and what is your city like?",
+"When did you start learning English?","Why do you want to learn English?",
+"How many people are there in your family?","What do you do every morning?",
+"Where do you study or work?","Who is your best friend and why?",
+"What is your favourite food and how is it made?","How do you travel to school or work?",
+"When is your birthday and how do you celebrate it?","What languages can you speak?",
+"Where would you like to travel and why?","How much time do you spend studying every day?",
+"What is the weather like in your city in winter?","Who taught you the most in your life?",
+"What is your favourite book or film about?","How do people celebrate weddings in your culture?",
+"When do you feel most happy?","What are your plans for next year?"]},
+{cat:"Opinion Questions",detail:"Give your opinion and a reason. Use: In my opinion… because… / I think… / I believe…",starter:"In my opinion,… because…",qs:[
+"Do you think English is important for jobs? Why?","Is it better to live in a city or a village?",
+"Should students use phones in class?","Is online learning better than classroom learning?",
+"Do you think money can buy happiness?","Should children learn English from a young age?",
+"Is social media good or bad for young people?","Do you prefer working alone or in a team?",
+"Is it better to be rich or famous?","Should every student learn computer skills?",
+"Do you think AI will change education? How?","Is travelling the best way to learn about the world?",
+"Should homework be given every day?","Do you think people read fewer books today?",
+"Is speaking more important than grammar?"]},
+{cat:"Daily Life Questions",detail:"Talk about your routine and habits. Use present simple: I usually… / Every day I…",starter:"Every day, I usually…",qs:[
+"What time do you wake up and what do you do first?","What do you eat for breakfast?",
+"How do you spend your free time?","What do you do on Friday?",
+"How often do you exercise?","What is your favourite hobby and why?",
+"Do you like cooking? What can you cook?","How do you relax after a busy day?",
+"What music do you listen to?","Do you prefer tea or coffee? Why?",
+"How do you practise English every day?","What do you usually do in the evening?",
+"Do you like shopping? What do you buy?","How do you help your family at home?",
+"What is the best part of your day?"]},
+{cat:"Hypothetical & Conditional",detail:"Second conditional: If + past simple, would + verb. For dreams and imaginary choices.",starter:"If I could, I would…",qs:[
+"If you could have any job, what would you choose?","If you could meet any person in history, who would it be?",
+"If you had a million dollars, what would you do first?","If you could live anywhere, where would you live?",
+"If you were a teacher, how would you teach?","If you could change one thing about yourself, what would it be?",
+"If you had three wishes, what would you wish for?","If you could learn a new skill in one day, what would it be?",
+"If you were invisible for one day, what would you do?","If you could speak to animals, what would you ask them?",
+"If you didn't need money, what would you do every day?","If you could invent something, what would you invent?",
+"If you were the manager of your school, what would you change?","If you could travel in time, where would you go?",
+"If you had to give advice to your younger self, what would you say?"]},
+{cat:"Goals & Future",detail:"Talk about dreams and plans. Use: I want to… / I am going to… / I hope to…",starter:"In the future, I want to…",qs:[
+"What is your biggest goal in life?","What job do you want in the future?",
+"How will English help your future?","What skill do you want to learn this year?",
+"Where do you see yourself in five years?","What country do you dream of visiting?",
+"How do you plan to improve your English?","What kind of house do you want to live in?",
+"Do you want to start your own business one day?","What will you do after you finish your studies?",
+"Who do you want to make proud?","What is one habit you want to build?",
+"How will technology change your job in the future?","What do you want people to remember about you?",
+"What is your plan for this month?"]}
+];
+var QUESTIONS=[];
+QUESTION_GROUPS.forEach(function(g){g.qs.forEach(function(q){QUESTIONS.push({cat:g.cat,text:q,detail:g.detail,starter:g.starter});});});
+</script>
+<script>
+var TOPICS_RAW=`
+My Family|I have a kind and loving family. My parents work hard for us, and my brothers and sisters help each other. Family is the most important part of my life.|parents, loving, together
+My Best Friend|A best friend understands you and helps you in difficult times. We laugh together, study together and share our dreams. A true friend is a great gift.|trust, honest, support
+My Daily Routine|I wake up early and pray. Then I eat breakfast and go to my classes. In the evening I study English and spend time with my family.|early, routine, evening
+Learning English|English is an international language. It helps us study, work and travel. With daily practice, speaking English becomes easy and enjoyable.|practice, fluently, international
+My Hometown|My hometown is a beautiful place with kind people. There are markets, schools and mountains near it. I feel happy and safe when I am at home.|beautiful, mountains, safe
+A Healthy Life|To stay healthy, we should eat good food, exercise and sleep well. Drinking water and walking every day keep the body strong. Health is real wealth.|exercise, strong, wealth
+My Favourite Food|My favourite food is delicious and healthy. My mother cooks it with love at home. Eating together with family makes the food taste even better.|delicious, cook, taste
+Technology in Our Life|Technology makes life easier. We use phones and computers to learn, work and talk with friends. But we should use technology wisely, not waste time.|computer, wisely, internet
+The Internet|The internet connects people all over the world. Students can learn English, watch lessons and read books online. We must use it safely and for good purposes.|online, connect, safely
+My Dream Job|My dream job is work that I love and that helps people. I am studying hard to reach my goal. With patience and effort, dreams come true.|goal, effort, patience
+Education|Education opens the door to a better future. It gives us knowledge, skills and confidence. Every child should have the chance to learn.|knowledge, future, chance
+My School|My school is a place of learning and friendship. Our teachers help us grow in knowledge and character. I have many good memories from school.|teacher, memories, character
+Books and Reading|Reading books increases our knowledge and vocabulary. A good book can take us to new worlds. Reading for fifteen minutes daily changes your life.|vocabulary, knowledge, daily
+Sports and Exercise|Sports keep our body fit and our mind fresh. Football and cricket are popular in my country. Playing with friends is fun and healthy.|fit, popular, team
+My Favourite Season|Spring is my favourite season. Flowers open, trees become green and the weather is pleasant. People feel happy and full of energy in spring.|pleasant, flowers, energy
+Travelling|Travelling teaches us about new places and cultures. We meet new people and see beautiful nature. Every journey gives us new experiences.|culture, journey, experience
+Afghanistan|My country, Afghanistan, has beautiful mountains and a rich history. Its people are brave, kind and hospitable. I am proud of my country and its culture.|proud, hospitable, history
+Hospitality|In our culture, guests are treated with great respect. We offer tea, food and a warm welcome. Hospitality shows the kindness of our people.|guest, respect, welcome
+Weddings in Our Culture|Weddings are happy celebrations with family and friends. People wear beautiful clothes, eat delicious food and dance. It is a day of joy and blessings.|celebration, joy, blessings
+Ramadan|Ramadan is a holy month of fasting and prayer. Muslims do not eat or drink during the day. It teaches patience, kindness and helping the poor.|fasting, prayer, patience
+Helping Others|Helping others makes the world better. We can help with money, time or kind words. When we help people, we also feel happy inside.|kindness, poor, happiness
+Time Management|Time is very valuable and never returns. We should plan our day and avoid wasting time. Small daily steps lead to big success.|valuable, plan, success
+Money and Saving|Saving money is a wise habit. We should spend carefully and save a little every month. Saved money helps us in difficult times.|save, carefully, wise
+Shopping|Shopping is necessary but we should buy only what we need. Comparing prices helps us save money. Smart shopping is a useful skill.|price, compare, need
+Weather and Climate|Weather changes in every season. In summer it is hot and in winter it snows. Farmers depend on rain for their crops.|season, snow, crops
+Nature and Environment|Nature gives us air, water and food. We must protect trees, rivers and animals. A clean environment means a healthy life for everyone.|protect, clean, environment
+Animals|Animals are part of our world and deserve kindness. Some animals help farmers, and pets make people happy. We should never hurt animals.|kindness, farm, pets
+My Hobby|My hobby makes me happy and relaxed. I spend my free time doing it with joy. Hobbies make life interesting and reduce stress.|relaxed, free time, stress
+Music|Music touches the heart and changes our mood. People listen to music to relax and celebrate. Learning an instrument is a beautiful skill.|mood, relax, instrument
+Movies|Movies tell stories through pictures and sound. A good film can teach us lessons about life. Watching English films also improves listening.|story, lesson, listening
+Social Media|Social media helps us connect with friends and learn new things. But too much use wastes time. We should use it wisely and kindly.|connect, waste, wisely
+Mobile Phones|Mobile phones are useful for calls, learning and work. Students can study English with apps and videos. But we should not use phones all day.|useful, apps, study
+Artificial Intelligence|Artificial intelligence is changing the world. AI can help students learn and doctors treat patients. We should learn technology to build a better future.|future, technology, learn
+Computers|Computers help us study, work and create new things. Learning computer skills is important for jobs. Practice makes computer work easy.|skills, create, jobs
+Online Learning|Online learning allows students to study from home. With a phone and internet, anyone can join classes. It is flexible and saves travel time.|flexible, home, join
+A Good Teacher|A good teacher is patient, kind and clear. He explains lessons in simple words and encourages students. Great teachers change lives.|patient, encourage, explain
+A Good Student|A good student listens carefully and practises daily. He asks questions and does homework on time. Discipline and effort bring success.|discipline, homework, effort
+Friendship|True friendship is built on trust and honesty. Friends support each other in good and bad times. Choose friends who help you become better.|trust, honesty, support
+Honesty|Honesty means always telling the truth. Honest people are trusted and respected. Even when it is difficult, honesty is the best choice.|truth, trusted, respect
+Patience|Patience helps us stay calm in difficult times. Good things often take time and effort. A patient person makes better decisions.|calm, effort, decisions
+Hard Work|Hard work is the key to success. Talent helps, but daily effort matters more. Never give up, and your work will bring results.|success, effort, results
+Success|Success means reaching your goals with honest work. It needs planning, patience and courage. Every small step brings you closer to success.|goals, courage, planning
+Failure|Failure is not the end; it is a lesson. Every successful person failed many times. Learn from mistakes and try again stronger.|lesson, mistakes, stronger
+Courage|Courage means doing the right thing even when you are afraid. Brave people face problems and do not run away. Courage grows with practice.|brave, afraid, face
+My Childhood|My childhood was full of games, family and simple happiness. I played with friends and listened to stories. Those memories are precious to me.|games, memories, precious
+My Future Plans|I have clear plans for my future. I want to study, get a good job and help my family. Step by step, I will reach my dreams.|plans, dreams, step by step
+City Life and Village Life|City life is busy with jobs, schools and hospitals. Village life is quiet with nature and fresh air. Both have advantages and disadvantages.|busy, quiet, advantages
+Transport|Buses, cars and bicycles help people travel every day. Good transport makes cities grow. We should drive safely and follow traffic rules.|travel, safely, rules
+Water|Water is life for people, animals and plants. We must not waste clean water. Saving water today protects our tomorrow.|life, waste, protect
+Peace|Peace means living without war and fear. People can study, work and build their country in peace. Everyone deserves a peaceful life.|war, fear, peaceful
+`;
+var TOPICS=TOPICS_RAW.trim().split("\n").filter(Boolean).map(function(l){var p=l.split("|");return{title:p[0],text:p[1],vocab:p[2]};});
+</script>
+<script>
+var TENSES=[
+["Present Simple","Subject + V1 (he/she/it + V1+s)","Habits, facts, routines","I study English every day. She speaks Pashto.","always, usually, every day"],
+["Present Continuous","Subject + am/is/are + V-ing","Actions happening now; near future plans","I am learning English now. We are meeting tomorrow.","now, at the moment, today"],
+["Present Perfect","Subject + has/have + V3","Past action with present result; experience","I have finished my homework. Have you ever visited Herat?","already, just, ever, never, since, for"],
+["Present Perfect Continuous","Subject + has/have been + V-ing","Action started in past, still continuing","I have been learning English for two years.","since, for, all day"],
+["Past Simple","Subject + V2","Finished action at a known past time","I visited Kabul yesterday. She taught us last year.","yesterday, ago, last week, in 2020"],
+["Past Continuous","Subject + was/were + V-ing","Action in progress at a past moment","I was studying when he called.","while, when, at 7 pm yesterday"],
+["Past Perfect","Subject + had + V3","Action finished before another past action","The class had started before I arrived.","before, after, already, by the time"],
+["Past Perfect Continuous","Subject + had been + V-ing","Long action before a past moment","He had been teaching for ten years before he retired.","for, since, before"],
+["Future Simple","Subject + will + V1","Decisions now, promises, predictions","I will help you. It will rain tomorrow.","tomorrow, next week, I think, probably"],
+["Future Continuous","Subject + will be + V-ing","Action in progress at a future moment","At 7 pm tomorrow, I will be studying.","at this time tomorrow, all day tomorrow"],
+["Future Perfect","Subject + will have + V3","Action finished before a future time","By June, I will have completed the course.","by, by the time, before"],
+["Future Perfect Continuous","Subject + will have been + V-ing","Duration of an action up to a future time","By December, I will have been teaching for two years.","by, for, since"]
+];
+document.getElementById("tenseBody").innerHTML=TENSES.map(function(t){
+  return "<tr><td><b>"+esc(t[0])+"</b></td><td>"+esc(t[1])+"</td><td>"+esc(t[2])+"</td><td>"+esc(t[3])+"</td><td>"+esc(t[4])+"</td></tr>";
+}).join("");
+
+var WOTD=[
+{word:"brave",phon:"/breɪv/",pos:"adjective",pashto:"زړور",def:"Not afraid. Ready to face danger or difficulty.",ex:"The brave student spoke English in front of the whole class."},
+{word:"achieve",phon:"/əˈtʃiːv/",pos:"verb",pashto:"ترلاسه کول / بریالی کیدل",def:"To succeed in reaching a goal.",ex:"You can achieve fluency with daily practice."},
+{word:"knowledge",phon:"/ˈnɒlɪdʒ/",pos:"noun",pashto:"پوهه",def:"Information and understanding that you learn.",ex:"Knowledge grows when you share it."},
+{word:"opportunity",phon:"/ˌɒpəˈtjuːnəti/",pos:"noun",pashto:"فرصت",def:"A good chance to do something.",ex:"This class is a great opportunity to improve your speaking."},
+{word:"confident",phon:"/ˈkɒnfɪdənt/",pos:"adjective",pashto:"باوري / ډاډه",def:"Sure about your ability; not shy.",ex:"She feels confident when she speaks English."},
+{word:"improve",phon:"/ɪmˈpruːv/",pos:"verb",pashto:"ښه کول",def:"To become better, or make something better.",ex:"Reading every day will improve your vocabulary."},
+{word:"patient",phon:"/ˈpeɪʃnt/",pos:"adjective",pashto:"صبرناک",def:"Able to wait calmly without anger.",ex:"A patient teacher explains the lesson again happily."}
+];
+var wotd=WOTD[Math.floor(Date.now()/86400000)%WOTD.length];
+document.getElementById("wotdWord").textContent=wotd.word;
+document.getElementById("wotdPhon").textContent=wotd.phon+" · "+wotd.pos;
+document.getElementById("wotdPashto").textContent=wotd.pashto;
+document.getElementById("wotdDef").textContent=wotd.def;
+document.getElementById("wotdExample").textContent="Example: "+wotd.ex;
+document.getElementById("wotdListen").addEventListener("click",function(){speak(wotd.word+". "+wotd.ex);});
+document.getElementById("wotdToggle").addEventListener("click",function(){
+  var b=document.getElementById("wotdExample");b.classList.toggle("show");
+  this.textContent=b.classList.contains("show")?"Hide example":"Show example";
 });
 
-const SCRAMBLE=['ENGLISH','SPEAKING','GRAMMAR','TEACHER','STUDENT','VOCABULARY','PRACTICE','CONFIDENT','LEARN','SUCCESS'];
-let curWord='';
-function newScramble(){
-  curWord=SCRAMBLE[Math.floor(Math.random()*SCRAMBLE.length)];
-  const s=curWord.split('').sort(()=>Math.random()-0.5).join(' ');
-  document.getElementById('scrambled').textContent=s;
-  document.getElementById('scrambleAns').value='';document.getElementById('scrambleMsg').textContent='';
-}
-function checkScramble(){
-  const a=document.getElementById('scrambleAns').value.trim().toUpperCase();
-  if(a===curWord){document.getElementById('scrambleMsg').textContent='✅ Correct! +5 points';addPoints(5);setTimeout(newScramble,1200)}
-  else{document.getElementById('scrambleMsg').textContent='❌ Try again — the word is: '+curWord.toLowerCase()}
-}
-newScramble();
-
-const MATCH=[['confident','sure of yourself'],['improve','become better'],['fluent','speaking easily and well'],['vocabulary','words you know'],['grammar','rules of a language']];
-let selWord=null;
-function newMatch(){
-  const w=document.getElementById('matchWords'),m=document.getElementById('matchMeans');
-  w.innerHTML='';m.innerHTML='';selWord=null;
-  const means=[...MATCH].sort(()=>Math.random()-0.5);
-  MATCH.forEach(p=>{
-    const b=document.createElement('button');b.className='match-btn';b.textContent=p[0];
-    b.onclick=()=>{document.querySelectorAll('#matchWords .match-btn').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');selWord=p[0]};
-    w.appendChild(b);
-  });
-  means.forEach(p=>{
-    const b=document.createElement('button');b.className='match-btn';b.textContent=p[1];
-    b.onclick=()=>{
-      if(!selWord){document.getElementById('matchMsg').textContent='First tap a word.';return}
-      const pair=MATCH.find(x=>x[0]===selWord);
-      if(pair[1]===p[1]){b.classList.add('done');document.getElementById('matchMsg').textContent='✅ Correct! +3 points';addPoints(3)}
-      else{document.getElementById('matchMsg').textContent='❌ Not that one. Try again.'}
-    };
-    m.appendChild(b);
+var BUILDER=[
+"I practise speaking English every day","She is learning grammar at the academy","We have finished our homework already",
+"He will visit Kabul tomorrow morning","They were playing football yesterday evening","My teacher explains the lesson very clearly",
+"You should drink water every day","I have been studying English for two years","The students asked many questions in class",
+"She can speak three languages fluently"
+];
+var bIdx=0,bScore=0,bAnswer=[];
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function renderBuilder(){
+  bAnswer=[];
+  var words=BUILDER[bIdx].split(" ");
+  document.getElementById("builderAnswer").innerHTML='<span class="muted" style="font-weight:700">Tap words below…</span>';
+  document.getElementById("builderFeedback").textContent="";
+  document.getElementById("builderBank").innerHTML=shuffle(words).map(function(w,i){
+    return '<button type="button" class="chip" data-w="'+esc(w)+'" data-i="'+i+'">'+esc(w)+'</button>';
+  }).join("");
+  document.getElementById("builderScore").textContent="Score: "+bScore;
+  Array.prototype.forEach.call(document.querySelectorAll("#builderBank .chip"),function(chip){
+    chip.addEventListener("click",function(){
+      chip.classList.add("used");bAnswer.push({w:chip.getAttribute("data-w"),chip:chip});renderAnswer();
+    });
   });
 }
-newMatch();
-
-let mediaRec=null, chunks=[];
-async function toggleRec(){
-  const btn=document.getElementById('recBtn');
-  if(mediaRec && mediaRec.state==='recording'){mediaRec.stop();btn.textContent='🎤 Start Recording';return}
-  try{
-    const stream=await navigator.mediaDevices.getUserMedia({audio:true});
-    mediaRec=new MediaRecorder(stream);chunks=[];
-    mediaRec.ondataavailable=e=>chunks.push(e.data);
-    mediaRec.onstop=()=>{const blob=new Blob(chunks,{type:'audio/webm'});const a=document.getElementById('recAudio');a.src=URL.createObjectURL(blob);a.style.display='block';document.getElementById('recMsg').textContent='Good! Listen to yourself. +5 points';addPoints(5)};
-    mediaRec.start();btn.textContent='⏹ Stop Recording';
-  }catch(e){document.getElementById('recMsg').textContent='Microphone not allowed. Please allow microphone permission in your browser.'}
+function renderAnswer(){
+  var box=document.getElementById("builderAnswer");
+  if(!bAnswer.length){box.innerHTML='<span class="muted" style="font-weight:700">Tap words below…</span>';return;}
+  box.innerHTML=bAnswer.map(function(a,i){return '<button type="button" class="chip in-answer" data-i="'+i+'">'+esc(a.w)+'</button>';}).join("");
+  Array.prototype.forEach.call(box.querySelectorAll(".chip"),function(chip){
+    chip.addEventListener("click",function(){
+      var item=bAnswer.splice(Number(chip.getAttribute("data-i")),1)[0];
+      item.chip.classList.remove("used");renderAnswer();
+    });
+  });
 }
+document.getElementById("builderCheck").addEventListener("click",function(){
+  var mine=bAnswer.map(function(a){return a.w;}).join(" ");
+  var fb=document.getElementById("builderFeedback");
+  if(mine===BUILDER[bIdx]){bScore++;fb.textContent="Correct! Excellent work.";fb.style.color="#0a7a55";speak(BUILDER[bIdx]);}
+  else{fb.textContent="Not yet — check the word order and try again.";fb.style.color="#c21807";}
+  document.getElementById("builderScore").textContent="Score: "+bScore;
+});
+document.getElementById("builderNext").addEventListener("click",function(){bIdx=(bIdx+1)%BUILDER.length;renderBuilder();});
+renderBuilder();
+
+var BITES=[
+{title:"Affect vs. Effect",text:"Affect is usually a verb (to influence). Effect is usually a noun (the result).",q:"The new class had a great ___ on my speaking.",opts:["affect","effect"],ans:1,why:"Correct: effect is the noun — the result."},
+{title:"Much vs. Many",text:"Use many with countable nouns (many students) and much with uncountable nouns (much water).",q:"How ___ students are in your class?",opts:["much","many"],ans:1,why:"Correct: students are countable, so use many."},
+{title:"Since vs. For",text:"Use since with a starting point (since 2023) and for with a period of time (for two years).",q:"I have been learning English ___ two years.",opts:["since","for"],ans:1,why:"Correct: two years is a period, so use for."},
+{title:"Say vs. Tell",text:"Say something; tell someone something. Tell needs a person after it.",q:"Please ___ me the answer.",opts:["say","tell"],ans:1,why:"Correct: tell + person (me)."},
+{title:"Good vs. Well",text:"Good is an adjective (a good student). Well is an adverb (speak well).",q:"You speak English very ___.",opts:["good","well"],ans:1,why:"Correct: well describes the verb speak."},
+{title:"Fewer vs. Less",text:"Use fewer for countable things (fewer mistakes) and less for uncountable things (less time).",q:"I make ___ mistakes now than before.",opts:["less","fewer"],ans:1,why:"Correct: mistakes are countable."},
+{title:"Borrow vs. Lend",text:"Borrow = take from someone for a time. Lend = give to someone for a time.",q:"Can you ___ me your pen, please?",opts:["borrow","lend"],ans:1,why:"Correct: you give it to me, so lend."},
+{title:"Interested vs. Interesting",text:"-ed describes feelings (I am interested). -ing describes things (the lesson is interesting).",q:"I am ___ in learning English.",opts:["interesting","interested"],ans:1,why:"Correct: interested shows your feeling."}
+];
+var biteIdx=0;
+function renderBite(){
+  var b=BITES[biteIdx];
+  document.getElementById("biteTitle").textContent=b.title;
+  document.getElementById("biteText").textContent=b.text;
+  document.getElementById("biteQ").textContent="Quick quiz: "+b.q;
+  document.getElementById("biteFeedback").textContent="";
+  document.getElementById("biteOpts").innerHTML=b.opts.map(function(o,i){
+    return '<button type="button" data-i="'+i+'">'+esc(o)+'</button>';
+  }).join("");
+  Array.prototype.forEach.call(document.querySelectorAll("#biteOpts button"),function(btn){
+    btn.addEventListener("click",function(){
+      var i=Number(btn.getAttribute("data-i"));
+      Array.prototype.forEach.call(document.querySelectorAll("#biteOpts button"),function(x){x.disabled=true;});
+      if(i===b.ans){btn.classList.add("correct");document.getElementById("biteFeedback").textContent=b.why;}
+      else{btn.classList.add("wrong");document.querySelectorAll("#biteOpts button")[b.ans].classList.add("correct");
+        document.getElementById("biteFeedback").textContent="Not quite. "+b.why;}
+    });
+  });
+}
+document.getElementById("biteNext").addEventListener("click",function(){biteIdx=(biteIdx+1)%BITES.length;renderBite();});
+renderBite();
+updateProgress();
+</script>
+<script>
+var libTab="words",libShown=60;
+var LIB_META={
+ words:{label:"words",filters:["All words","verb","noun","adjective","adverb","common word"]},
+ sentences:{label:"sentences",filters:null},
+ structures:{label:"spoken structures",filters:["All structures"]},
+ questions:{label:"speaking questions",filters:null},
+ topics:{label:"speaking topics",filters:["All topics"]}
+};
+function libItems(){
+  var q=document.getElementById("libSearch").value.trim().toLowerCase();
+  var f=document.getElementById("libFilter").value;
+  var items=[];
+  if(libTab==="words"){
+    items=WORDS.map(function(w,i){return{n:i+1,title:w.word,pashto:w.pashto,sub:TYPE_NAMES[w.type],ex:wordExample(w),speak:w.word+". "+wordExample(w),learnKey:"w:"+w.word,
+      search:(w.word+" "+w.pashto+" "+TYPE_NAMES[w.type]).toLowerCase(),filter:TYPE_NAMES[w.type]};});
+  }else if(libTab==="sentences"){
+    items=SENTENCES.map(function(s,i){return{n:i+1,title:s.text,sub:s.cat,ex:"Listen, repeat out loud, then make your own sentence like this.",speak:s.text,learnKey:"s:"+i,
+      search:(s.text+" "+s.cat).toLowerCase(),filter:s.cat};});
+  }else if(libTab==="structures"){
+    items=STRUCTURES.map(function(s,i){return{n:i+1,title:s.pattern,sub:"Spoken structure",ex:"Example: "+s.example,speak:s.example,learnKey:"st:"+i,
+      search:(s.pattern+" "+s.example).toLowerCase(),filter:"All structures"};});
+  }else if(libTab==="questions"){
+    items=QUESTIONS.map(function(s,i){return{n:i+1,title:s.text,sub:s.cat,ex:s.detail+" Start your answer: “"+s.starter+"”",speak:s.text,learnKey:"q:"+i,
+      search:(s.text+" "+s.cat).toLowerCase(),filter:s.cat};});
+  }else{
+    items=TOPICS.map(function(s,i){return{n:i+1,title:s.title,sub:"Easy English topic · speak for 1–2 minutes",ex:s.text,speak:s.title+". "+s.text,learnKey:"t:"+i,
+      extra:"Useful words: "+s.vocab,search:(s.title+" "+s.text+" "+s.vocab).toLowerCase(),filter:"All topics"};});
+  }
+  return items.filter(function(it){
+    var okFilter=(!f||f.indexOf("All ")===0||it.filter===f);
+    var okSearch=(!q||it.search.indexOf(q)>-1);
+    return okFilter&&okSearch;
+  });
+}
+function setupFilter(){
+  var sel=document.getElementById("libFilter"),filters=LIB_META[libTab].filters;
+  if(!filters){
+    var cats=[];
+    (libTab==="sentences"?SENTENCES:QUESTIONS).forEach(function(x){if(cats.indexOf(x.cat)<0)cats.push(x.cat);});
+    filters=["All categories"].concat(cats);
+  }
+  sel.innerHTML=filters.map(function(f){return '<option>'+esc(f)+'</option>';}).join("");
+}
+function renderLib(){
+  var items=libItems();
+  document.getElementById("libCount").textContent="Showing "+Math.min(libShown,items.length)+" of "+items.length+" "+LIB_META[libTab].label;
+  document.getElementById("libGrid").innerHTML=items.slice(0,libShown).map(function(it){
+    var done=learned.has(it.learnKey);
+    return '<article class="item"><span class="num">#'+it.n+'</span><h3>'+esc(it.title)+'</h3>'
+      +(it.pashto?'<div class="pashto" dir="rtl" lang="ps" style="text-align:left">'+esc(it.pashto)+'</div>':'')
+      +'<p><b>'+esc(it.sub)+'</b></p><p class="ex">'+esc(it.ex)+'</p>'
+      +(it.extra?'<p>'+esc(it.extra)+'</p>':'')
+      +'<div class="row"><button type="button" class="listen" data-speak="'+esc(it.speak)+'">▶ Listen</button>'
+      +'<button type="button" class="learned-btn'+(done?" done":"")+'" data-key="'+esc(it.learnKey)+'">'+(done?"✓ Learned":"I learned this")+'</button></div></article>';
+  }).join("")||'<p class="muted" style="font-weight:800">Nothing found. Try another search word.</p>';
+  document.getElementById("libMore").style.display=items.length>libShown?"":"none";
+  Array.prototype.forEach.call(document.querySelectorAll("#libGrid .listen"),function(b){
+    b.addEventListener("click",function(){speak(b.getAttribute("data-speak"));});
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("#libGrid .learned-btn"),function(b){
+    b.addEventListener("click",function(){
+      var k=b.getAttribute("data-key");
+      if(learned.has(k)){learned.delete(k);b.classList.remove("done");b.textContent="I learned this";}
+      else{learned.add(k);b.classList.add("done");b.textContent="✓ Learned";}
+      updateProgress();
+    });
+  });
+}
+Array.prototype.forEach.call(document.querySelectorAll("#libTabs .tab"),function(tab){
+  tab.addEventListener("click",function(){
+    Array.prototype.forEach.call(document.querySelectorAll("#libTabs .tab"),function(t){t.classList.remove("active");});
+    tab.classList.add("active");libTab=tab.getAttribute("data-tab");libShown=60;
+    document.getElementById("libSearch").value="";setupFilter();renderLib();
+  });
+});
+document.getElementById("libSearch").addEventListener("input",function(){libShown=60;renderLib();});
+document.getElementById("libFilter").addEventListener("change",function(){libShown=60;renderLib();});
+document.getElementById("libMore").addEventListener("click",function(){libShown+=60;renderLib();});
+setupFilter();renderLib();
+
+var GRAMMAR_LINKS=[
+ ["Parts of Speech","#g-pos"],["Nouns and their kinds","#g-pos"],["Pronouns","#g-pos"],["Verbs and modal verbs","#g-pos"],
+ ["Adjectives","#g-pos"],["Adverbs","#g-pos"],["Prepositions","#g-pos"],["Conjunctions","#g-pos"],
+ ["12 Tenses","#g-tenses"],["Present Simple","#g-tenses"],["Past Simple","#g-tenses"],["Future Simple","#g-tenses"],
+ ["Present Perfect","#g-tenses"],["Active and Passive Voice","#g-voice"],["Passive Voice","#g-voice"],
+ ["Direct and Indirect Speech","#g-speech"],["Reported Speech","#g-speech"],["Clauses","#g-clauses"],
+ ["Noun Clause","#g-clauses"],["Relative Clause","#g-clauses"],["Adverb Clause","#g-clauses"]
+];
+function heroSearch(){
+  var q=document.getElementById("heroSearch").value.trim().toLowerCase();
+  var box=document.getElementById("searchResults");
+  if(!q){box.style.display="none";return;}
+  var results=[];
+  WORDS.forEach(function(w){if(w.word.toLowerCase().indexOf(q)>-1&&results.length<5)
+    results.push({label:w.word+" — "+w.pashto,kind:"Word",tab:"words",term:w.word});});
+  GRAMMAR_LINKS.forEach(function(g){if(g[0].toLowerCase().indexOf(q)>-1&&results.length<8)
+    results.push({label:g[0],kind:"Grammar",href:g[1]});});
+  TOPICS.forEach(function(t){if(t.title.toLowerCase().indexOf(q)>-1&&results.length<8)
+    results.push({label:t.title,kind:"Topic",tab:"topics",term:t.title});});
+  STRUCTURES.forEach(function(s){if(s.pattern.toLowerCase().indexOf(q)>-1&&results.length<8)
+    results.push({label:s.pattern,kind:"Structure",tab:"structures",term:s.pattern.split("+")[0].trim()});});
+  if(!results.length){box.innerHTML='<button type="button">No result for “'+esc(q)+'” — try another word.</button>';box.style.display="block";return;}
+  box.innerHTML=results.map(function(r,i){return '<button type="button" data-i="'+i+'"><span>'+esc(r.label)+'</span><span>'+esc(r.kind)+'</span></button>';}).join("");
+  box.style.display="block";
+  Array.prototype.forEach.call(box.querySelectorAll("button"),function(b){
+    b.addEventListener("click",function(){
+      var r=results[Number(b.getAttribute("data-i"))];box.style.display="none";
+      if(r.href){document.querySelector(r.href).scrollIntoView({behavior:"smooth"});return;}
+      var tabBtn=document.querySelector('#libTabs .tab[data-tab="'+r.tab+'"]');
+      if(tabBtn)tabBtn.click();
+      document.getElementById("libSearch").value=r.term;libShown=60;renderLib();
+      document.getElementById("library").scrollIntoView({behavior:"smooth"});
+    });
+  });
+}
+document.getElementById("heroSearch").addEventListener("input",heroSearch);
+document.getElementById("heroSearchBtn").addEventListener("click",heroSearch);
+document.addEventListener("click",function(e){
+  if(!e.target.closest(".searchbar"))document.getElementById("searchResults").style.display="none";
+});
+
+function bookingMessage(){
+  var name=document.getElementById("bkName").value.trim();
+  var lines=["Assalamu alaikum, Teacher Mubashir. I want to book an online class at Rahim Online Professional Academy.",
+    "Name: "+(name||"(my name)"),
+    "Class: "+document.getElementById("bkClass").value,
+    "Level: "+document.getElementById("bkLevel").value,
+    "Best day: "+document.getElementById("bkDay").value];
+  var time=document.getElementById("bkTime").value.trim();if(time)lines.push("Best time: "+time);
+  var phone=document.getElementById("bkPhone").value.trim();if(phone)lines.push("My WhatsApp: "+phone);
+  var goal=document.getElementById("bkGoal").value.trim();if(goal)lines.push("My goal: "+goal);
+  lines.push("Please tell me the class time and Google Meet link. Thank you.");
+  return lines.join("\n");
+}
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  window.open("https://wa.me/93783589828?text="+encodeURIComponent(bookingMessage()),"_blank");
+});
+document.getElementById("bkCopy").addEventListener("click",function(){
+  var msg=bookingMessage(),fb=document.getElementById("bkFeedback");
+  function done(){fb.textContent="Copied! Paste it in WhatsApp to your teacher.";}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){fb.textContent=msg;});}
+  else{fb.textContent=msg;}
+});
+</script>
+<script>
+/* TEACHER: each month, change the exam information in the exam section above
+   (title, month, class, date & time, topics, instructions) and the questions below. */
+var EXAM_QUESTIONS=[
+["Grammar","She ___ to school every day.",["go","goes","going","gone"],1],
+["Grammar","I ___ English since 2023.",["have studied","studies","study yesterday","am study"],0],
+["Grammar","Yesterday we ___ football.",["play","plays","played","playing"],2],
+["Grammar","He is taller ___ me.",["then","to","from","than"],3],
+["Grammar","Choose the correct sentence.",["I doesn't have any questions.","I don't have any questions.","I not have any questions.","I doesn't has any questions."],1],
+["Grammar","The lesson ___ by the teacher.",["explains","explaining","is explained","explain"],2],
+["Grammar","If you practise every day, you ___ improve.",["will","would yesterday","are","did"],0],
+["Grammar","She asked me where I ___.",["live","lived","do live","lives"],1],
+["Vocabulary","“Brave” means ___.",["afraid","weak","quiet","courageous"],3],
+["Vocabulary","The opposite of “difficult” is ___.",["easy","hard","important","long"],0],
+["Grammar","I am interested ___ English.",["on","at","in","for"],2],
+["Grammar","He arrived ___ seven o'clock.",["in","at","on","from"],1],
+["Speaking","“How are you?” — Choose the best answer.",["I am a student.","I'm fine, thank you.","It is seven.","Yes, please."],1],
+["Speaking","“Thank you very much.” — Choose the best answer.",["You're welcome.","Goodbye yesterday.","I am late.","No, I don't."],0],
+["Grammar","What ___ your name?",["are","am","be","is"],3],
+["Grammar","They ___ in Kabul now.",["live","lives","is live","lived"],0],
+["Grammar","My father ___ a teacher.",["are","am","is","be"],2],
+["Grammar","I have ___ apple.",["a","some","many","an"],3],
+["Grammar","She speaks English ___.",["fluent","fluently","fluency","more fluent"],1],
+["Speaking","___ you help me, please?",["Does","Is","Could","Are"],2],
+["Grammar","We must ___ our homework.",["do","does","did","doing"],0],
+["Grammar","He has lived here ___ two years.",["since","for","from","at"],1],
+["Grammar","He has lived here ___ 2024.",["for","at","in","since"],3],
+["Grammar","Choose the correct sentence.",["She don't like tea.","She doesn't likes tea.","She doesn't like tea.","She not like tea."],2],
+["Grammar","The book is ___ the table.",["on","between","among","through"],0],
+["Grammar","I went to the market ___ buy bread.",["because","to","so","but"],1],
+["Grammar","Although it was raining, we ___.",["but we went out","so went out","went out","because went out"],2],
+["Grammar","The student ___ studies daily improves fast.",["which","where","whose","who"],3],
+["Grammar","This is the book ___ I bought.",["which","who","where","whose"],0],
+["Grammar","Kabul is the city ___ I live.",["who","where","whose","when"],1],
+["Vocabulary","“Improve” means ___.",["get worse","stop","get better","forget"],2],
+["Vocabulary","A word with the same meaning as “begin” is ___.",["finish","start","close","wait"],1],
+["Vocabulary","The opposite of “always” is ___.",["often","usually","sometimes","never"],3],
+["Vocabulary","A person who teaches is a ___.",["student","doctor","teacher","driver"],2],
+["Speaking","“I am sorry I am late.” — Choose the best answer.",["That's okay. Please sit down.","I am a teacher.","It is Monday.","Yes, I do."],0],
+["Speaking","“Can I ask a question?” — Choose the best answer.",["No, yesterday.","Of course, go ahead.","I am fine.","It is on the table."],1],
+["Grammar","Tomorrow she ___ her friend.",["visit","visiting","visited","will visit"],3],
+["Grammar","While I ___, he called me.",["was studying","study","studies","am study"],0],
+["Grammar","By this time tomorrow, we ___ the exam.",["finishes","will have finished","finished yesterday","finish"],1],
+["Grammar","He said, “I am busy.” In reported speech: He said ___.",["he is busy yesterday","I am busy","he was busy","he busy"],2],
+["Grammar","“Open your books,” the teacher told us ___.",["open our books","to open our books","opened our books","opens our books"],1],
+["Grammar","Neither Ahmad ___ Ali came to class.",["or","and","but","nor"],3],
+["Grammar","Both speaking ___ grammar are important.",["and","or","nor","but"],0],
+["Grammar","She is ___ student in the class.",["best","better","the best","more best"],2],
+["Grammar","This exercise is ___ than that one.",["easy","easiest","more easy","easier"],3],
+["Grammar","I need ___ water.",["some","many","few","a"],0],
+["Grammar","How ___ students are there in your class?",["much","many","a","an"],1],
+["Grammar","How ___ time do we have?",["many","few","much","a"],2],
+["Grammar","Choose the correct sentence.",["i live in kabul.","I live in Kabul.","I Live In kabul","i Live in Kabul."],1],
+["Speaking","“Why do you learn English?” — Choose the best answer.",["Because yesterday.","I learn English because I want a good job and I want to speak with people.","English is a book.","Yes, I am."],1]
+];
+var examAnswers=new Array(EXAM_QUESTIONS.length).fill(-1);
+var examIdx=0,examSecondsLeft=3600,examTimerId=null,examStartedAt=0,examTimeUsed=0,examDone=false;
+function examEl(id){return document.getElementById(id);}
+function examTimeText(s){var m=Math.floor(s/60),r=s%60;return (m<10?"0":"")+m+":"+(r<10?"0":"")+r;}
+function examAnsweredCount(){return examAnswers.filter(function(a){return a>-1;}).length;}
+function renderExamQuestion(){
+  var q=EXAM_QUESTIONS[examIdx];
+  examEl("examQCat").textContent=q[0];
+  examEl("examQCount").textContent="Question "+(examIdx+1)+" of "+EXAM_QUESTIONS.length;
+  examEl("examQuestion").textContent=q[1];
+  examEl("examAnswered").textContent=examAnsweredCount()+" of "+EXAM_QUESTIONS.length+" answered";
+  examEl("examBar").style.width=(examAnsweredCount()/EXAM_QUESTIONS.length*100)+"%";
+  examEl("examOpts").innerHTML=q[2].map(function(opt,i){
+    return '<button type="button" class="exam-opt'+(examAnswers[examIdx]===i?" chosen":"")+'" data-i="'+i+'">'
+      +"ABCD"[i]+". "+esc(opt)+"</button>";
+  }).join("");
+  Array.prototype.forEach.call(examEl("examOpts").querySelectorAll(".exam-opt"),function(b){
+    b.addEventListener("click",function(){
+      examAnswers[examIdx]=Number(b.getAttribute("data-i"));
+      examEl("examWarn").className="exam-warn";examEl("examWarn").innerHTML="";
+      renderExamQuestion();
+    });
+  });
+  examEl("examPrev").disabled=examIdx===0;
+  examEl("examNext").disabled=examIdx===EXAM_QUESTIONS.length-1;
+  examEl("examQGrid").innerHTML=EXAM_QUESTIONS.map(function(_,i){
+    return '<button type="button" data-i="'+i+'" aria-label="Question '+(i+1)+'" class="'
+      +(examAnswers[i]>-1?"answered":"")+(i===examIdx?" current":"")+'">'+(i+1)+"</button>";
+  }).join("");
+  Array.prototype.forEach.call(examEl("examQGrid").querySelectorAll("button"),function(b){
+    b.addEventListener("click",function(){examIdx=Number(b.getAttribute("data-i"));renderExamQuestion();});
+  });
+}
+function examTick(){
+  examSecondsLeft--;
+  var t=examEl("examTimer");
+  t.textContent=examTimeText(Math.max(0,examSecondsLeft));
+  t.className="exam-timer"+(examSecondsLeft<=300?" low":"");
+  if(examSecondsLeft<=0)finishExam(true);
+}
+function startExam(){
+  var name=examEl("examName").value.trim();
+  if(!name){examEl("examStartFeedback").textContent="Please write your full name first.";examEl("examName").focus();return;}
+  examEl("examStartFeedback").textContent="";
+  examAnswers=new Array(EXAM_QUESTIONS.length).fill(-1);
+  examIdx=0;examSecondsLeft=3600;examDone=false;examStartedAt=Date.now();
+  examEl("examResult").className="card exam-result";
+  examEl("examStartCard").hidden=true;
+  examEl("examPanel").hidden=false;
+  examEl("examTimer").textContent="60:00";examEl("examTimer").className="exam-timer";
+  examEl("examWarn").className="exam-warn";examEl("examWarn").innerHTML="";
+  renderExamQuestion();
+  clearInterval(examTimerId);examTimerId=setInterval(examTick,1000);
+  examEl("examPanel").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function examResultMessage(){
+  var correct=0;
+  EXAM_QUESTIONS.forEach(function(q,i){if(examAnswers[i]===q[3])correct++;});
+  var score=correct*2;
+  var mins=Math.floor(examTimeUsed/60),secs=examTimeUsed%60;
+  return {correct:correct,score:score,
+    text:"Assalamu alaikum, Teacher Mubashir. I finished my online class exam at Rahim Online Professional Academy.\n"
+    +"Name: "+examEl("examName").value.trim()+"\n"
+    +"Class: "+examEl("examClass").value+"\n"
+    +"Exam: "+examEl("examTitle").textContent+" ("+examEl("examMonth").textContent+")\n"
+    +"My marks: "+score+" / 100 ("+correct+" of "+EXAM_QUESTIONS.length+" correct)\n"
+    +"Time used: "+mins+" minutes "+secs+" seconds\n"
+    +"Please check my result. Thank you."};
+}
+function finishExam(timeUp){
+  if(examDone)return;
+  examDone=true;clearInterval(examTimerId);
+  examTimeUsed=Math.min(3600,Math.round((Date.now()-examStartedAt)/1000));
+  if(timeUp)examTimeUsed=3600;
+  var r=examResultMessage();
+  examEl("examPanel").hidden=true;
+  examEl("examScore").textContent=r.score;
+  examEl("examResultMsg").textContent=(timeUp?"Time is finished. ":"")
+    +(r.score>=90?"Excellent work, champion!":r.score>=70?"Very good work! Keep practising.":r.score>=50?"Good effort. Review your answers below and keep learning.":"Do not give up. Review your answers below, study, and try again.");
+  var mins=Math.floor(examTimeUsed/60),secs=examTimeUsed%60;
+  examEl("examResultDetail").textContent=examEl("examName").value.trim()+" · "+examEl("examClass").value+" · "
+    +examEl("examTitle").textContent+" ("+examEl("examMonth").textContent+") · "
+    +r.correct+" of "+EXAM_QUESTIONS.length+" correct · Time used: "+mins+" minutes "+secs+" seconds.";
+  examEl("examReview").innerHTML=EXAM_QUESTIONS.map(function(q,i){
+    var right=examAnswers[i]===q[3];
+    var yours=examAnswers[i]>-1?"ABCD"[examAnswers[i]]+". "+q[2][examAnswers[i]]:"No answer";
+    return '<div class="review-item '+(right?"right":"wrong")+'"><b>'+(i+1)+". "+esc(q[1])+"</b><br>"
+      +"Your answer: "+esc(yours)+(right?" ✓":" ✗<br>Correct answer: "+"ABCD"[q[3]]+". "+esc(q[2][q[3]]))+"</div>";
+  }).join("");
+  examEl("examCopyFeedback").textContent="";
+  examEl("examResult").className="card exam-result show";
+  examEl("examResult").scrollIntoView({behavior:"smooth",block:"start"});
+}
+examEl("examStart").addEventListener("click",startExam);
+examEl("examPrev").addEventListener("click",function(){if(examIdx>0){examIdx--;renderExamQuestion();}});
+examEl("examNext").addEventListener("click",function(){if(examIdx<EXAM_QUESTIONS.length-1){examIdx++;renderExamQuestion();}});
+examEl("examSubmit").addEventListener("click",function(){
+  var missing=EXAM_QUESTIONS.length-examAnsweredCount();
+  if(missing>0&&examEl("examWarn").className.indexOf("show")<0){
+    var w=examEl("examWarn");
+    w.innerHTML="You have not answered "+missing+" question"+(missing===1?"":"s")+" yet. Tap the numbers below to answer them, or tap <b>Submit exam</b> again to submit now.";
+    w.className="exam-warn show";return;
+  }
+  finishExam(false);
+});
+examEl("examSend").addEventListener("click",function(){
+  window.open("https://wa.me/93783589828?text="+encodeURIComponent(examResultMessage().text),"_blank");
+});
+examEl("examCopy").addEventListener("click",function(){
+  var msg=examResultMessage().text,fb=examEl("examCopyFeedback");
+  function done(){fb.textContent="Copied! Paste it in WhatsApp to your teacher.";}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){fb.textContent=msg;});}
+  else{fb.textContent=msg;}
+});
+examEl("examRetake").addEventListener("click",function(){
+  examEl("examResult").className="card exam-result";
+  examEl("examStartCard").hidden=false;
+  examEl("exam").scrollIntoView({behavior:"smooth",block:"start"});
+});
+function examAnnouncement(){
+  return "Assalamu alaikum, dear students. This month's online class exam information at Rahim Online Professional Academy:\n"
+    +"Exam: "+examEl("tuTitle").value.trim()+"\nMonth: "+examEl("tuMonth").value.trim()
+    +"\nClass: "+examEl("tuClass").value.trim()+"\nDate & time: "+examEl("tuWhen").value.trim()
+    +"\nTopics: "+examEl("tuTopics").value.trim()
+    +"\nQuestions: 50 · Marks: 100 · Time: 60 minutes\nInstructions: "+examEl("tuInstructions").value.trim();
+}
+examEl("tuApply").addEventListener("click",function(){
+  examEl("examTitle").textContent=examEl("tuTitle").value.trim()||"Speaking Class Monthly Exam";
+  examEl("examMonth").textContent=examEl("tuMonth").value.trim();
+  examEl("examClassInfo").textContent=examEl("tuClass").value.trim();
+  examEl("examWhen").textContent=examEl("tuWhen").value.trim();
+  examEl("examTopics").textContent=examEl("tuTopics").value.trim();
+  examEl("examInstructions").innerHTML="<b>Instructions:</b> "+esc(examEl("tuInstructions").value.trim());
+  var preview=examEl("tuPreview");
+  preview.textContent=examAnnouncement();
+  preview.className="teacher-preview show";
+  examEl("tuFeedback").textContent="Preview only in this tab — not published for students. To publish it for every student, the site must be updated.";
+});
+examEl("tuCopy").addEventListener("click",function(){
+  var msg=examAnnouncement(),fb=examEl("tuFeedback");
+  function done(){fb.textContent="Copied! Paste it for your students.";}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){fb.textContent=msg;});}
+  else{fb.textContent=msg;}
+});
+</script>
+<script>
+(function(){
+  if("serviceWorker" in navigator){
+    window.addEventListener("load",function(){
+      navigator.serviceWorker.register("data:application/javascript;base64,LyogUlBBIEFjYWRlbXkgc2VydmljZSB3b3JrZXIuCiAgIENhY2hlcyB0aGUgYXBwIHNoZWxsIHNvIHRoZSBpbnN0YWxsZWQgYXBwIG9wZW5zIGZhc3QgYW5kIHdvcmtzIG9mZmxpbmUuCiAgIEJ1bXAgQ0FDSEVfTkFNRSB3aGVuZXZlciB0aGUgc2l0ZSBjb250ZW50IGNoYW5nZXMuICovCnZhciBDQUNIRV9OQU1FID0gInJwYS1hY2FkZW15LXYxIjsKdmFyIEFQUF9TSEVMTCA9IFsKICAiLi4vaW5kZXguaHRtbCIsCiAgIi4uLyIsCiAgIm1hbmlmZXN0LndlYm1hbmlmZXN0IiwKICAiaWNvbi0xOTIucG5nIiwKICAiaWNvbi01MTIucG5nIgpdOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJpbnN0YWxsIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLm9wZW4oQ0FDSEVfTkFNRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgcmV0dXJuIGNhY2hlLmFkZEFsbChBUFBfU0hFTEwpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7CiAgICAgIHJldHVybiBzZWxmLnNraXBXYWl0aW5nKCk7CiAgICB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJhY3RpdmF0ZSIsIGZ1bmN0aW9uIChldmVudCkgewogIGV2ZW50LndhaXRVbnRpbCgKICAgIGNhY2hlcy5rZXlzKCkudGhlbihmdW5jdGlvbiAoa2V5cykgewogICAgICByZXR1cm4gUHJvbWlzZS5hbGwoa2V5cy5tYXAoZnVuY3Rpb24gKGtleSkgewogICAgICAgIHJldHVybiBrZXkgPT09IENBQ0hFX05BTUUgPyBudWxsIDogY2FjaGVzLmRlbGV0ZShrZXkpOwogICAgICB9KSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsKICAgICAgcmV0dXJuIHNlbGYuY2xpZW50cy5jbGFpbSgpOwogICAgfSkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcigiZmV0Y2giLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBpZiAoZXZlbnQucmVxdWVzdC5tZXRob2QgIT09ICJHRVQiKSByZXR1cm47CiAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICBmZXRjaChldmVudC5yZXF1ZXN0KS50aGVuKGZ1bmN0aW9uIChyZXNwb25zZSkgewogICAgICB2YXIgY29weSA9IHJlc3BvbnNlLmNsb25lKCk7CiAgICAgIGNhY2hlcy5vcGVuKENBQ0hFX05BTUUpLnRoZW4oZnVuY3Rpb24gKGNhY2hlKSB7CiAgICAgICAgY2FjaGUucHV0KGV2ZW50LnJlcXVlc3QsIGNvcHkpOwogICAgICB9KTsKICAgICAgcmV0dXJuIHJlc3BvbnNlOwogICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgewogICAgICByZXR1cm4gY2FjaGVzLm1hdGNoKGV2ZW50LnJlcXVlc3QpLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICAgIHJldHVybiBjYWNoZWQgfHwgY2FjaGVzLm1hdGNoKCIuLi9pbmRleC5odG1sIik7CiAgICAgIH0pOwogICAgfSkKICApOwp9KTsK").catch(function(){});
+    });
+  }
+  var installBtn=document.getElementById("installBtn");
+  var installHelp=document.getElementById("installHelp");
+  window.addEventListener("appinstalled",function(){
+    installBtn.textContent="App installed ✓";
+    installBtn.disabled=true;
+    installHelp.className="install-help";
+  });
+  if(window.matchMedia("(display-mode: standalone)").matches||window.navigator.standalone){
+    installBtn.textContent="App installed ✓";
+    installBtn.disabled=true;
+  }
+  installBtn.addEventListener("click",function(){
+    installHelp.className="install-help"+(installHelp.className.indexOf("show")>-1?"":" show");
+    if(installHelp.className.indexOf("show")>-1)installHelp.scrollIntoView({behavior:"smooth",block:"nearest"});
+  });
+})();
+</script>
+<script>
+(function(){
+  var btn=document.getElementById("backToTop");
+  function toggleBackToTop(){
+    btn.hidden=window.scrollY<=600;
+  }
+  window.addEventListener("scroll",toggleBackToTop,{passive:true});
+  toggleBackToTop();
+  btn.addEventListener("click",function(){
+    var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({top:0,behavior:reduced?"auto":"smooth"});
+  });
+})();
+</script>
+<script>
+(function(){
+  var link=document.getElementById("navExam");
+  var exam=document.getElementById("exam");
+  if(!link||!exam)return;
+  function setActive(on){
+    link.classList.toggle("active",on);
+    if(on)link.setAttribute("aria-current","true");
+    else link.removeAttribute("aria-current");
+  }
+  link.addEventListener("click",function(e){
+    e.preventDefault();
+    setActive(true);
+    var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    exam.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
+  });
+  if("IntersectionObserver" in window){
+    var observer=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){setActive(entry.isIntersecting);});
+    },{rootMargin:"-35% 0px -55% 0px"});
+    observer.observe(exam);
+  }
+})();
+</script>
+<script>
+(function(){
+  var link=document.getElementById("navJoin");
+  var book=document.getElementById("book");
+  if(!link||!book)return;
+  function setActive(on){
+    link.classList.toggle("active",on);
+    if(on)link.setAttribute("aria-current","true");
+    else link.removeAttribute("aria-current");
+  }
+  link.addEventListener("click",function(e){
+    e.preventDefault();
+    setActive(true);
+    var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    book.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
+  });
+  if("IntersectionObserver" in window){
+    var observer=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){setActive(entry.isIntersecting);});
+    },{rootMargin:"-35% 0px -55% 0px"});
+    observer.observe(book);
+  }
+})();
+</script>
+<script>
+(function(){
+  var link=document.getElementById("teacherLink");
+  var section=document.getElementById("teacher");
+  var details=document.getElementById("teacherDetails");
+  var summary=document.getElementById("teacherSummary");
+  if(!section||!details)return;
+  function openTeacherArea(scroll){
+    details.open=true;
+    if(scroll){
+      var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      section.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
+      if(summary)summary.focus({preventScroll:true});
+    }
+  }
+  if(link){
+    link.addEventListener("click",function(e){
+      e.preventDefault();
+      openTeacherArea(true);
+    });
+  }
+  if(window.location.hash==="#teacher")openTeacherArea(false);
+  window.addEventListener("hashchange",function(){
+    if(window.location.hash==="#teacher")openTeacherArea(true);
+  });
+})();
 </script>
 </body>
 </html>
