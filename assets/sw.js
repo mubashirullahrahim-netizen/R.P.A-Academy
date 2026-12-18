@@ -3,7 +3,7 @@
    covers the whole site. All cache paths are absolute under /R.P.A-Academy/
    so they never resolve to the github.io root.
    Bump CACHE_NAME whenever the site content changes. */
-var CACHE_NAME = "rpa-academy-v3";
+var CACHE_NAME = "rpa-academy-v4";
 var APP_SHELL = [
   "/R.P.A-Academy/",
   "/R.P.A-Academy/index.html",

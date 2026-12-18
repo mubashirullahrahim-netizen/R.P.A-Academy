@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <link rel="icon" type="image/png" href="/R.P.A-Academy/icon-192.png">
-<link rel="manifest" href="assets/manifest.webmanifest">
+<link rel="manifest" href="data:application/octet-stream;base64,eyJiYWNrZ3JvdW5kX2NvbG9yIjoiI0ZBRjlGNiIsImRlc2NyaXB0aW9uIjoiTGVhcm4gRW5nbGlzaCB3aXRoIFRlYWNoZXIgTXViYXNoaXI6IDEwMDAgd29yZHMgd2l0aCBQYXNodG8gbWVhbmluZ3MsIDEwMDAgc2VudGVuY2VzLCBncmFtbWFyLCBsaXZlIG9ubGluZSBjbGFzc2VzIGFuZCB0aGUgbW9udGhseSBPbmxpbmUgQ2xhc3MgRXhhbS4iLCJkaXNwbGF5Ijoic3RhbmRhbG9uZSIsImljb25zIjpbeyJwdXJwb3NlIjoiYW55Iiwic2l6ZXMiOiIxOTJ4MTkyIiwic3JjIjoiL1IuUC5BLUFjYWRlbXkvaWNvbi0xOTIucG5nIiwidHlwZSI6ImltYWdlL3BuZyJ9LHsicHVycG9zZSI6ImFueSIsInNpemVzIjoiNTEyeDUxMiIsInNyYyI6Ii9SLlAuQS1BY2FkZW15L2ljb24tNTEyLnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifSx7InB1cnBvc2UiOiJtYXNrYWJsZSIsInNpemVzIjoiNTEyeDUxMiIsInNyYyI6Ii9SLlAuQS1BY2FkZW15L2ljb24tNTEyLnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifV0sImlkIjoiL1IuUC5BLUFjYWRlbXkvIiwibGFuZyI6ImVuIiwibmFtZSI6IlJhaGltIE9ubGluZSBQcm9mZXNzaW9uYWwgQWNhZGVteSIsIm9yaWVudGF0aW9uIjoicG9ydHJhaXQiLCJzY29wZSI6Ii9SLlAuQS1BY2FkZW15LyIsInNob3J0X25hbWUiOiJSUEEgQWNhZGVteSIsInN0YXJ0X3VybCI6Imh0dHBzOi8vbXViYXNoaXJ1bGxhaHJhaGltLW5ldGl6ZW4uZ2l0aHViLmlvL1IuUC5BLUFjYWRlbXkvaW5kZXguaHRtbCIsInRoZW1lX2NvbG9yIjoiI0ZGRDkzRCJ9">
 <meta name="theme-color" content="#FFD93D">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -173,6 +173,65 @@ tr:nth-child(even) td{background:var(--bg)}
 .exam-warn.show{display:block}
 .exam-result{margin-top:18px;background:var(--mint-soft);display:none}
 .exam-result.show{display:block}
+.m2-wrap{margin-top:28px}
+.m2-head{background:var(--yellow);border:2px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:24px}
+.m2-head h3{font-family:"Archivo Black",sans-serif;font-size:28px;line-height:1.15;margin:10px 0 8px}
+.m2-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.m2-meta div{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 14px;font-weight:700;line-height:1.5}
+.m2-meta b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+.m2-part{margin-top:18px;background:#fff}
+.m2-part h3{font-family:"Archivo Black",sans-serif;font-size:22px;margin:8px 0 4px;line-height:1.2}
+.m2-q{border-top:2px solid #eee;padding:16px 0}
+.m2-q:first-of-type{border-top:0}
+.m2-q label{font-size:16px;line-height:1.5}
+.m2-q .q-num{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;padding:2px 10px;font-size:13px;margin-right:8px;vertical-align:2px}
+.m2-q .quote{font-style:italic;font-weight:800}
+.m2-q textarea{width:100%;margin-top:10px;border:2px solid var(--ink);border-radius:12px;padding:12px 14px;background:#fff;font-weight:600;line-height:1.6;resize:vertical}
+.m2-q textarea:focus{outline:3px solid var(--blue-soft);outline-offset:1px}
+.m2-word{font-family:"Archivo Black",sans-serif;font-size:20px}
+.m2-success{display:none;margin-top:18px;background:var(--mint-soft)}
+.m2-success.show{display:block}
+.marks-badge{display:inline-block;background:var(--yellow);border:2px solid var(--ink);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:900;margin-left:8px;vertical-align:2px}
+.marks-badge.mint{background:var(--mint)}
+.marks-badge.pink{background:var(--pink)}
+.marks-summary{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:16px}
+.marks-summary div{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 14px;font-weight:700;line-height:1.5}
+.marks-summary b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+.marks-summary .big{font-family:"Archivo Black",sans-serif;font-size:24px}
+.voice-box{margin-top:12px;background:var(--yellow-soft);border:2px solid var(--ink);border-radius:14px;padding:14px}
+.voice-head{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.voice-badge{background:var(--pink);border:2px solid var(--ink);border-radius:999px;padding:3px 11px;font-weight:900;font-size:13px}
+.voice-status{font-weight:900;font-size:14px}
+.voice-status.done{color:#0a6b4a}
+.voice-controls{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
+.voice-audio{width:100%;margin-top:12px}
+.voice-hint{margin:10px 0 0;font-size:14px;line-height:1.55;font-weight:600;color:var(--muted)}
+.voice-box.recording{outline:3px solid var(--pink);outline-offset:2px}
+.mic-box{margin-top:16px;background:var(--yellow-soft);border:2px solid var(--ink);border-radius:14px;padding:14px 16px}
+.mic-box .mic-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.mic-status{font-weight:900;font-size:14px}
+.mic-status.ok{color:#0a6b4a}
+.mic-status.err{color:#9b1c2e}
+.mic-msg{margin:10px 0 0;font-weight:700;line-height:1.55;display:none}
+.mic-msg.show{display:block}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none!important}
+.voice-box.submitted{background:var(--mint-soft)}
+.voice-box.submitted .voice-badge{background:var(--mint)}
+.voice-locked{font-weight:900;margin-top:10px;display:none}
+.voice-box.submitted .voice-locked{display:block}
+.word-result{margin-top:10px;font-weight:800;font-size:14px;line-height:1.5}
+.score-box{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:15px 17px;margin-top:14px;line-height:1.6;font-weight:700}
+.score-box .big-score{font-family:"Archivo Black",sans-serif;font-size:34px;line-height:1.1}
+.tm-box{margin-top:22px;background:#fff;border:3px dashed var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:24px}
+.tm-box h3{font-family:"Archivo Black",sans-serif;font-size:24px;line-height:1.2;margin:10px 0 6px}
+.tm-total{background:var(--ink);color:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 16px;font-weight:800;line-height:1.5;margin-top:14px}
+.tm-total .big{font-family:"Archivo Black",sans-serif;font-size:32px;line-height:1.1;display:block}
+.tm-preview{display:none;margin-top:14px;background:var(--yellow-soft);border:2px solid var(--ink);border-radius:14px;padding:14px 16px;font-weight:600;line-height:1.65;white-space:pre-wrap}
+.tm-preview.show{display:block}
+.tm-warn{display:none;background:var(--pink-soft);border:2px solid var(--ink);border-radius:14px;padding:13px 16px;font-weight:800;line-height:1.55;margin-top:14px}
+.tm-warn.show{display:block}
+@media(max-width:600px){.marks-summary{grid-template-columns:1fr}}
+@media(max-width:600px){.m2-meta{grid-template-columns:1fr}}
 .exam-score{font-family:"Archivo Black",sans-serif;font-size:clamp(44px,8vw,72px);line-height:1;margin:12px 0}
 .review-list{display:grid;gap:12px;margin-top:20px}
 .review-item{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:15px 17px;line-height:1.6;font-weight:600}
@@ -192,6 +251,38 @@ footer{margin-top:80px;border-top:2px solid var(--ink);padding-top:26px;display:
 #backToTop:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
 #backToTop:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
 #backToTop:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+
+.trainer-gate-wrap{margin-top:22px;text-align:center;background:#fff;border:2px dashed var(--ink);border-radius:16px;padding:18px}
+.blank-bar{position:sticky;top:0;z-index:90;background:#fff;border-bottom:2px solid var(--ink);padding:10px 18px;display:none;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.blank-bar.show{display:flex}
+.blank-bar .blank-title{font-family:"Archivo Black",sans-serif;font-size:18px}
+body.blank-mode{background:#fff}
+body.blank-mode nav{display:none!important}
+body.blank-mode .bento,body.blank-mode #installCard,body.blank-mode #about,body.blank-mode #book,body.blank-mode #library,body.blank-mode #grammar,body.blank-mode footer,body.blank-mode #backToTop{display:none!important}
+body.blank-mode .wrap{max-width:880px;padding-top:18px}
+body.blank-first #exam .sec-head,body.blank-first #exam .exam-grid,body.blank-first #month2Test,body.blank-first .trainer-gate-wrap{display:none!important}
+body.blank-m2 #exam .sec-head,body.blank-m2 #exam .exam-grid,body.blank-m2 #examPanel,body.blank-m2 #examResult,body.blank-m2 .trainer-gate-wrap,body.blank-m2 #m2StartCard,body.blank-m2 .m2-head{display:none!important}
+.pin-overlay{position:fixed;inset:0;background:rgba(17,17,17,.72);z-index:300;display:none;align-items:center;justify-content:center;padding:18px}
+.pin-overlay.show{display:flex}
+.pin-card{background:#fff;border:2px solid var(--ink);border-radius:20px;box-shadow:8px 8px 0 var(--ink);padding:26px;max-width:380px;width:100%}
+.pin-card h3{font-family:"Archivo Black",sans-serif;font-size:24px;margin:0 0 6px}
+.pin-error{display:none;background:var(--pink-soft);border:2px solid var(--ink);border-radius:12px;padding:11px 14px;font-weight:800;margin-top:14px;line-height:1.5}
+.pin-error.show{display:block}
+.tm-review{margin-top:16px;background:var(--blue-soft);border:2px solid var(--ink);border-radius:14px;padding:15px 17px;line-height:1.6;font-weight:600;max-height:420px;overflow:auto}
+.tm-review h4{margin:0 0 8px;font-size:17px}
+.tm-review .tm-ans{border-top:1.5px solid rgba(17,17,17,.25);padding:9px 0}
+.tm-record{margin-top:16px;background:var(--yellow-soft);border:3px solid var(--ink);border-radius:16px;box-shadow:5px 5px 0 var(--ink);padding:18px}
+.tm-record[hidden]{display:none!important}
+.tm-record .rec-name{font-family:"Archivo Black",sans-serif;font-size:28px;line-height:1.15;margin:8px 0 2px;word-break:break-word}
+.tm-record .rec-test{font-weight:800;line-height:1.5}
+.tm-record .rec-auto{background:var(--ink);color:#fff;border:2px solid var(--ink);border-radius:14px;padding:16px;text-align:center;margin-top:14px}
+.tm-record .rec-auto .rec-auto-label{font-weight:900;font-size:13px;text-transform:uppercase;letter-spacing:.6px}
+.tm-record .rec-auto .rec-auto-big{font-family:"Archivo Black",sans-serif;font-size:54px;line-height:1.05;display:block;margin-top:4px}
+.tm-record .rec-auto .rec-auto-sub{font-weight:800;font-size:15px;line-height:1.5;display:block;margin-top:4px}
+.tm-record .rec-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.tm-record .rec-grid div{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:10px 12px;font-weight:700;line-height:1.5;word-break:break-word}
+.tm-record .rec-grid b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+@media(max-width:600px){.tm-record .rec-grid{grid-template-columns:1fr}.tm-record .rec-auto .rec-auto-big{font-size:44px}.tm-record .rec-name{font-size:24px}}
 @media(max-width:900px){
  .bento{grid-template-columns:1fr 1fr}.hero{grid-column:span 2}.builder,.grammar-bite{grid-column:span 2}
  .grid{grid-template-columns:1fr 1fr}.about-grid,.booking-grid,.exam-grid{grid-template-columns:1fr}.rule-grid{grid-template-columns:1fr 1fr}
@@ -221,13 +312,14 @@ footer{margin-top:80px;border-top:2px solid var(--ink);padding-top:26px;display:
 <a href="#about">About Teacher</a><a href="#book">Book a Class</a><a class="nav-exam" id="navExam" href="#exam">Online Class Exam</a><a href="#library">Library</a><a href="#grammar">Grammar</a>
 <a class="nav-cta" id="navJoin" href="#book">Join Online Class</a>
 </div></div></nav>
+<div class="blank-bar" id="blankBar" hidden><span class="blank-title" id="blankBarTitle">Exam</span><button class="btn small" id="blankExit" type="button">&larr; Exit / Back to RPA Academy</button></div>
 
 <main class="wrap" id="top">
 <div class="bento">
   <div class="card hero">
     <span class="tag">Rahim Online Professional Academy</span>
     <h1>Learn English.<br>Speak with confidence.</h1>
-    <p>1000 words with Pashto meanings, 1000 common sentences, 100 spoken structures, 100 speaking questions, 50 easy topics and full grammar — free for every student, with live online classes from Teacher Mubashir.</p>
+    <p>1000 words with Pashto meanings, 1000 common sentences, 100 spoken structures, 100 speaking questions, 50 easy topics and full grammar — free reading lessons on this website, for self-study only, not a live class with the teacher. Live online classes with Teacher Mubashir are separate — please book your seat below.</p>
     <div class="searchbar">
       <input id="heroSearch" type="search" placeholder="Search a word or grammar rule… e.g. brave, passive, tenses" aria-label="Search words and grammar">
       <button class="btn blue" id="heroSearchBtn" type="button">Search</button>
@@ -255,7 +347,7 @@ footer{margin-top:80px;border-top:2px solid var(--ink);padding-top:26px;display:
   <div class="card builder">
     <span class="tag blue">Sentence Builder</span>
     <h2>Put the words in order</h2>
-    <p class="muted">Tap the words to build a correct sentence. Tap a word in your answer to take it back.</p>
+    
     <div class="answer-line" id="builderAnswer" aria-label="Your sentence"></div>
     <div class="row" id="builderBank"></div>
     <div class="feedback" id="builderFeedback"></div>
@@ -271,7 +363,7 @@ footer{margin-top:80px;border-top:2px solid var(--ink);padding-top:26px;display:
     <h2 style="color:#fff">Words learned today</h2>
     <div class="progress-num"><span id="learnedCount">0</span><span style="font-size:22px"> / 20 goal</span></div>
     <div class="bar"><i id="progressBar"></i></div>
-    <p class="muted" id="progressMsg">Open the word library below and tap “I learned this” on each new word. Small steps every day make strong English.</p>
+    <p class="muted" id="progressMsg"></p>
     <a class="btn yellow small" href="#library">Start learning ↓</a>
   </div>
 
@@ -294,11 +386,11 @@ footer{margin-top:80px;border-top:2px solid var(--ink);padding-top:26px;display:
 </div>
 
 <div class="card install-card" id="installCard">
-  <img src="icon-192.png" alt="RPA Academy app icon">
+  <img src="data:image/png;base64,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" alt="RPA Academy app icon">
   <div class="grow">
     <span class="tag mint">Free App for Students</span>
     <h2>Install RPA Academy on your phone</h2>
-    <p class="muted" style="margin:0">Free for every student. Install it once from your browser, then open RPA Academy from your home screen like a real app — words, grammar, classes and your monthly exam in one place.</p>
+    <p class="muted" style="margin:0">Free for every student.</p>
   </div>
   <button class="btn mint" id="installBtn" type="button">Install App — Free</button>
   <div class="install-help" id="installHelp">
@@ -332,7 +424,7 @@ footer{margin-top:80px;border-top:2px solid var(--ink);padding-top:26px;display:
 <section id="book">
   <div class="sec-head"><span class="tag">Online Class Booking</span>
   <h2>Book your online class</h2>
-  <p>Choose your class, fill the short form, and send it to Teacher Mubashir on WhatsApp. He will reply with your class time and Google Meet link.</p></div>
+  </div>
   <div class="booking-grid">
     <div class="card class-card speaking"><span class="tag">Most Popular</span>
       <h3>Online Special Speaking Class</h3>
@@ -364,20 +456,20 @@ footer{margin-top:80px;border-top:2px solid var(--ink);padding-top:26px;display:
       <button class="btn" type="button" id="bkCopy">Copy booking message</button>
       <span class="feedback" id="bkFeedback" style="margin:0"></span>
     </div>
-    <p class="muted">Teacher's WhatsApp: <b>+93 783 589 828</b>. Classes are live on Google Meet with Teacher Mubashir.</p>
+    <p class="muted">Teacher's WhatsApp: <b>+93 783 589 828</b></p>
   </form>
 </section>
 
 <section id="exam">
   <div class="sec-head"><span class="tag pink">Special Menu · Monthly Exam</span>
   <h2>Online Class Exam</h2>
-  <p>Every month, Teacher Mubashir puts the new exam information here. Read this month's exam information, then take your exam when your teacher tells you to start.</p></div>
+  </div>
 
   <div class="exam-grid">
     <div class="card exam-info">
       <span class="tag pink">This Month's Exam</span>
       <h3 id="examTitle">Speaking Class Monthly Exam</h3>
-      <p class="muted" id="examIntro" style="font-size:16px">This month's exam checks your speaking answers, grammar and vocabulary from your online class lessons. Answer all 50 questions carefully.</p>
+      <p class="muted" id="examIntro" style="font-size:16px">This month's exam checks your speaking answers, grammar and vocabulary from your online class lessons.</p>
       <div class="exam-meta">
         <div><b>Month</b><span id="examMonth">December 2026</span></div>
         <div><b>Class</b><span id="examClassInfo">Online Special Speaking Class</span></div>
@@ -386,26 +478,32 @@ footer{margin-top:80px;border-top:2px solid var(--ink);padding-top:26px;display:
         <div><b>Questions</b>50 questions</div>
         <div><b>Marks &amp; time</b>100 marks · 60 minutes</div>
       </div>
-      <p class="muted" id="examInstructions" style="margin-top:16px"><b>Instructions:</b> Choose one answer for every question. Each correct answer gives you 2 marks. Work alone and do not use a dictionary.</p>
+      
     </div>
 
     <div class="card" id="examStartCard">
       <span class="tag blue">Take Your Exam</span>
       <h2>Ready, student?</h2>
-      <ol class="exam-steps">
-        <li>Write your name and choose your class.</li>
-        <li>Tap <b>Start exam</b> — your 60 minutes will begin.</li>
-        <li>Answer all 50 questions, then submit.</li>
-        <li>See your marks and send your result to your teacher on WhatsApp.</li>
-      </ol>
+
       <div class="form-grid" style="grid-template-columns:1fr">
         <label>Your full name<input id="examName" placeholder="e.g. Ahmad Rahimi" autocomplete="name"></label>
+        <label>Your WhatsApp number<input id="examPhone" placeholder="e.g. 07xx xxx xxx" autocomplete="tel" inputmode="tel"></label>
         <label>Your class<select id="examClass">
           <option>Online Special Speaking Class</option><option>Online Special Grammar Class</option>
           <option>Speaking + Grammar (both)</option></select></label>
       </div>
+      <div class="mic-box" id="examMicBox">
+        <div class="mic-row">
+          <span style="font-weight:900">🎤 Microphone</span>
+          <span class="mic-status" id="examMicStatus">Not allowed yet</span>
+        </div>
+        <div class="row" style="margin-top:10px">
+          <button class="btn blue small" id="examMicBtn" type="button">Allow microphone</button>
+        </div>
+        <p class="mic-msg" id="examMicMsg" role="alert"></p>
+      </div>
       <div class="row">
-        <button class="btn pink" id="examStart" type="button">Start exam · 60 minutes</button>
+        <button class="btn pink" id="examStart" type="button" disabled>Start exam · 60 minutes</button>
         <span class="feedback" id="examStartFeedback" style="margin:0"></span>
       </div>
       <p class="muted">50 questions · 100 marks · 2 marks for each correct answer.</p>
@@ -439,18 +537,194 @@ footer{margin-top:80px;border-top:2px solid var(--ink);padding-top:26px;display:
     <div class="row">
       <button class="btn mint" id="examSend" type="button">Send result to teacher on WhatsApp</button>
       <button class="btn" id="examCopy" type="button">Copy result</button>
+      <button class="btn blue" id="examDownloadJson" type="button">Download result JSON</button>
       <button class="btn yellow" id="examRetake" type="button">Take exam again</button>
       <span class="feedback" id="examCopyFeedback" style="margin:0"></span>
     </div>
     <h3 style="font-family:'Archivo Black',sans-serif;font-size:24px;margin:28px 0 0">Check your answers</h3>
     <div class="review-list" id="examReview"></div>
   </div>
+
+  <div class="trainer-gate-wrap" id="trainerGateFirstWrap"><button class="btn small" id="trainerModeBtnFirst" type="button">Trainer Mode</button></div>
+  <div class="tm-box" id="firstTeacherMarking" hidden>
+    <span class="tag" style="background:var(--ink);color:#fff">For Teacher Only · First Month Exam Marking</span>
+    <h3>Teacher Marking — First Month Exam</h3>
+    
+    <div class="tm-record" id="fTmRecord" hidden aria-live="polite"></div>
+    <div class="form-grid" style="margin-top:16px">
+      <label>Student name<input id="fTmName" placeholder="e.g. Ahmad Rahimi" autocomplete="off"></label>
+      <label>Student WhatsApp number<input id="fTmPhone" placeholder="e.g. 07xx xxx xxx" autocomplete="off" inputmode="tel"></label>
+      <label>Auto mark ( / 100)<input id="fTmAuto" type="number" min="0" max="100" step="0.5" placeholder="0 – 100" inputmode="decimal"></label>
+      <label>Trainer mark — voice / speaking<input id="fTmTrainer" type="number" min="0" step="0.5" placeholder="Mark you give" inputmode="decimal"></label>
+    </div>
+    <label style="margin-top:14px">Student result JSON
+      <input id="fTmJsonFile" type="file" accept=".json,.txt,application/json,text/plain">
+    </label>
+    <div class="tm-review" id="fTmReview" hidden></div>
+    <div class="tm-total" aria-live="polite">Total mark<span class="big" id="fTmTotal">—</span><span id="fTmBreakdown">Auto — / 100 &nbsp;+&nbsp; Trainer —</span></div>
+    <div class="tm-warn" id="fTmWarn" role="alert"></div>
+    <div class="tm-preview" id="fTmPreview" aria-live="polite"></div>
+    <div class="row">
+      <button class="btn mint" id="fTmSend" type="button">Send total mark to student on WhatsApp</button>
+      <button class="btn" id="fTmExit" type="button">Exit Trainer Mode</button>
+      <span class="feedback" id="fTmFeedback" style="margin:0"></span>
+    </div>
+    
+  </div>
+
+  <div class="m2-wrap" id="month2Test">
+    <div class="m2-head">
+      <span class="tag pink">New · Month 2 Test</span>
+      <h3>Month 2 Two-Week Speaking &amp; Vocabulary Test</h3>
+      <p class="muted" style="font-size:16px;margin:0">Weeks 1 &amp; 2 · Trainer: Eng. Mubashir Ullah Rahim</p>
+      <div class="m2-meta">
+        <div><b>Test</b>Month 2 — Two-Week Test (Weeks 1 &amp; 2)</div>
+        <div><b>Total marks</b>50 marks · 30 questions</div>
+        <div><b>Voice — 40 marks</b>Quotes (1–10) + Speaking (21–30) · 2 marks each</div>
+        <div><b>Words — 10 marks</b>Vocabulary (11–20) · 1 mark each · Auto-marked</div>
+      </div>
+
+    </div>
+
+    <form id="m2Form" novalidate>
+      <div class="card" id="m2StartCard" style="margin-top:18px">
+        <span class="tag blue">Take Your Test</span>
+        <h3 style="font-family:'Archivo Black',sans-serif;font-size:22px;margin:10px 0 4px">Ready, student?</h3>
+
+        <div class="form-grid">
+          <label>Your full name<input id="m2Name" required placeholder="e.g. Ahmad Rahimi" autocomplete="name"></label>
+          <label>Your WhatsApp number<input id="m2Phone" required placeholder="e.g. 07xx xxx xxx" autocomplete="tel"></label>
+          <label>Your class<select id="m2Class"><option>Online Special Speaking Class</option><option>Online Special Grammar Class</option><option>Speaking + Grammar (both)</option></select></label>
+          <label>Date<input id="m2Date" type="date"></label>
+        </div>
+        <div class="mic-box" id="m2MicBox">
+          <div class="mic-row">
+            <span style="font-weight:900">🎤 Microphone</span>
+            <span class="mic-status" id="m2MicStatus">Not allowed yet</span>
+          </div>
+          <div class="row" style="margin-top:10px">
+            <button class="btn blue small" id="m2MicBtn" type="button">Allow microphone</button>
+          </div>
+          <p class="mic-msg" id="m2MicMsg" role="alert"></p>
+        </div>
+        <div class="row">
+          <button class="btn pink" id="m2Start" type="button" disabled>Start test</button>
+          <span class="feedback" id="m2StartFeedback" style="margin:0"></span>
+        </div>
+        
+        <p style="font-weight:900;line-height:1.55;margin:14px 0 0" id="m2StartedNote" hidden></p>
+      </div>
+
+      <div id="m2TestBody" hidden>
+      <div class="card m2-part">
+        <span class="tag pink">Part 1 · 1–10</span>
+        <h3>Explain the quote — answer by voice <span class="marks-badge pink">2 marks each · 20 marks</span></h3>
+        <p class="muted">Explain each quote by voice (2–4 sentences).</p>
+        <div class="m2-q"><label for="m2q1"><span class="q-num">1</span><span class="quote">“Small daily improvements lead to big results over time.”</span></label><div class="voice-box" id="voiceBox1"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus1">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec1">● Record voice</button><button type="button" class="btn small" id="voiceStop1" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry1" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec1" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked1">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio1" controls hidden preload="metadata"></audio></div><textarea id="m2q1" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q2"><span class="q-num">2</span><span class="quote">“To travel is to open your eyes to new ways of living.”</span></label><div class="voice-box" id="voiceBox2"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus2">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec2">● Record voice</button><button type="button" class="btn small" id="voiceStop2" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry2" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec2" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked2">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio2" controls hidden preload="metadata"></audio></div><textarea id="m2q2" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q3"><span class="q-num">3</span><span class="quote">“Take care of your body; it is the only place you have to live.”</span></label><div class="voice-box" id="voiceBox3"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus3">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec3">● Record voice</button><button type="button" class="btn small" id="voiceStop3" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry3" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec3" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked3">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio3" controls hidden preload="metadata"></audio></div><textarea id="m2q3" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q4"><span class="q-num">4</span><span class="quote">“A true friend is someone who walks in when the rest of the world walks out.”</span></label><div class="voice-box" id="voiceBox4"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus4">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec4">● Record voice</button><button type="button" class="btn small" id="voiceStop4" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry4" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec4" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked4">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio4" controls hidden preload="metadata"></audio></div><textarea id="m2q4" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q5"><span class="q-num">5</span><span class="quote">“A goal without a plan is just a wish.”</span></label><div class="voice-box" id="voiceBox5"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus5">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec5">● Record voice</button><button type="button" class="btn small" id="voiceStop5" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry5" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec5" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked5">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio5" controls hidden preload="metadata"></audio></div><textarea id="m2q5" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q6"><span class="q-num">6</span><span class="quote">“Every expert was once a beginner.”</span></label><div class="voice-box" id="voiceBox6"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus6">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec6">● Record voice</button><button type="button" class="btn small" id="voiceStop6" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry6" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec6" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked6">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio6" controls hidden preload="metadata"></audio></div><textarea id="m2q6" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q7"><span class="q-num">7</span><span class="quote">“Look deep into nature, and then you will understand everything better.”</span></label><div class="voice-box" id="voiceBox7"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus7">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec7">● Record voice</button><button type="button" class="btn small" id="voiceStop7" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry7" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec7" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked7">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio7" controls hidden preload="metadata"></audio></div><textarea id="m2q7" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q8"><span class="q-num">8</span><span class="quote">“Do not save what is left after spending; spend what is left after saving.”</span></label><div class="voice-box" id="voiceBox8"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus8">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec8">● Record voice</button><button type="button" class="btn small" id="voiceStop8" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry8" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec8" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked8">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio8" controls hidden preload="metadata"></audio></div><textarea id="m2q8" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q9"><span class="q-num">9</span><span class="quote">“Technology is a useful servant, but a dangerous master.”</span></label><div class="voice-box" id="voiceBox9"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus9">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec9">● Record voice</button><button type="button" class="btn small" id="voiceStop9" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry9" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec9" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked9">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio9" controls hidden preload="metadata"></audio></div><textarea id="m2q9" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q10"><span class="q-num">10</span><span class="quote">“Kindness is a language which the deaf can hear and the blind can see.”</span></label><div class="voice-box" id="voiceBox10"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus10">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec10">● Record voice</button><button type="button" class="btn small" id="voiceStop10" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry10" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec10" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked10">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio10" controls hidden preload="metadata"></audio></div><textarea id="m2q10" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+      </div>
+
+      <div class="card m2-part">
+        <span class="tag mint">Part 2 · 11–20</span>
+        <h3>English word → Pashto meaning <span class="marks-badge mint">1 mark each · 10 marks · Auto-marked</span></h3>
+        <p class="muted">Write the Pashto meaning of each word.</p>
+        <div class="m2-q"><label for="m2q11"><span class="q-num">11</span><span class="m2-word">Productive</span> <span class="marks-badge mint">1 mark</span></label><textarea id="m2q11" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2q12"><span class="q-num">12</span><span class="m2-word">Distraction</span> <span class="marks-badge mint">1 mark</span></label><textarea id="m2q12" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2q13"><span class="q-num">13</span><span class="m2-word">Destination</span> <span class="marks-badge mint">1 mark</span></label><textarea id="m2q13" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2q14"><span class="q-num">14</span><span class="m2-word">Memorable</span> <span class="marks-badge mint">1 mark</span></label><textarea id="m2q14" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2q15"><span class="q-num">15</span><span class="m2-word">Nutritious</span> <span class="marks-badge mint">1 mark</span></label><textarea id="m2q15" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2q16"><span class="q-num">16</span><span class="m2-word">Exhausted</span> <span class="marks-badge mint">1 mark</span></label><textarea id="m2q16" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2q17"><span class="q-num">17</span><span class="m2-word">Trustworthy</span> <span class="marks-badge mint">1 mark</span></label><textarea id="m2q17" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2q18"><span class="q-num">18</span><span class="m2-word">Reasonable</span> <span class="marks-badge mint">1 mark</span></label><textarea id="m2q18" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2q19"><span class="q-num">19</span><span class="m2-word">Grateful</span> <span class="marks-badge mint">1 mark</span></label><textarea id="m2q19" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2q20"><span class="q-num">20</span><span class="m2-word">Confidence</span> <span class="marks-badge mint">1 mark</span></label><textarea id="m2q20" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+      </div>
+
+      <div class="card m2-part">
+        <span class="tag blue">Part 3 · 21–30</span>
+        <h3>Speaking questions — answer by voice in full detail <span class="marks-badge pink">2 marks each · 20 marks</span></h3>
+        <p class="muted">Answer each question by voice, in full detail.</p>
+        <div class="m2-q"><label for="m2q21"><span class="q-num">21</span>What is one daily habit you want to change or improve, and how will it help your life?</label><div class="voice-box" id="voiceBox21"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus21">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec21">● Record voice</button><button type="button" class="btn small" id="voiceStop21" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry21" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec21" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked21">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio21" controls hidden preload="metadata"></audio></div><textarea id="m2q21" rows="4" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q22"><span class="q-num">22</span>Do you prefer a quiet, slow day at home or a busy day full of activities outside?</label><div class="voice-box" id="voiceBox22"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus22">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec22">● Record voice</button><button type="button" class="btn small" id="voiceStop22" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry22" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec22" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked22">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio22" controls hidden preload="metadata"></audio></div><textarea id="m2q22" rows="4" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q23"><span class="q-num">23</span>How does your morning mood affect the rest of your day?</label><div class="voice-box" id="voiceBox23"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus23">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec23">● Record voice</button><button type="button" class="btn small" id="voiceStop23" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry23" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec23" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked23">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio23" controls hidden preload="metadata"></audio></div><textarea id="m2q23" rows="4" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q24"><span class="q-num">24</span>Describe one city or country you would love to visit in the future, and explain why.</label><div class="voice-box" id="voiceBox24"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus24">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec24">● Record voice</button><button type="button" class="btn small" id="voiceStop24" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry24" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec24" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked24">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio24" controls hidden preload="metadata"></audio></div><textarea id="m2q24" rows="4" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q25"><span class="q-num">25</span>In your opinion, what are the most important parts of living a healthy life?</label><div class="voice-box" id="voiceBox25"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus25">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec25">● Record voice</button><button type="button" class="btn small" id="voiceStop25" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry25" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec25" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked25">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio25" controls hidden preload="metadata"></audio></div><textarea id="m2q25" rows="4" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q26"><span class="q-num">26</span>What is your favorite traditional or homemade meal, and why is it special to you?</label><div class="voice-box" id="voiceBox26"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus26">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec26">● Record voice</button><button type="button" class="btn small" id="voiceStop26" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry26" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec26" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked26">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio26" controls hidden preload="metadata"></audio></div><textarea id="m2q26" rows="4" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q27"><span class="q-num">27</span>What would you do if you found a wallet full of money and an ID card on a quiet street?</label><div class="voice-box" id="voiceBox27"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus27">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec27">● Record voice</button><button type="button" class="btn small" id="voiceStop27" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry27" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec27" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked27">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio27" controls hidden preload="metadata"></audio></div><textarea id="m2q27" rows="4" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q28"><span class="q-num">28</span>What would you do if your close friend forgot an important promise they made to you?</label><div class="voice-box" id="voiceBox28"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus28">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec28">● Record voice</button><button type="button" class="btn small" id="voiceStop28" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry28" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec28" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked28">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio28" controls hidden preload="metadata"></audio></div><textarea id="m2q28" rows="4" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q29"><span class="q-num">29</span>If you could invite any three people (living or from history) to dinner, who would you choose?</label><div class="voice-box" id="voiceBox29"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus29">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec29">● Record voice</button><button type="button" class="btn small" id="voiceStop29" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry29" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec29" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked29">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio29" controls hidden preload="metadata"></audio></div><textarea id="m2q29" rows="4" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2q30"><span class="q-num">30</span>Explain what makes a friendship strong and lasting over many years.</label><div class="voice-box" id="voiceBox30"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="voiceStatus30">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="voiceRec30">● Record voice</button><button type="button" class="btn small" id="voiceStop30" hidden>■ Stop recording</button><button type="button" class="btn small" id="voiceRetry30" hidden>Retry</button><button type="button" class="btn small mint" id="voiceSubmitRec30" hidden>Submit recording</button><span class="voice-locked" id="voiceLocked30">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="voiceAudio30" controls hidden preload="metadata"></audio></div><textarea id="m2q30" rows="4" placeholder="Write your answer (optional)…"></textarea></div>
+      </div>
+
+      <div class="card" style="margin-top:18px;background:var(--blue-soft)">
+        <span class="tag">Submit Your Test</span>
+        <h3 style="font-family:'Archivo Black',sans-serif;font-size:22px;margin:10px 0 6px">Send your answers to your teacher</h3>
+        
+        <div class="exam-warn" id="m2Warn"></div>
+        <div class="row">
+          <button class="btn pink" id="m2Submit" type="submit">Submit test — Download JSON + WhatsApp</button>
+          <button class="btn mint" id="m2WhatsApp" type="button">Send to Teacher on WhatsApp</button>
+          <button class="btn" id="m2DownloadOnly" type="button">Download JSON only</button>
+          <button class="btn blue" id="m2DownloadVoice" type="button">Download voice recordings</button>
+          <span class="feedback" id="m2Feedback" style="margin:0"></span>
+        </div>
+        <div class="count-line" id="m2Count" style="margin-top:12px">0 of 30 answered</div>
+        <div class="count-line" id="m2VoiceCount" style="margin-top:4px">Voice: 0 of 20 submitted</div>
+        <div id="m2LiveScore" aria-live="polite"></div>
+      </div>
+      </div>
+
+      <div class="card m2-success" id="m2Success" aria-live="polite">
+        <span class="tag mint">Submitted</span>
+        <h3 style="font-family:'Archivo Black',sans-serif;font-size:22px;margin:10px 0 6px">Thank you — your test is ready</h3>
+        <p style="font-weight:700;line-height:1.6;margin:0" id="m2SuccessText">Your JSON file has been downloaded.</p>
+        <div class="score-box" id="m2ScoreBox"><div class="big-score" id="m2WordScoreLine">Words: — / 10</div><p style="margin:6px 0 0" id="m2VoiceScoreLine">Voice: — / 40</p><div id="m2WordReview"></div></div>
+        
+        <div class="row"><button class="btn mint" id="m2SendAgain" type="button">Open WhatsApp again</button><button class="btn blue" id="m2DownloadVoice2" type="button">Download voice recordings</button><span class="feedback" id="m2VoiceFeedback" style="margin:0"></span></div>
+      </div>
+    </form>
+
+    <div class="trainer-gate-wrap" id="trainerGateWrap"><button class="btn small" id="trainerModeBtn" type="button">Trainer Mode</button></div>
+    <div class="tm-box" id="m2TeacherMarking" hidden>
+      <span class="tag" style="background:var(--ink);color:#fff">For Teacher Only · Month 2 Marking</span>
+      <h3>Teacher Marking — Month 2 Test</h3>
+      
+      <div class="tm-record" id="tmRecord" hidden aria-live="polite"></div>
+      <div class="form-grid" style="margin-top:16px">
+        <label>Student name<input id="tmName" placeholder="e.g. Ahmad Rahimi" autocomplete="off"></label>
+        <label>Student WhatsApp number<input id="tmPhone" placeholder="e.g. 07xx xxx xxx" autocomplete="off" inputmode="tel"></label>
+        <label>Words mark ( / 10)<input id="tmWords" type="number" min="0" max="10" step="0.5" placeholder="0 – 10" inputmode="decimal"></label>
+        <label>Voice mark ( / 40)<input id="tmVoice" type="number" min="0" max="40" step="0.5" placeholder="0 – 40" inputmode="decimal"></label>
+      </div>
+      <label style="margin-top:14px">Student JSON
+        <input id="tmJsonFile" type="file" accept=".json,application/json">
+      </label>
+      <div class="tm-review" id="tmReview" hidden></div>
+      <div class="tm-total" aria-live="polite">Total mark<span class="big" id="tmTotal">— / 50</span><span id="tmBreakdown">Words — / 10 &nbsp;+&nbsp; Voice — / 40</span></div>
+      <div class="tm-warn" id="tmWarn" role="alert"></div>
+      <div class="tm-preview" id="tmPreview" aria-live="polite"></div>
+      <div class="row">
+        <button class="btn mint" id="tmSend" type="button">Send total mark to student on WhatsApp</button>
+        <button class="btn" id="tmExit" type="button">Exit Trainer Mode</button>
+        <span class="feedback" id="tmFeedback" style="margin:0"></span>
+      </div>
+      
+    </div>
+  </div>
 </section>
 
 <section id="library">
   <div class="sec-head"><span class="tag blue">Free Student Library</span>
   <h2>Learn every day</h2>
-  <p>Search, listen and practise. Tap <b>Listen</b> to hear the English, and tap <b>I learned this</b> to grow your daily progress.</p></div>
+  </div>
   <div class="tabs" id="libTabs">
     <button class="tab active" data-tab="words" type="button">1000 Words · Pashto</button>
     <button class="tab" data-tab="sentences" type="button">1000 Sentences</button>
@@ -608,34 +882,21 @@ footer{margin-top:80px;border-top:2px solid var(--ink);padding-top:26px;display:
   </div></div>
 </section>
 
-<section id="teacher">
-  <details class="teacher-update" id="teacherDetails">
-    <summary id="teacherSummary">Teacher area: prepare this month's exam information</summary>
-    <p class="muted">Write the new month's exam information. Preview it in this tab only, and copy the announcement to send to your students. <b>Preview does not publish it</b> — to publish a new month's exam on the website for every student, the site must be updated with this information.</p>
-    <div class="form-grid">
-      <label>Exam title<input id="tuTitle" value="Speaking Class Monthly Exam"></label>
-      <label>Month<input id="tuMonth" value="December 2026"></label>
-      <label>Class<input id="tuClass" value="Online Special Speaking Class"></label>
-      <label>Date &amp; time<input id="tuWhen" value="Announced by Teacher Mubashir in class and on WhatsApp"></label>
-      <label class="full">Topics<textarea id="tuTopics" rows="2">Speaking answers, grammar and vocabulary from this month's lessons</textarea></label>
-      <label class="full">Instructions<textarea id="tuInstructions" rows="2">Choose one answer for every question. Each correct answer gives you 2 marks. Work alone and do not use a dictionary.</textarea></label>
-    </div>
-    <div class="row">
-      <button class="btn small pink" id="tuApply" type="button">Preview only in this tab — does not publish</button>
-      <button class="btn small" id="tuCopy" type="button">Copy announcement</button>
-      <span class="feedback" id="tuFeedback" style="margin:0"></span>
-    </div>
-    <div class="teacher-preview" id="tuPreview" aria-live="polite"></div>
-  </details>
-</section>
-
 <footer>
   <span>RPA Academy · Rahim Online Professional Academy</span>
   <span>Teacher Mubashir · WhatsApp +93 783 589 828</span>
-  <a href="#teacher" id="teacherLink" style="font-weight:900">Teacher area</a>
   <a href="#top" style="font-weight:900">Back to top ↑</a>
 </footer>
 </main>
+<div class="pin-overlay" id="pinOverlay" role="dialog" aria-modal="true" aria-labelledby="pinTitle">
+  <div class="pin-card">
+    <h3 id="pinTitle">Trainer Mode</h3>
+    <p class="muted" style="margin:0">Enter the Trainer PIN to open the marking portal.</p>
+    <label style="margin-top:16px">Trainer PIN<input id="trainerPinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN"></label>
+    <div class="pin-error" id="pinError" role="alert">Wrong PIN. Please try again.</div>
+    <div class="row"><button class="btn blue" id="pinUnlock" type="button">Unlock</button><button class="btn" id="pinCancel" type="button">Cancel</button></div>
+  </div>
+</div>
 <button id="backToTop" type="button" aria-label="Back to top" title="Back to top" hidden>↑</button>
 <script>
 "use strict";
@@ -2355,7 +2616,7 @@ document.getElementById("bookingForm").addEventListener("submit",function(e){
 });
 document.getElementById("bkCopy").addEventListener("click",function(){
   var msg=bookingMessage(),fb=document.getElementById("bkFeedback");
-  function done(){fb.textContent="Copied! Paste it in WhatsApp to your teacher.";}
+  function done(){fb.textContent="Copied!";}
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){fb.textContent=msg;});}
   else{fb.textContent=msg;}
 });
@@ -2455,9 +2716,54 @@ function examTick(){
   t.className="exam-timer"+(examSecondsLeft<=300?" low":"");
   if(examSecondsLeft<=0)finishExam(true);
 }
+var examMicGranted=false;
+function examMicDenied(){
+  var m=examEl("examMicMsg");if(m){m.textContent="Microphone is not allowed.";m.className="mic-msg show";}
+  var s=examEl("examMicStatus");if(s){s.textContent="Not allowed";s.className="mic-status err";}
+}
+function examCheckStartReady(){
+  var name=examEl("examName")?examEl("examName").value.trim():"";
+  var phoneRaw=examEl("examPhone")?examEl("examPhone").value.trim():"";
+  var digits=phoneRaw.replace(/\D/g,"");
+  var ok=examMicGranted&&name.length>=2&&digits.length>=7&&digits.length<=15;
+  var btn=examEl("examStart");if(btn)btn.disabled=!ok;
+  return ok;
+}
+function examRequestMic(){
+  var btn=examEl("examMicBtn");
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){
+    examMicGranted=false;
+    var m=examEl("examMicMsg");if(m){m.textContent="Microphone is not allowed.";m.className="mic-msg show";}
+    var s=examEl("examMicStatus");if(s){s.textContent="Not allowed";s.className="mic-status err";}
+    examCheckStartReady();return;
+  }
+  if(btn){btn.disabled=true;btn.textContent="Checking…";}
+  navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+    stream.getTracks().forEach(function(tr){try{tr.stop();}catch(e){}});
+    examMicGranted=true;
+    var st=examEl("examMicStatus");if(st){st.textContent="Allowed ✓";st.className="mic-status ok";}
+    var mm=examEl("examMicMsg");if(mm){mm.textContent="";mm.className="mic-msg";}
+    if(btn){btn.disabled=true;btn.textContent="Microphone allowed ✓";}
+    examCheckStartReady();
+  }).catch(function(){
+    examMicGranted=false;
+    if(btn){btn.disabled=false;btn.textContent="Allow microphone";}
+    examMicDenied();
+    examCheckStartReady();
+  });
+}
+var examMicBtnEl=examEl("examMicBtn");if(examMicBtnEl)examMicBtnEl.addEventListener("click",examRequestMic);
+["examName","examPhone"].forEach(function(id){var f=examEl(id);if(f)f.addEventListener("input",examCheckStartReady);});
+examCheckStartReady();
 function startExam(){
   var name=examEl("examName").value.trim();
-  if(!name){examEl("examStartFeedback").textContent="Please write your full name first.";examEl("examName").focus();return;}
+  if(!name||name.length<2){examEl("examStartFeedback").textContent="Please write your full name first.";examEl("examName").focus();return;}
+  var phoneEl=examEl("examPhone");
+  var phone=phoneEl?phoneEl.value.trim():"";
+  var phoneDigits=phone.replace(/\D/g,"");
+  if(!phone){examEl("examStartFeedback").textContent="Please write your WhatsApp number first.";if(phoneEl)phoneEl.focus();return;}
+  if(phoneDigits.length<7||phoneDigits.length>15){examEl("examStartFeedback").textContent="Please write a correct WhatsApp number.";if(phoneEl)phoneEl.focus();return;}
+  if(!examMicGranted){examMicDenied();var mb=examEl("examMicBtn");if(mb)mb.focus();return;}
   examEl("examStartFeedback").textContent="";
   examAnswers=new Array(EXAM_QUESTIONS.length).fill(-1);
   examIdx=0;examSecondsLeft=3600;examDone=false;examStartedAt=Date.now();
@@ -2468,6 +2774,7 @@ function startExam(){
   examEl("examWarn").className="exam-warn";examEl("examWarn").innerHTML="";
   renderExamQuestion();
   clearInterval(examTimerId);examTimerId=setInterval(examTick,1000);
+  if(window.enterBlankLayout)window.enterBlankLayout("first");
   examEl("examPanel").scrollIntoView({behavior:"smooth",block:"start"});
 }
 function examResultMessage(){
@@ -2478,6 +2785,7 @@ function examResultMessage(){
   return {correct:correct,score:score,
     text:"Assalamu alaikum, Teacher Mubashir. I finished my online class exam at Rahim Online Professional Academy.\n"
     +"Name: "+examEl("examName").value.trim()+"\n"
+    +"WhatsApp: "+(examEl("examPhone")?examEl("examPhone").value.trim():"")+"\n"
     +"Class: "+examEl("examClass").value+"\n"
     +"Exam: "+examEl("examTitle").textContent+" ("+examEl("examMonth").textContent+")\n"
     +"My marks: "+score+" / 100 ("+correct+" of "+EXAM_QUESTIONS.length+" correct)\n"
@@ -2495,7 +2803,7 @@ function finishExam(timeUp){
   examEl("examResultMsg").textContent=(timeUp?"Time is finished. ":"")
     +(r.score>=90?"Excellent work, champion!":r.score>=70?"Very good work! Keep practising.":r.score>=50?"Good effort. Review your answers below and keep learning.":"Do not give up. Review your answers below, study, and try again.");
   var mins=Math.floor(examTimeUsed/60),secs=examTimeUsed%60;
-  examEl("examResultDetail").textContent=examEl("examName").value.trim()+" · "+examEl("examClass").value+" · "
+  examEl("examResultDetail").textContent=examEl("examName").value.trim()+" · WhatsApp: "+(examEl("examPhone")?examEl("examPhone").value.trim():"")+" · "+examEl("examClass").value+" · "
     +examEl("examTitle").textContent+" ("+examEl("examMonth").textContent+") · "
     +r.correct+" of "+EXAM_QUESTIONS.length+" correct · Time used: "+mins+" minutes "+secs+" seconds.";
   examEl("examReview").innerHTML=EXAM_QUESTIONS.map(function(q,i){
@@ -2515,7 +2823,7 @@ examEl("examSubmit").addEventListener("click",function(){
   var missing=EXAM_QUESTIONS.length-examAnsweredCount();
   if(missing>0&&examEl("examWarn").className.indexOf("show")<0){
     var w=examEl("examWarn");
-    w.innerHTML="You have not answered "+missing+" question"+(missing===1?"":"s")+" yet. Tap the numbers below to answer them, or tap <b>Submit exam</b> again to submit now.";
+    w.innerHTML=missing+" question"+(missing===1?"":"s")+" not answered. Tap <b>Submit exam</b> again to submit now.";
     w.className="exam-warn show";return;
   }
   finishExam(false);
@@ -2523,42 +2831,59 @@ examEl("examSubmit").addEventListener("click",function(){
 examEl("examSend").addEventListener("click",function(){
   window.open("https://wa.me/93783589828?text="+encodeURIComponent(examResultMessage().text),"_blank");
 });
+function examResultJSON(){
+  var r=examResultMessage();
+  var mins=Math.floor(examTimeUsed/60),secs=examTimeUsed%60;
+  return {
+    academy:"Rahim Online Professional Academy (RPA Academy)",
+    examTitle:examEl("examTitle").textContent,
+    examMonth:examEl("examMonth").textContent,
+    studentName:examEl("examName").value.trim(),
+    studentClass:examEl("examClass").value,
+    studentWhatsApp:examEl("examPhone")?examEl("examPhone").value.trim():"",
+    date:new Date().toISOString().slice(0,10),
+    submittedAt:new Date().toISOString(),
+    autoMark:r.score,
+    autoMax:100,
+    score:r.score,
+    correct:r.correct,
+    totalQuestions:EXAM_QUESTIONS.length,
+    timeUsed:mins+" minutes "+secs+" seconds",
+    timeUsedSeconds:examTimeUsed,
+    answers:EXAM_QUESTIONS.map(function(q,i){
+      var yours=examAnswers[i]>-1?q[2][examAnswers[i]]:null;
+      return {number:i+1,category:q[0],question:q[1],
+        studentAnswer:yours,studentAnswerIndex:examAnswers[i],
+        correctAnswer:q[2][q[3]],correctAnswerIndex:q[3],
+        correct:examAnswers[i]===q[3],marks:examAnswers[i]===q[3]?2:0};
+    })
+  };
+}
+examEl("examDownloadJson").addEventListener("click",function(){
+  var data=examResultJSON();
+  var safe=(data.studentName||"student").replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-")||"student";
+  var blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
+  var url=URL.createObjectURL(blob);
+  var a=document.createElement("a");
+  a.href=url;a.download="RPA-FirstMonth-Exam-"+safe+".json";
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(url);a.remove();},600);
+  var fb=examEl("examCopyFeedback");if(fb)fb.textContent="JSON downloaded.";
+});
 examEl("examCopy").addEventListener("click",function(){
   var msg=examResultMessage().text,fb=examEl("examCopyFeedback");
-  function done(){fb.textContent="Copied! Paste it in WhatsApp to your teacher.";}
+  function done(){fb.textContent="Copied!";}
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){fb.textContent=msg;});}
   else{fb.textContent=msg;}
 });
 examEl("examRetake").addEventListener("click",function(){
+  if(window.exitBlankLayout)window.exitBlankLayout();
   examEl("examResult").className="card exam-result";
   examEl("examStartCard").hidden=false;
+  if(typeof examCheckStartReady==="function")examCheckStartReady();
   examEl("exam").scrollIntoView({behavior:"smooth",block:"start"});
 });
-function examAnnouncement(){
-  return "Assalamu alaikum, dear students. This month's online class exam information at Rahim Online Professional Academy:\n"
-    +"Exam: "+examEl("tuTitle").value.trim()+"\nMonth: "+examEl("tuMonth").value.trim()
-    +"\nClass: "+examEl("tuClass").value.trim()+"\nDate & time: "+examEl("tuWhen").value.trim()
-    +"\nTopics: "+examEl("tuTopics").value.trim()
-    +"\nQuestions: 50 · Marks: 100 · Time: 60 minutes\nInstructions: "+examEl("tuInstructions").value.trim();
-}
-examEl("tuApply").addEventListener("click",function(){
-  examEl("examTitle").textContent=examEl("tuTitle").value.trim()||"Speaking Class Monthly Exam";
-  examEl("examMonth").textContent=examEl("tuMonth").value.trim();
-  examEl("examClassInfo").textContent=examEl("tuClass").value.trim();
-  examEl("examWhen").textContent=examEl("tuWhen").value.trim();
-  examEl("examTopics").textContent=examEl("tuTopics").value.trim();
-  examEl("examInstructions").innerHTML="<b>Instructions:</b> "+esc(examEl("tuInstructions").value.trim());
-  var preview=examEl("tuPreview");
-  preview.textContent=examAnnouncement();
-  preview.className="teacher-preview show";
-  examEl("tuFeedback").textContent="Preview only in this tab — not published for students. To publish it for every student, the site must be updated.";
-});
-examEl("tuCopy").addEventListener("click",function(){
-  var msg=examAnnouncement(),fb=examEl("tuFeedback");
-  function done(){fb.textContent="Copied! Paste it for your students.";}
-  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){fb.textContent=msg;});}
-  else{fb.textContent=msg;}
-});
+/* Month 2 test handling is in the script below. */
 </script>
 <script>
 (function(){
@@ -2568,8 +2893,8 @@ examEl("tuCopy").addEventListener("click",function(){
          /R.P.A-Academy/ (matching the manifest); elsewhere use the copy
          bundled with this page. */
       var onGitHub=/\.github\.io$/.test(window.location.hostname);
-      navigator.serviceWorker.register(onGitHub?"/R.P.A-Academy/sw.js":"assets/sw.js").catch(function(){
-        if(onGitHub)return navigator.serviceWorker.register("assets/sw.js");
+      navigator.serviceWorker.register(onGitHub?"/R.P.A-Academy/sw.js":"data:application/javascript;base64,LyogUlBBIEFjYWRlbXkgc2VydmljZSB3b3JrZXIuCiAgIFB1Ymxpc2ggdGhpcyBmaWxlIGF0IHRoZSBzaXRlIHJvb3QgYXMgL1IuUC5BLUFjYWRlbXkvc3cuanMgc28gaXRzIHNjb3BlCiAgIGNvdmVycyB0aGUgd2hvbGUgc2l0ZS4gQWxsIGNhY2hlIHBhdGhzIGFyZSBhYnNvbHV0ZSB1bmRlciAvUi5QLkEtQWNhZGVteS8KICAgc28gdGhleSBuZXZlciByZXNvbHZlIHRvIHRoZSBnaXRodWIuaW8gcm9vdC4KICAgQnVtcCBDQUNIRV9OQU1FIHdoZW5ldmVyIHRoZSBzaXRlIGNvbnRlbnQgY2hhbmdlcy4gKi8KdmFyIENBQ0hFX05BTUUgPSAicnBhLWFjYWRlbXktdjMiOwp2YXIgQVBQX1NIRUxMID0gWwogICIvUi5QLkEtQWNhZGVteS8iLAogICIvUi5QLkEtQWNhZGVteS9pbmRleC5odG1sIiwKICAiL1IuUC5BLUFjYWRlbXkvYXNzZXRzL21hbmlmZXN0LndlYm1hbmlmZXN0IiwKICAiL1IuUC5BLUFjYWRlbXkvaWNvbi0xOTIucG5nIiwKICAiL1IuUC5BLUFjYWRlbXkvaWNvbi01MTIucG5nIgpdOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJpbnN0YWxsIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLm9wZW4oQ0FDSEVfTkFNRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKEFQUF9TSEVMTC5tYXAoZnVuY3Rpb24gKHVybCkgewogICAgICAgIHJldHVybiBjYWNoZS5hZGQodXJsKS5jYXRjaChmdW5jdGlvbiAoKSB7fSk7CiAgICAgIH0pKTsKICAgIH0pLnRoZW4oZnVuY3Rpb24gKCkgewogICAgICByZXR1cm4gc2VsZi5za2lwV2FpdGluZygpOwogICAgfSkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcigiYWN0aXZhdGUiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMua2V5cygpLnRoZW4oZnVuY3Rpb24gKGtleXMpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKGtleXMubWFwKGZ1bmN0aW9uIChrZXkpIHsKICAgICAgICByZXR1cm4ga2V5ID09PSBDQUNIRV9OQU1FID8gbnVsbCA6IGNhY2hlcy5kZWxldGUoa2V5KTsKICAgICAgfSkpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7CiAgICAgIHJldHVybiBzZWxmLmNsaWVudHMuY2xhaW0oKTsKICAgIH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImZldGNoIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgaWYgKGV2ZW50LnJlcXVlc3QubWV0aG9kICE9PSAiR0VUIikgcmV0dXJuOwogIGV2ZW50LnJlc3BvbmRXaXRoKAogICAgZmV0Y2goZXZlbnQucmVxdWVzdCkudGhlbihmdW5jdGlvbiAocmVzcG9uc2UpIHsKICAgICAgaWYgKHJlc3BvbnNlICYmIHJlc3BvbnNlLm9rKSB7CiAgICAgICAgdmFyIGNvcHkgPSByZXNwb25zZS5jbG9uZSgpOwogICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFX05BTUUpLnRoZW4oZnVuY3Rpb24gKGNhY2hlKSB7CiAgICAgICAgICBjYWNoZS5wdXQoZXZlbnQucmVxdWVzdCwgY29weSk7CiAgICAgICAgfSk7CiAgICAgIH0KICAgICAgcmV0dXJuIHJlc3BvbnNlOwogICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgewogICAgICByZXR1cm4gY2FjaGVzLm1hdGNoKGV2ZW50LnJlcXVlc3QpLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICAgIHJldHVybiBjYWNoZWQgfHwgY2FjaGVzLm1hdGNoKCIvUi5QLkEtQWNhZGVteS9pbmRleC5odG1sIik7CiAgICAgIH0pOwogICAgfSkKICApOwp9KTsK").catch(function(){
+        if(onGitHub)return navigator.serviceWorker.register("data:application/javascript;base64,LyogUlBBIEFjYWRlbXkgc2VydmljZSB3b3JrZXIuCiAgIFB1Ymxpc2ggdGhpcyBmaWxlIGF0IHRoZSBzaXRlIHJvb3QgYXMgL1IuUC5BLUFjYWRlbXkvc3cuanMgc28gaXRzIHNjb3BlCiAgIGNvdmVycyB0aGUgd2hvbGUgc2l0ZS4gQWxsIGNhY2hlIHBhdGhzIGFyZSBhYnNvbHV0ZSB1bmRlciAvUi5QLkEtQWNhZGVteS8KICAgc28gdGhleSBuZXZlciByZXNvbHZlIHRvIHRoZSBnaXRodWIuaW8gcm9vdC4KICAgQnVtcCBDQUNIRV9OQU1FIHdoZW5ldmVyIHRoZSBzaXRlIGNvbnRlbnQgY2hhbmdlcy4gKi8KdmFyIENBQ0hFX05BTUUgPSAicnBhLWFjYWRlbXktdjMiOwp2YXIgQVBQX1NIRUxMID0gWwogICIvUi5QLkEtQWNhZGVteS8iLAogICIvUi5QLkEtQWNhZGVteS9pbmRleC5odG1sIiwKICAiL1IuUC5BLUFjYWRlbXkvYXNzZXRzL21hbmlmZXN0LndlYm1hbmlmZXN0IiwKICAiL1IuUC5BLUFjYWRlbXkvaWNvbi0xOTIucG5nIiwKICAiL1IuUC5BLUFjYWRlbXkvaWNvbi01MTIucG5nIgpdOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJpbnN0YWxsIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgZXZlbnQud2FpdFVudGlsKAogICAgY2FjaGVzLm9wZW4oQ0FDSEVfTkFNRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKEFQUF9TSEVMTC5tYXAoZnVuY3Rpb24gKHVybCkgewogICAgICAgIHJldHVybiBjYWNoZS5hZGQodXJsKS5jYXRjaChmdW5jdGlvbiAoKSB7fSk7CiAgICAgIH0pKTsKICAgIH0pLnRoZW4oZnVuY3Rpb24gKCkgewogICAgICByZXR1cm4gc2VsZi5za2lwV2FpdGluZygpOwogICAgfSkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcigiYWN0aXZhdGUiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMua2V5cygpLnRoZW4oZnVuY3Rpb24gKGtleXMpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKGtleXMubWFwKGZ1bmN0aW9uIChrZXkpIHsKICAgICAgICByZXR1cm4ga2V5ID09PSBDQUNIRV9OQU1FID8gbnVsbCA6IGNhY2hlcy5kZWxldGUoa2V5KTsKICAgICAgfSkpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7CiAgICAgIHJldHVybiBzZWxmLmNsaWVudHMuY2xhaW0oKTsKICAgIH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImZldGNoIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgaWYgKGV2ZW50LnJlcXVlc3QubWV0aG9kICE9PSAiR0VUIikgcmV0dXJuOwogIGV2ZW50LnJlc3BvbmRXaXRoKAogICAgZmV0Y2goZXZlbnQucmVxdWVzdCkudGhlbihmdW5jdGlvbiAocmVzcG9uc2UpIHsKICAgICAgaWYgKHJlc3BvbnNlICYmIHJlc3BvbnNlLm9rKSB7CiAgICAgICAgdmFyIGNvcHkgPSByZXNwb25zZS5jbG9uZSgpOwogICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFX05BTUUpLnRoZW4oZnVuY3Rpb24gKGNhY2hlKSB7CiAgICAgICAgICBjYWNoZS5wdXQoZXZlbnQucmVxdWVzdCwgY29weSk7CiAgICAgICAgfSk7CiAgICAgIH0KICAgICAgcmV0dXJuIHJlc3BvbnNlOwogICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgewogICAgICByZXR1cm4gY2FjaGVzLm1hdGNoKGV2ZW50LnJlcXVlc3QpLnRoZW4oZnVuY3Rpb24gKGNhY2hlZCkgewogICAgICAgIHJldHVybiBjYWNoZWQgfHwgY2FjaGVzLm1hdGNoKCIvUi5QLkEtQWNhZGVteS9pbmRleC5odG1sIik7CiAgICAgIH0pOwogICAgfSkKICApOwp9KTsK");
       }).catch(function(){});
     });
   }
@@ -2654,29 +2979,781 @@ examEl("tuCopy").addEventListener("click",function(){
 </script>
 <script>
 (function(){
-  var link=document.getElementById("teacherLink");
-  var section=document.getElementById("teacher");
-  var details=document.getElementById("teacherDetails");
-  var summary=document.getElementById("teacherSummary");
-  if(!section||!details)return;
-  function openTeacherArea(scroll){
-    details.open=true;
-    if(scroll){
-      var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      section.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
-      if(summary)summary.focus({preventScroll:true});
+  var QUESTIONS=[
+    {n:1,part:"Part 1 - Explain the quote",prompt:"Small daily improvements lead to big results over time."},
+    {n:2,part:"Part 1 - Explain the quote",prompt:"To travel is to open your eyes to new ways of living."},
+    {n:3,part:"Part 1 - Explain the quote",prompt:"Take care of your body; it is the only place you have to live."},
+    {n:4,part:"Part 1 - Explain the quote",prompt:"A true friend is someone who walks in when the rest of the world walks out."},
+    {n:5,part:"Part 1 - Explain the quote",prompt:"A goal without a plan is just a wish."},
+    {n:6,part:"Part 1 - Explain the quote",prompt:"Every expert was once a beginner."},
+    {n:7,part:"Part 1 - Explain the quote",prompt:"Look deep into nature, and then you will understand everything better."},
+    {n:8,part:"Part 1 - Explain the quote",prompt:"Do not save what is left after spending; spend what is left after saving."},
+    {n:9,part:"Part 1 - Explain the quote",prompt:"Technology is a useful servant, but a dangerous master."},
+    {n:10,part:"Part 1 - Explain the quote",prompt:"Kindness is a language which the deaf can hear and the blind can see."},
+    {n:11,part:"Part 2 - English to Pashto meaning",prompt:"Productive"},
+    {n:12,part:"Part 2 - English to Pashto meaning",prompt:"Distraction"},
+    {n:13,part:"Part 2 - English to Pashto meaning",prompt:"Destination"},
+    {n:14,part:"Part 2 - English to Pashto meaning",prompt:"Memorable"},
+    {n:15,part:"Part 2 - English to Pashto meaning",prompt:"Nutritious"},
+    {n:16,part:"Part 2 - English to Pashto meaning",prompt:"Exhausted"},
+    {n:17,part:"Part 2 - English to Pashto meaning",prompt:"Trustworthy"},
+    {n:18,part:"Part 2 - English to Pashto meaning",prompt:"Reasonable"},
+    {n:19,part:"Part 2 - English to Pashto meaning",prompt:"Grateful"},
+    {n:20,part:"Part 2 - English to Pashto meaning",prompt:"Confidence"},
+    {n:21,part:"Part 3 - Speaking (full detail)",prompt:"What is one daily habit you want to change or improve, and how will it help your life?"},
+    {n:22,part:"Part 3 - Speaking (full detail)",prompt:"Do you prefer a quiet, slow day at home or a busy day full of activities outside?"},
+    {n:23,part:"Part 3 - Speaking (full detail)",prompt:"How does your morning mood affect the rest of your day?"},
+    {n:24,part:"Part 3 - Speaking (full detail)",prompt:"Describe one city or country you would love to visit in the future, and explain why."},
+    {n:25,part:"Part 3 - Speaking (full detail)",prompt:"In your opinion, what are the most important parts of living a healthy life?"},
+    {n:26,part:"Part 3 - Speaking (full detail)",prompt:"What is your favorite traditional or homemade meal, and why is it special to you?"},
+    {n:27,part:"Part 3 - Speaking (full detail)",prompt:"What would you do if you found a wallet full of money and an ID card on a quiet street?"},
+    {n:28,part:"Part 3 - Speaking (full detail)",prompt:"What would you do if your close friend forgot an important promise they made to you?"},
+    {n:29,part:"Part 3 - Speaking (full detail)",prompt:"If you could invite any three people (living or from history) to dinner, who would you choose?"},
+    {n:30,part:"Part 3 - Speaking (full detail)",prompt:"Explain what makes a friendship strong and lasting over many years."}
+  ];
+  function el(id){return document.getElementById(id);}
+  var VOICE_QS=[1,2,3,4,5,6,7,8,9,10,21,22,23,24,25,26,27,28,29,30];
+  var WORD_ANSWERS={
+    11:["\u06ab\u067c\u0648\u0631","\u062d\u0627\u0635\u0644 \u0648\u0631\u06a9\u0648\u0648\u0646\u06a9\u06cc","\u0645\u0624\u062b\u0631"],
+    12:["\u067e\u0627\u0645 \u0627\u0693\u0648\u0646\u0647","\u06ab\u0689\u0648\u0689\u064a","\u0645\u0635\u0631\u0648\u0641\u06cc\u062a"],
+    13:["\u0645\u0646\u0632\u0644","\u0645\u0642\u0635\u062f","\u0645\u0648\u062e\u0647"],
+    14:["\u06cc\u0627\u062f\u06ab\u0627\u0631\u064a","\u0646\u0647 \u0647\u06d0\u0631\u06d0\u062f\u0648\u0646\u06a9\u06cc"],
+    15:["\u0645\u063a\u0630\u064a","\u063a\u0630\u0627\u064a\u064a"],
+    16:["\u0633\u062a\u0693\u06cc","\u0689\u06d0\u0631 \u0633\u062a\u0693\u06cc","\u062e\u062a\u0645 \u0634\u0648\u06cc"],
+    17:["\u0628\u0627\u0648\u0631\u064a","\u062f \u0628\u0627\u0648\u0631 \u0648\u0693"],
+    18:["\u0645\u0646\u0627\u0633\u0628","\u0645\u0639\u0642\u0648\u0644"],
+    19:["\u0645\u0646\u0646\u062f\u0648\u06cc","\u0634\u06a9\u0631\u06ab\u0632\u0627\u0631"],
+    20:["\u0628\u0627\u0648\u0631","\u0681\u0627\u0646 \u0628\u0627\u0648\u0631","\u0627\u0639\u062a\u0645\u0627\u062f"]
+  };
+  function normAns(s){return String(s||"").replace(/\u0640/g,"").replace(/[\u200c\u200d]/g," ").replace(/\s+/g," ").trim().toLowerCase();}
+  function scoreWords(getAns){
+    var details=[],score=0;
+    for(var n=11;n<=20;n++){
+      var raw=getAns(n)||"";
+      var na=normAns(raw);
+      var accepted=WORD_ANSWERS[n]||[];
+      var ok=false;
+      accepted.forEach(function(v){var nv=normAns(v);if(na&&nv&&(na===nv||na.indexOf(nv)>-1))ok=true;});
+      if(ok)score++;
+      var q=null;QUESTIONS.forEach(function(x){if(x.n===n)q=x;});
+      details.push({number:n,word:q?q.prompt:"",studentAnswer:raw,correct:ok,marks:ok?1:0,acceptedAnswers:accepted});
     }
+    return {wordScore:score,wordDetails:details};
   }
-  if(link){
-    link.addEventListener("click",function(e){
-      e.preventDefault();
-      openTeacherArea(true);
+  var voiceData={}; /* n -> {blob,url,mime} */
+  var activeRec=null,activeQ=null,activeStream=null,activeChunks=null,recTimer=null,recStart=0;
+  function voiceExt(mime){if(mime&&mime.indexOf("mp4")>-1)return "mp4";if(mime&&mime.indexOf("ogg")>-1)return "ogg";if(mime&&mime.indexOf("wav")>-1)return "wav";return "webm";}
+  function safeName(s){return String(s||"student").replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-")||"student";}
+  function voiceFileName(n){
+    var nm=el("m2Name")?el("m2Name").value.trim():"";
+    return "Q"+n+"-"+safeName(nm)+"."+voiceExt(voiceData[n]?voiceData[n].mime:"");
+  }
+  function voiceCount(){var c=0;VOICE_QS.forEach(function(n){if(voiceData[n]&&voiceData[n].blob&&voiceData[n].submitted)c++;});return c;}
+  function recordedCount(){var c=0;VOICE_QS.forEach(function(n){if(voiceData[n]&&voiceData[n].blob)c++;});return c;}
+  function isSubmitted(n){return !!(voiceData[n]&&voiceData[n].submitted);}
+  function setVoiceStatus(n,msg,done){
+    var s=el("voiceStatus"+n);if(s){s.textContent=msg;s.className="voice-status"+(done?" done":"");}
+  }
+  function refreshVoiceCount(){
+    var node=el("m2VoiceCount");
+    if(node)node.textContent="Voice: "+voiceCount()+" of 20 submitted";
+  }
+  function stopTracks(){if(activeStream){activeStream.getTracks().forEach(function(tr){try{tr.stop();}catch(e){}});activeStream=null;}}
+  function finishRecordingUI(n){
+    var box=el("voiceBox"+n);if(box)box.classList.remove("recording");
+    var rec=el("voiceRec"+n),stop=el("voiceStop"+n);
+    if(stop)stop.hidden=true;
+    if(rec)rec.hidden=false;
+    if(recTimer){clearInterval(recTimer);recTimer=null;}
+  }
+  function startRecording(n){
+    if(isSubmitted(n))return;
+    if(activeRec){try{activeRec.stop();}catch(e){}}
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||typeof MediaRecorder==="undefined"){
+      setVoiceStatus(n,"Microphone is not allowed.");
+      return;
+    }
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+      activeStream=stream;activeChunks=[];activeQ=n;
+      var mime="";
+      try{
+        if(MediaRecorder.isTypeSupported("audio/webm"))mime="audio/webm";
+        else if(MediaRecorder.isTypeSupported("audio/mp4"))mime="audio/mp4";
+        else if(MediaRecorder.isTypeSupported("audio/ogg"))mime="audio/ogg";
+      }catch(e){}
+      try{activeRec=mime?new MediaRecorder(stream,{mimeType:mime}):new MediaRecorder(stream);}
+      catch(e){activeRec=new MediaRecorder(stream);}
+      activeRec.ondataavailable=function(ev){if(ev.data&&ev.data.size)activeChunks.push(ev.data);};
+      activeRec.onstop=function(){
+        var type=activeRec&&activeRec.mimeType?activeRec.mimeType:(mime||"audio/webm");
+        var blob=new Blob(activeChunks,{type:type});
+        stopTracks();
+        var qn=activeQ;activeRec=null;activeQ=null;
+        finishRecordingUI(qn);
+        if(blob.size>0){
+          if(voiceData[qn]&&voiceData[qn].url){try{URL.revokeObjectURL(voiceData[qn].url);}catch(e){}}
+          var url=URL.createObjectURL(blob);
+          voiceData[qn]={blob:blob,url:url,mime:type};
+          var au=el("voiceAudio"+qn);if(au){au.src=url;au.hidden=false;}
+          var rt=el("voiceRetry"+qn);if(rt){rt.hidden=false;rt.disabled=false;}
+          var sb=el("voiceSubmitRec"+qn);if(sb){sb.hidden=false;sb.disabled=false;}
+          var recB=el("voiceRec"+qn);if(recB){recB.hidden=true;}
+          setVoiceStatus(qn,"Recorded",true);
+        }else{
+          setVoiceStatus(qn,"Nothing was recorded.");
+        }
+        refreshVoiceCount();updateCount();
+      };
+      activeRec.start(250);
+      var box=el("voiceBox"+n);if(box)box.classList.add("recording");
+      var recB=el("voiceRec"+n),stopB=el("voiceStop"+n);
+      if(recB)recB.hidden=true;if(stopB)stopB.hidden=false;
+      recStart=Date.now();
+      setVoiceStatus(n,"Recording… 0:00");
+      recTimer=setInterval(function(){
+        var s=Math.floor((Date.now()-recStart)/1000);
+        setVoiceStatus(n,"Recording… "+Math.floor(s/60)+":"+("0"+(s%60)).slice(-2));
+      },500);
+    }).catch(function(){
+      setVoiceStatus(n,"Microphone is not allowed.");
     });
   }
-  if(window.location.hash==="#teacher")openTeacherArea(false);
-  window.addEventListener("hashchange",function(){
-    if(window.location.hash==="#teacher")openTeacherArea(true);
+  function deleteRecording(n){
+    if(isSubmitted(n))return;
+    if(activeQ===n&&activeRec){try{activeRec.onstop=null;activeRec.stop();}catch(e){}stopTracks();activeRec=null;activeQ=null;finishRecordingUI(n);}
+    if(voiceData[n]&&voiceData[n].url){try{URL.revokeObjectURL(voiceData[n].url);}catch(e){}}
+    delete voiceData[n];
+    var au=el("voiceAudio"+n);if(au){au.removeAttribute("src");au.hidden=true;try{au.load();}catch(e){}}
+    var rt=el("voiceRetry"+n);if(rt)rt.hidden=true;
+    var sb=el("voiceSubmitRec"+n);if(sb)sb.hidden=true;
+    var recB=el("voiceRec"+n);if(recB){recB.hidden=false;recB.disabled=false;recB.textContent="● Record voice";}
+    setVoiceStatus(n,"Not recorded yet");
+    refreshVoiceCount();updateCount();
+  }
+  function submitRecording(n){
+    if(!voiceData[n]||!voiceData[n].blob||isSubmitted(n))return;
+    voiceData[n].submitted=true;
+    var box=el("voiceBox"+n);if(box)box.classList.add("submitted");
+    var recB=el("voiceRec"+n);if(recB){recB.hidden=true;recB.disabled=true;}
+    var stopB=el("voiceStop"+n);if(stopB){stopB.hidden=true;stopB.disabled=true;}
+    var rt=el("voiceRetry"+n);if(rt){rt.hidden=true;rt.disabled=true;}
+    var sb=el("voiceSubmitRec"+n);if(sb){sb.hidden=true;sb.disabled=true;}
+    setVoiceStatus(n,"Submitted ✓",true);
+    refreshVoiceCount();updateCount();
+  }
+  VOICE_QS.forEach(function(n){
+    var recB=el("voiceRec"+n),stopB=el("voiceStop"+n),rtB=el("voiceRetry"+n),sbB=el("voiceSubmitRec"+n);
+    if(recB)recB.addEventListener("click",function(){startRecording(n);});
+    if(stopB)stopB.addEventListener("click",function(){if(activeRec&&activeQ===n){try{activeRec.stop();}catch(e){}}});
+    if(rtB)rtB.addEventListener("click",function(){deleteRecording(n);});
+    if(sbB)sbB.addEventListener("click",function(){submitRecording(n);});
   });
+  function downloadVoiceRecordings(){
+    var nums=VOICE_QS.filter(function(n){return voiceData[n]&&voiceData[n].blob&&voiceData[n].submitted;});
+    var fb=el("m2VoiceFeedback")||el("m2Feedback");
+    if(!nums.length){if(fb)fb.textContent="No submitted recordings yet.";var fb2=el("m2Feedback");if(fb2&&fb2!==fb)fb2.textContent="No submitted recordings yet.";return 0;}
+    nums.forEach(function(n,i){
+      setTimeout(function(){
+        var a=document.createElement("a");
+        a.href=voiceData[n].url;a.download=voiceFileName(n);
+        document.body.appendChild(a);a.click();
+        setTimeout(function(){a.remove();},400);
+      },i*450);
+    });
+    var msg="Downloading "+nums.length+" submitted voice file"+(nums.length===1?"":"s")+".";
+    if(fb)fb.textContent=msg;var fbb=el("m2Feedback");if(fbb&&fbb!==fb)fbb.textContent=msg;
+    return nums.length;
+  }
+
+  var dateInput=el("m2Date");
+  if(dateInput&&!dateInput.value){try{dateInput.value=new Date().toISOString().slice(0,10);}catch(e){}}
+  var m2Started=false;
+  var micGranted=false;
+  function micMsgShow(msg){
+    var m=el("m2MicMsg");if(m){m.textContent=msg;m.className="mic-msg show";}
+    var s=el("m2MicStatus");if(s){s.textContent="Not allowed";s.className="mic-status err";}
+  }
+  function checkStartReady(){
+    var name=el("m2Name")?el("m2Name").value.trim():"";
+    var phoneRaw=el("m2Phone")?el("m2Phone").value.trim():"";
+    var digits=phoneRaw.replace(/\D/g,"");
+    var ok=micGranted&&name.length>=2&&digits.length>=7&&digits.length<=15;
+    var btn=el("m2Start");if(btn)btn.disabled=!ok;
+    return ok;
+  }
+  function requestMic(){
+    var btn=el("m2MicBtn");
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){
+      micGranted=false;micMsgShow("Microphone is not allowed.");checkStartReady();return;
+    }
+    if(btn){btn.disabled=true;btn.textContent="Checking…";}
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+      stream.getTracks().forEach(function(tr){try{tr.stop();}catch(e){}});
+      micGranted=true;
+      var s=el("m2MicStatus");if(s){s.textContent="Allowed ✓";s.className="mic-status ok";}
+      var m=el("m2MicMsg");if(m){m.textContent="";m.className="mic-msg";}
+      if(btn){btn.disabled=true;btn.textContent="Microphone allowed ✓";}
+      checkStartReady();
+    }).catch(function(){
+      micGranted=false;
+      if(btn){btn.disabled=false;btn.textContent="Allow microphone";}
+      micMsgShow("Microphone is not allowed.");
+      checkStartReady();
+    });
+  }
+  var micBtn=el("m2MicBtn");if(micBtn)micBtn.addEventListener("click",requestMic);
+  ["m2Name","m2Phone"].forEach(function(id){var f=el(id);if(f)f.addEventListener("input",checkStartReady);});
+  checkStartReady();
+  function startM2(){
+    if(!micGranted){micMsgShow("Microphone is not allowed.");var mb=el("m2MicBtn");if(mb)mb.focus();return;}
+    var name=el("m2Name")?el("m2Name").value.trim():"";
+    var phoneRaw=el("m2Phone")?el("m2Phone").value.trim():"";
+    var digits=phoneRaw.replace(/\D/g,"");
+    var fb=el("m2StartFeedback");
+    function fail(msg,field){if(fb)fb.textContent=msg;var f=el(field);if(f)f.focus();}
+    if(!name||name.length<2){fail("Please write your full name first.","m2Name");return;}
+    if(!phoneRaw){fail("Please write your WhatsApp number first.","m2Phone");return;}
+    if(digits.length<7||digits.length>15){fail("Please write a correct WhatsApp number.","m2Phone");return;}
+    if(fb)fb.textContent="";
+    m2Started=true;
+    var body=el("m2TestBody");if(body)body.hidden=false;
+    var startBtn=el("m2Start");if(startBtn)startBtn.hidden=true;
+    var micBox=el("m2MicBox");if(micBox)micBox.hidden=true;
+    var locked=el("m2LockedNote");if(locked)locked.hidden=true;
+    var startedNote=el("m2StartedNote");
+    if(startedNote){startedNote.hidden=false;startedNote.textContent="Test started for "+name+".";}
+    if(el("m2Name"))el("m2Name").readOnly=true;
+    if(el("m2Phone"))el("m2Phone").readOnly=true;
+    if(window.enterBlankLayout)window.enterBlankLayout("m2");
+    var firstPart=document.querySelector("#m2TestBody .m2-part");
+    if(firstPart)firstPart.scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  var m2StartBtn=el("m2Start");
+  if(m2StartBtn)m2StartBtn.addEventListener("click",startM2);
+  function collect(){
+    var answers=QUESTIONS.map(function(q){
+      var field=el("m2q"+q.n);
+      var txt=field?field.value.trim():"";
+      var isVoice=VOICE_QS.indexOf(q.n)>-1;
+      var hasVoice=!!(isVoice&&voiceData[q.n]&&voiceData[q.n].blob&&voiceData[q.n].submitted);
+      var ans={number:q.n,part:q.part,question:q.prompt,answer:txt,answerType:isVoice?"voice":"written",marksPossible:isVoice?2:1};
+      if(isVoice){ans.hasVoiceRecording=hasVoice;ans.voiceSubmitted=hasVoice;ans.voiceRecordedNotSubmitted=!!(voiceData[q.n]&&voiceData[q.n].blob&&!voiceData[q.n].submitted);ans.voiceFileName=hasVoice?voiceFileName(q.n):null;ans.voiceMarks="pending - teacher marks after listening (2 marks)";}
+      return ans;
+    });
+    var ws=scoreWords(function(n){var f=el("m2q"+n);return f?f.value:"";});
+    var vc=voiceCount();
+    return {
+      academy:"Rahim Online Professional Academy (RPA Academy)",
+      testTitle:"Month 2 Two-Week Speaking & Vocabulary Test",
+      testSubtitle:"Weeks 1 & 2",
+      trainer:"Eng. Mubashir Ullah Rahim",
+      studentName:el("m2Name")?el("m2Name").value.trim():"",
+      studentWhatsApp:el("m2Phone")?el("m2Phone").value.trim():"",
+      studentClass:el("m2Class")?el("m2Class").value:"",
+      date:el("m2Date")?el("m2Date").value:"",
+      submittedAt:new Date().toISOString(),
+      totalQuestions:30,
+      answeredCount:answers.filter(function(a){return a.answerType==="voice"?!!a.hasVoiceRecording:a.answer.length>0;}).length,
+      voiceAnsweredCount:vc,
+      wordScore:ws.wordScore,
+      wordMax:10,
+      voiceMarksPending:40,
+      totalPossible:50,
+      scoring:{wordsAutoMarked:ws.wordScore+"/10",voicePending:"0/40 marked by teacher yet - 40 marks pending",totalPossible:50,note:"Part 1 (Q1-10) and Part 3 (Q21-30): 2 marks each by voice, marked by teacher after listening. Part 2 (Q11-20): 1 mark each, marked automatically."},
+      wordResults:ws.wordDetails,
+      voiceRecordings:{submittedCount:vc,recordedCount:vc,totalVoiceQuestions:20,note:"Only submitted recordings are counted.",files:answers.filter(function(a){return a.hasVoiceRecording;}).map(function(a){return {number:a.number,voiceFileName:a.voiceFileName};})},
+      answers:answers
+    };
+  }
+  function updateCount(){
+    var c=collect();
+    var node=el("m2Count");
+    if(node)node.textContent=c.answeredCount+" of 30 answered · Voice "+c.voiceAnsweredCount+" of 20 submitted";
+    refreshVoiceCount();
+    var live=el("m2LiveScore");
+    if(live)live.innerHTML="<b>Words: "+c.wordScore+" / 10</b> · Voice: "+c.voiceAnsweredCount+" of 20 submitted · Total: 50";
+  }
+  QUESTIONS.forEach(function(q){
+    var f=el("m2q"+q.n);
+    if(f)f.addEventListener("input",updateCount);
+  });
+  updateCount();
+  function validate(data,allowPartial){
+    var warn=el("m2Warn");
+    function show(msg){if(warn){warn.innerHTML=msg;warn.className="exam-warn show";} }
+    if(!data.studentName){show("Please write your full name first.");if(el("m2Name"))el("m2Name").focus();return false;}
+    if(!data.studentWhatsApp){show("Please write your WhatsApp number.");if(el("m2Phone"))el("m2Phone").focus();return false;}
+    if(!allowPartial&&data.voiceAnsweredCount<20){
+      var vmiss=20-data.voiceAnsweredCount;
+      var alreadyRec=recordedCount()-data.voiceAnsweredCount;
+      if(!(warn&&warn.dataset.m2vwarned)){
+        show(vmiss+" voice question"+(vmiss===1?"":"s")+" not submitted yet. Tap <b>Submit test</b> again to submit anyway.");
+        if(warn)warn.dataset.m2vwarned="1";
+        return false;
+      }
+    }
+    if(!allowPartial&&data.answeredCount<30&&!(warn&&warn.dataset.m2vwarned)){
+      var missing=30-data.answeredCount;
+      if(warn&&warn.className.indexOf("show")<0||warn&&!warn.dataset.m2warned){
+        show(missing+" question"+(missing===1?"":"s")+" not answered. Tap <b>Submit test</b> again to submit anyway.");
+        if(warn)warn.dataset.m2warned="1";
+        return false;
+      }
+    }
+    if(warn){warn.className="exam-warn";warn.innerHTML="";delete warn.dataset.m2warned;delete warn.dataset.m2vwarned;}
+    return true;
+  }
+  function downloadJSON(data){
+    var safe=(data.studentName||"student").replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-")||"student";
+    var filename="RPA-Month2-TwoWeek-Test-"+safe+".json";
+    var blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement("a");
+    a.href=url;a.download=filename;document.body.appendChild(a);a.click();
+    setTimeout(function(){URL.revokeObjectURL(url);a.remove();},600);
+    return filename;
+  }
+  function whatsappText(data){
+    var lines=[];
+    lines.push("Assalamu alaikum, Teacher Mubashir. I finished my Month 2 Two-Week Speaking & Vocabulary Test at RPA Academy.");
+    lines.push("Name: "+data.studentName);
+    lines.push("WhatsApp: "+data.studentWhatsApp);
+    lines.push("Class: "+data.studentClass);
+    lines.push("Date: "+(data.date||data.submittedAt.slice(0,10)));
+    lines.push("Answered: "+data.answeredCount+" of 30");
+    lines.push("Marks - Total possible: 50");
+    lines.push("Words score (auto-marked): "+data.wordScore+" / 10");
+    lines.push("Voice: "+data.voiceAnsweredCount+" of 20 submitted - 40 marks pending, please mark my voice, Teacher.");
+    lines.push("I will send my voice recording files to you here on WhatsApp now (they cannot be attached to the JSON automatically).");
+    lines.push("");
+    lines.push("My answers:");
+    data.answers.forEach(function(a){
+      lines.push("");
+      lines.push(a.number+". ["+a.part+"] "+a.question);
+      lines.push(a.answerType==="voice"?("Voice: "+(a.hasVoiceRecording?("submitted - file "+a.voiceFileName):"not submitted")+(a.answer?" | Written too: "+a.answer:"")):("Answer: "+(a.answer||"(no answer)")));
+    });
+    lines.push("");
+    lines.push("");
+    lines.push("Word results (auto-marked):");
+    (data.wordResults||[]).forEach(function(w){lines.push(w.number+". "+w.word+": "+(w.correct?"Correct ✓ (1 mark)":"Not correct ✗ (0) - correct meaning: "+w.acceptedAnswers.join(" / "))+" - my answer: "+(w.studentAnswer||"(no answer)"));});
+    lines.push("");
+    lines.push("I also downloaded my answers as a JSON file. Please check my test. Thank you.");
+    return lines.join("\n");
+  }
+  function openWhatsApp(data){
+    var text=whatsappText(data);
+    window.open("https://wa.me/93783589828?text="+encodeURIComponent(text),"_blank");
+  }
+  function showSuccess(data,filename){
+    var box=el("m2Success");
+    if(box)box.className="card m2-success show";
+    var tx=el("m2SuccessText");
+    if(tx)tx.textContent="Thank you, "+data.studentName+". Your answers ("+data.answeredCount+" of 30) were downloaded as "+filename+".";
+    var wl=el("m2WordScoreLine");
+    if(wl)wl.textContent="Words: "+data.wordScore+" / 10 (auto-marked)";
+    var vl=el("m2VoiceScoreLine");
+    if(vl)vl.textContent="Voice: "+data.voiceAnsweredCount+" of 20 submitted · Voice mark: — / 40 · Total: — / 50";
+    var wr=el("m2WordReview");
+    if(wr){
+      wr.innerHTML=(data.wordResults||[]).map(function(w){
+        return '<div class="word-result">'+w.number+". "+w.word+" — "+(w.correct?"✓ Correct · 1 mark":"✗ Not correct · 0 marks · Correct meaning: "+w.acceptedAnswers.join(" / "))+'<br><span style="font-weight:600">Your answer: '+(w.studentAnswer||"(no answer)")+"</span></div>";
+      }).join("");
+    }
+    var fb=el("m2Feedback");
+    if(fb)fb.textContent="JSON downloaded: "+filename+" · Words: "+data.wordScore+"/10 · Voice "+data.voiceAnsweredCount+"/20 submitted";
+    if(box)box.scrollIntoView({behavior:"smooth",block:"nearest"});
+  }
+  var form=el("m2Form");
+  if(form){
+    form.addEventListener("submit",function(e){
+      e.preventDefault();
+      if(!m2Started){
+        var fb=el("m2StartFeedback");
+        if(fb)fb.textContent="Write your name and WhatsApp number, then tap Start test.";
+        var card=el("m2StartCard");
+        if(card)card.scrollIntoView({behavior:"smooth",block:"start"});
+        return;
+      }
+      var data=collect();
+      if(!validate(data,false))return;
+      var filename=downloadJSON(data);
+      showSuccess(data,filename);
+      setTimeout(function(){openWhatsApp(data);},350);
+    });
+  }
+  var waBtn=el("m2WhatsApp");
+  if(waBtn)waBtn.addEventListener("click",function(){
+    var data=collect();
+    if(!validate(data,true))return;
+    openWhatsApp(data);
+  });
+  var dlBtn=el("m2DownloadOnly");
+  if(dlBtn)dlBtn.addEventListener("click",function(){
+    var data=collect();
+    if(!validate(data,true))return;
+    var filename=downloadJSON(data);
+    var fb=el("m2Feedback");if(fb)fb.textContent="JSON downloaded: "+filename;
+  });
+  var again=el("m2SendAgain");
+  if(again)again.addEventListener("click",function(){
+    var data=collect();
+    openWhatsApp(data);
+  });
+  var dv1=el("m2DownloadVoice");
+  if(dv1)dv1.addEventListener("click",function(){downloadVoiceRecordings();});
+  var dv2=el("m2DownloadVoice2");
+  if(dv2)dv2.addEventListener("click",function(){downloadVoiceRecordings();});
+  refreshVoiceCount();
+})();
+</script>
+<script>
+(function(){
+  function el(id){return document.getElementById(id);}
+  var nameEl=el("tmName"),phoneEl=el("tmPhone"),wordsEl=el("tmWords"),voiceEl=el("tmVoice");
+  if(!nameEl||!phoneEl||!wordsEl||!voiceEl)return;
+  function parseMark(v){if(v===null||v===undefined||String(v).trim()==="")return null;var n=Number(v);return isFinite(n)?n:null;}
+  function fmt(n){if(n===null)return "\u2014";return (Math.round(n*10)/10).toString();}
+  function read(){
+    return {name:nameEl.value.trim(),phoneRaw:phoneEl.value.trim(),words:parseMark(wordsEl.value),voice:parseMark(voiceEl.value)};
+  }
+  function totalOf(d){if(d.words===null||d.voice===null)return null;return Math.round((d.words+d.voice)*10)/10;}
+  function messageFor(d){
+    var total=totalOf(d);
+    var lines=[];
+    lines.push("Assalamu alaikum, "+d.name+".");
+    lines.push("");
+    lines.push("Your Month 2 Two-Week Speaking & Vocabulary Test result from RPA Academy is ready:");
+    lines.push("");
+    lines.push("Words (auto-marked): "+fmt(d.words)+" / 10");
+    lines.push("Voice (marked by your teacher): "+fmt(d.voice)+" / 40");
+    lines.push("Total: "+fmt(total)+" / 50");
+    lines.push("");
+    lines.push(total!==null&&total>=40?"Excellent work \u2014 I am proud of you. Keep practising your speaking every day.":total!==null&&total>=25?"Good work. Keep practising your speaking every day and you will improve more.":"Thank you for your effort. Do not give up \u2014 practise a little every day and your next result will be better.");
+    lines.push("");
+    lines.push("\u2014 Eng. Mubashir Ullah Rahim, RPA Academy");
+    return lines.join("\n");
+  }
+  function refresh(){
+    var d=read();var total=totalOf(d);
+    var tot=el("tmTotal");if(tot)tot.textContent=fmt(total)+" / 50";
+    var br=el("tmBreakdown");if(br)br.textContent="Words "+fmt(d.words)+" / 10 \u00a0+\u00a0 Voice "+fmt(d.voice)+" / 40";
+    var pv=el("tmPreview");
+    if(pv){
+      if(d.name&&total!==null){pv.textContent=messageFor(d);pv.className="tm-preview show";}
+      else{pv.textContent="";pv.className="tm-preview";}
+    }
+    return d;
+  }
+  [nameEl,phoneEl,wordsEl,voiceEl].forEach(function(f){f.addEventListener("input",function(){var w=el("tmWarn");if(w){w.className="tm-warn";w.textContent="";}refresh();});});
+  function normalizePhone(raw){
+    var digits=String(raw||"").replace(/\D/g,"");
+    if(digits.indexOf("00")===0)digits=digits.slice(2);
+    if(digits.charAt(0)==="0")digits="93"+digits.slice(1);
+    else if(digits.length===9&&digits.charAt(0)==="7")digits="93"+digits;
+    return digits;
+  }
+  function warn(msg,field){
+    var w=el("tmWarn");if(w){w.textContent=msg;w.className="tm-warn show";}
+    if(field)field.focus();
+    return false;
+  }
+  var fileEl=el("tmJsonFile");
+  if(fileEl)fileEl.addEventListener("change",function(){
+    var f=fileEl.files&&fileEl.files[0];if(!f)return;
+    var fb=el("tmFeedback");
+    var reader=new FileReader();
+    reader.onload=function(){
+      try{
+        var data=JSON.parse(String(reader.result||""));
+        if(data.studentName)nameEl.value=String(data.studentName);
+        if(data.studentWhatsApp)phoneEl.value=String(data.studentWhatsApp);
+        var ws=(data.wordScore!==undefined&&data.wordScore!==null)?data.wordScore:(data.scoring&&data.scoring.wordsAutoMarked?parseMark(String(data.scoring.wordsAutoMarked).split("/")[0]):null);
+        if(ws!==null&&ws!==undefined&&isFinite(Number(ws)))wordsEl.value=Number(ws);
+        refresh();
+        if(fb)fb.textContent="Student JSON loaded.";
+      }catch(e){if(fb)fb.textContent="That file could not be read.";}
+    };
+    reader.readAsText(f);
+  });
+  el("tmSend").addEventListener("click",function(){
+    var d=refresh();
+    var fb=el("tmFeedback");if(fb)fb.textContent="";
+    if(!d.name||d.name.length<2)return warn("Please write the student's full name.",nameEl);
+    if(!d.phoneRaw)return warn("Please write the student's WhatsApp number.",phoneEl);
+    var digits=normalizePhone(d.phoneRaw);
+    if(digits.length<7||digits.length>15)return warn("Please write a correct student WhatsApp number (with country code if you have it, e.g. 937xxxxxxxx).",phoneEl);
+    if(d.words===null)return warn("Please type the Words mark from the student's JSON (0 to 10).",wordsEl);
+    if(d.words<0||d.words>10)return warn("Words mark must be between 0 and 10.",wordsEl);
+    if(d.voice===null)return warn("Please give your Voice mark after listening to the student's voice answers (0 to 40).",voiceEl);
+    if(d.voice<0||d.voice>40)return warn("Voice mark must be between 0 and 40.",voiceEl);
+    var w=el("tmWarn");if(w){w.className="tm-warn";w.textContent="";}
+    window.open("https://wa.me/"+digits+"?text="+encodeURIComponent(messageFor(d)),"_blank");
+    if(fb)fb.textContent="WhatsApp opening to "+d.name+" — Total "+fmt(totalOf(d))+" / 50.";
+  });
+  refresh();
+})();
+</script>
+
+<script>
+(function(){
+  var TRAINER_PIN="2026";
+  function el(id){return document.getElementById(id);}
+  // Blank layout helpers (global for exam starters)
+  window.enterBlankLayout=function(mode){
+    document.body.classList.add("blank-mode");
+    document.body.classList.remove("blank-first","blank-m2");
+    document.body.classList.add(mode==="m2"?"blank-m2":"blank-first");
+    var bar=el("blankBar"); if(bar){bar.hidden=false;bar.classList.add("show");}
+    var title=el("blankBarTitle"); if(title)title.textContent=(mode==="m2"?"Month 2 Two-Week Test":"First Month Exam");
+    window.scrollTo({top:0,behavior:"smooth"});
+  };
+  window.exitBlankLayout=function(){
+    document.body.classList.remove("blank-mode","blank-first","blank-m2");
+    var bar=el("blankBar"); if(bar){bar.hidden=true;bar.classList.remove("show");}
+    var exam=el("exam"); if(exam)exam.scrollIntoView({behavior:"smooth",block:"start"});
+  };
+  var exitBtn=el("blankExit");
+  if(exitBtn)exitBtn.addEventListener("click",function(){window.exitBlankLayout();});
+
+  // Trainer Mode PIN gate (shared by Month 2 test and First Month exam)
+  var gateBtn=el("trainerModeBtn"), overlay=el("pinOverlay"), pinInput=el("trainerPinInput"), pinError=el("pinError"), tmBox=el("m2TeacherMarking"), gateWrap=el("trainerGateWrap");
+  var gateBtnFirst=el("trainerModeBtnFirst"), tmBoxFirst=el("firstTeacherMarking"), gateWrapFirst=el("trainerGateFirstWrap");
+  var pinTarget="m2";
+  function openPin(){
+    if(!overlay)return;
+    if(pinInput)pinInput.value="";
+    if(pinError){pinError.className="pin-error";pinError.textContent="Wrong PIN. Please try again.";}
+    overlay.classList.add("show");
+    setTimeout(function(){if(pinInput)pinInput.focus();},50);
+  }
+  function openPinFor(target){ pinTarget=target; openPin(); }
+  function closePin(){ if(overlay)overlay.classList.remove("show"); }
+  function unlock(){
+    var val=pinInput?pinInput.value.trim():"";
+    if(val===TRAINER_PIN){
+      closePin();
+      var box=pinTarget==="first"?tmBoxFirst:tmBox;
+      var gw=pinTarget==="first"?gateWrapFirst:gateWrap;
+      if(box)box.hidden=false;
+      if(gw)gw.hidden=true;
+      if(box)box.scrollIntoView({behavior:"smooth",block:"start"});
+    }else{
+      if(pinError)pinError.className="pin-error show";
+      if(pinInput){pinInput.value="";pinInput.focus();}
+    }
+  }
+  if(gateBtn)gateBtn.addEventListener("click",function(){openPinFor("m2");});
+  if(gateBtnFirst)gateBtnFirst.addEventListener("click",function(){openPinFor("first");});
+  var unlockBtn=el("pinUnlock"); if(unlockBtn)unlockBtn.addEventListener("click",unlock);
+  var cancelBtn=el("pinCancel"); if(cancelBtn)cancelBtn.addEventListener("click",closePin);
+  if(pinInput)pinInput.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();unlock();}});
+  if(overlay)overlay.addEventListener("click",function(e){if(e.target===overlay)closePin();});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&overlay&&overlay.classList.contains("show"))closePin();});
+  var tmExit=el("tmExit");
+  if(tmExit)tmExit.addEventListener("click",function(){
+    if(tmBox)tmBox.hidden=true;
+    if(gateWrap){gateWrap.hidden=false;gateWrap.scrollIntoView({behavior:"smooth",block:"center"});}
+    if(pinInput)pinInput.value="";
+  });
+
+  // Trainer review: when teacher loads a student JSON, show answers to check
+  var fileEl=el("tmJsonFile"), review=el("tmReview");
+  function esc2(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  if(fileEl&&review){
+    fileEl.addEventListener("change",function(){
+      var f=fileEl.files&&fileEl.files[0]; if(!f)return;
+      var reader=new FileReader();
+      reader.onload=function(){
+        try{
+          var d=JSON.parse(String(reader.result||""));
+          var rec=el("tmRecord");
+          if(rec){
+            var ws2=(d.wordScore!=null?d.wordScore:null);
+            var wMax=(d.wordMax!=null?d.wordMax:10);
+            var corr=null,corrTot=null;
+            if(d.wordResults&&d.wordResults.length){corr=d.wordResults.filter(function(w){return w.correct;}).length;corrTot=d.wordResults.length;}
+            else if(d.correct!=null){corr=d.correct;corrTot=d.totalQuestions||10;}
+            else if(ws2!=null){corr=ws2;corrTot=wMax;}
+            var testName=(d.testTitle||"Month 2 Two-Week Speaking & Vocabulary Test")+(d.testSubtitle?" · "+d.testSubtitle:"");
+            var date2=d.date||(d.submittedAt?String(d.submittedAt).slice(0,10):"—");
+            var subHtml="";
+            if(corr!=null)subHtml+="<span class='rec-auto-sub'>Correct: "+esc2(corr)+" of "+esc2(corrTot)+" words</span>";
+            if(d.voiceAnsweredCount!=null)subHtml+="<span class='rec-auto-sub'>Voice submitted: "+esc2(d.voiceAnsweredCount)+" / 20</span>";
+            rec.innerHTML="<span class='tag mint'>Student Record — from JSON file</span>"
+              +"<div class='rec-name'>"+esc2(d.studentName||"—")+"</div>"
+              +"<div class='rec-test'>"+esc2(testName)+"</div>"
+              +"<div class='rec-auto'><span class='rec-auto-label'>Automatic Marks — Words (Auto-marked)</span><span class='rec-auto-big'>"+esc2(ws2!=null?ws2:"—")+" / "+esc2(wMax)+"</span>"+subHtml+"</div>"
+              +"<div class='rec-grid'><div><b>WhatsApp number</b>"+esc2(d.studentWhatsApp||"—")+"</div><div><b>Class</b>"+esc2(d.studentClass||"—")+"</div><div><b>Date</b>"+esc2(date2)+"</div><div><b>Test / Exam</b>"+esc2(testName)+"</div></div>";
+            rec.hidden=false;
+          }
+          var html="<h4>Student answers to check</h4>";
+          html+="<div><b>"+esc2(d.studentName||"")+"</b> &middot; "+esc2(d.studentClass||"")+" &middot; "+esc2(d.date||"")+"<br>WhatsApp: "+esc2(d.studentWhatsApp||"")+"<br>Words (auto): <b>"+esc2(d.wordScore!=null?d.wordScore:"-")+" / 10</b> &middot; Voice submitted: <b>"+esc2(d.voiceAnsweredCount!=null?d.voiceAnsweredCount:0)+" / 20</b></div>";
+          if(d.wordResults&&d.wordResults.length){
+            html+="<div style='margin-top:10px'><b>Words detail:</b><br>"+d.wordResults.map(function(w){return esc2(w.number)+". "+esc2(w.word)+": "+(w.correct?"Correct (1)":"Wrong (0)")+" &mdash; student: "+esc2(w.studentAnswer||"(no answer)");}).join("<br>")+"</div>";
+          }
+          if(d.answers&&d.answers.length){
+            html+=d.answers.map(function(a){
+              var ans=a.answerType==="voice"?("Voice: "+(a.hasVoiceRecording?"submitted ("+esc2(a.voiceFileName||"file")+")":"not submitted")+(a.answer?" &middot; Written: "+esc2(a.answer):"")):esc2(a.answer||"(no answer)");
+              return "<div class='tm-ans'><b>"+esc2(a.number)+". "+esc2(a.question)+"</b><br>"+ans+"</div>";
+            }).join("");
+          }
+          review.innerHTML=html; review.hidden=false;
+        }catch(e){ review.innerHTML="<h4>Student answers to check</h4><div>That file could not be read.</div>"; review.hidden=false; }
+      };
+      reader.readAsText(f);
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+  function el(id){return document.getElementById(id);}
+  var nameEl=el("fTmName"),phoneEl=el("fTmPhone"),autoEl=el("fTmAuto"),trainerEl=el("fTmTrainer");
+  if(!nameEl||!phoneEl||!autoEl||!trainerEl)return;
+  function esc2(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  function parseMark(v){if(v===null||v===undefined||String(v).trim()==="")return null;var n=Number(v);return isFinite(n)?n:null;}
+  function fmt(n){if(n===null)return "\u2014";return (Math.round(n*10)/10).toString();}
+  function read(){
+    return {name:nameEl.value.trim(),phoneRaw:phoneEl.value.trim(),auto:parseMark(autoEl.value),trainer:parseMark(trainerEl.value)};
+  }
+  function totalOf(d){if(d.auto===null||d.trainer===null)return null;return Math.round((d.auto+d.trainer)*10)/10;}
+  function messageFor(d){
+    var total=totalOf(d);
+    var lines=[];
+    lines.push("Assalamu alaikum, "+d.name+".");
+    lines.push("");
+    lines.push("Your First Month Exam result from RPA Academy is ready:");
+    lines.push("");
+    lines.push("Exam auto mark: "+fmt(d.auto)+" / 100");
+    lines.push("Trainer mark (voice / speaking check): "+fmt(d.trainer));
+    lines.push("Total: "+fmt(total));
+    lines.push("");
+    lines.push(d.auto!==null&&d.auto>=90?"Excellent work \u2014 I am proud of you. Keep practising your speaking every day.":d.auto!==null&&d.auto>=70?"Very good work. Keep practising your speaking every day and you will improve more.":d.auto!==null&&d.auto>=50?"Good effort. Review your answers, keep practising every day, and your next result will be better.":"Thank you for your effort. Do not give up \u2014 practise a little every day and your next result will be better.");
+    lines.push("");
+    lines.push("\u2014 Eng. Mubashir Ullah Rahim, RPA Academy");
+    return lines.join("\n");
+  }
+  function refresh(){
+    var d=read();var total=totalOf(d);
+    var tot=el("fTmTotal");if(tot)tot.textContent=fmt(total);
+    var br=el("fTmBreakdown");if(br)br.textContent="Auto "+fmt(d.auto)+" / 100 \u00a0+\u00a0 Trainer "+fmt(d.trainer);
+    var pv=el("fTmPreview");
+    if(pv){
+      if(d.name&&total!==null){pv.textContent=messageFor(d);pv.className="tm-preview show";}
+      else{pv.textContent="";pv.className="tm-preview";}
+    }
+    return d;
+  }
+  [nameEl,phoneEl,autoEl,trainerEl].forEach(function(f){f.addEventListener("input",function(){var w=el("fTmWarn");if(w){w.className="tm-warn";w.textContent="";}refresh();});});
+  function normalizePhone(raw){
+    var digits=String(raw||"").replace(/\D/g,"");
+    if(digits.indexOf("00")===0)digits=digits.slice(2);
+    if(digits.charAt(0)==="0")digits="93"+digits.slice(1);
+    else if(digits.length===9&&digits.charAt(0)==="7")digits="93"+digits;
+    return digits;
+  }
+  function warn(msg,field){
+    var w=el("fTmWarn");if(w){w.textContent=msg;w.className="tm-warn show";}
+    if(field)field.focus();
+    return false;
+  }
+  function showReview(html){
+    var review=el("fTmReview");
+    if(review){review.innerHTML=html;review.hidden=false;}
+  }
+  function renderRecord(d){
+    var rec=el("fTmRecord");if(!rec)return;
+    var name=d.studentName||d.name||"—";
+    var phone=d.studentWhatsApp||d.studentPhone||d.phone||"—";
+    var cls=d.studentClass||d.class||"—";
+    var date=d.date||(d.submittedAt?String(d.submittedAt).slice(0,10):"—");
+    var examName=(d.examTitle||"First Month Exam")+(d.examMonth?" ("+d.examMonth+")":"");
+    var auto=(d.autoMark!=null?d.autoMark:(d.score!=null?d.score:null));
+    var autoMax=(d.autoMax!=null?d.autoMax:100);
+    var correctHtml="";
+    if(d.correct!=null){correctHtml="<span class='rec-auto-sub'>Correct: "+esc2(d.correct)+" of "+esc2(d.totalQuestions||50)+" questions</span>";}
+    rec.innerHTML="<span class='tag mint'>Student Record — from JSON file</span>"
+      +"<div class='rec-name'>"+esc2(name)+"</div>"
+      +"<div class='rec-test'>"+esc2(examName)+"</div>"
+      +"<div class='rec-auto'><span class='rec-auto-label'>Automatic Marks</span><span class='rec-auto-big'>"+esc2(auto!=null?auto:"—")+" / "+esc2(autoMax)+"</span>"+correctHtml+"</div>"
+      +"<div class='rec-grid'><div><b>WhatsApp number</b>"+esc2(phone)+"</div><div><b>Class</b>"+esc2(cls)+"</div><div><b>Date</b>"+esc2(date)+"</div><div><b>Test / Exam</b>"+esc2(examName)+"</div></div>";
+    rec.hidden=false;
+  }
+  function renderAnswersReview(d){
+    var html="<h4>Student answers to check</h4>";
+    html+="<div><b>"+esc2(d.studentName||d.name||"")+"</b>"+(d.studentClass||d.class?" &middot; "+esc2(d.studentClass||d.class):"")+(d.examTitle?" &middot; "+esc2(d.examTitle):"")+(d.date?" &middot; "+esc2(d.date):"")+"<br>WhatsApp: "+esc2(d.studentWhatsApp||d.studentPhone||d.phone||"")+"<br>Auto mark: <b>"+esc2((d.autoMark!=null?d.autoMark:(d.score!=null?d.score:"-")))+" / 100</b>"+(d.correct!=null?" &middot; Correct: <b>"+esc2(d.correct)+" / "+esc2(d.totalQuestions||50)+"</b>":"")+"</div>";
+    if(d.wordResults&&d.wordResults.length){
+      html+="<div style='margin-top:10px'><b>Words detail:</b><br>"+d.wordResults.map(function(w){return esc2(w.number)+". "+esc2(w.word)+": "+(w.correct?"Correct (1)":"Wrong (0)")+" &mdash; student: "+esc2(w.studentAnswer||"(no answer)");}).join("<br>")+"</div>";
+    }
+    if(d.answers&&d.answers.length){
+      html+=d.answers.map(function(a){
+        var ans;
+        if(a.studentAnswer!==undefined||a.correctAnswer!==undefined){
+          ans="Student answer: "+esc2(a.studentAnswer||"(no answer)")+(a.correct?" \u2713":" \u2717 &middot; Correct answer: "+esc2(a.correctAnswer||""));
+        }else if(a.answerType==="voice"){
+          ans="Voice: "+(a.hasVoiceRecording?"submitted ("+esc2(a.voiceFileName||"file")+")":"not submitted")+(a.answer?" &middot; Written: "+esc2(a.answer):"");
+        }else{
+          ans=esc2(a.answer||"(no answer)");
+        }
+        return "<div class='tm-ans'><b>"+esc2(a.number)+". "+esc2(a.question)+"</b><br>"+ans+"</div>";
+      }).join("");
+    }
+    showReview(html);
+  }
+  var fileEl=el("fTmJsonFile");
+  if(fileEl)fileEl.addEventListener("change",function(){
+    var f=fileEl.files&&fileEl.files[0];if(!f)return;
+    var fb=el("fTmFeedback");
+    var reader=new FileReader();
+    reader.onload=function(){
+      var raw=String(reader.result||"");
+      try{
+        var data=JSON.parse(raw);
+        if(data.studentName||data.name)nameEl.value=String(data.studentName||data.name);
+        if(data.studentWhatsApp||data.studentPhone||data.phone)phoneEl.value=String(data.studentWhatsApp||data.studentPhone||data.phone);
+        var am=(data.autoMark!==undefined&&data.autoMark!==null)?data.autoMark:(data.score!==undefined&&data.score!==null?data.score:null);
+        if(am!==null&&isFinite(Number(am)))autoEl.value=Number(am);
+        refresh();
+        renderRecord(data);
+        renderAnswersReview(data);
+        if(fb)fb.textContent="Student result loaded.";
+      }catch(e){
+        var nm=raw.match(/Name:\s*(.+)/i);
+        var wa=raw.match(/WhatsApp:\s*(.+)/i);
+        var cl=raw.match(/Class:\s*(.+)/i);
+        var mk=raw.match(/marks?:\s*([\d.]+)/i);
+        if(nm)nameEl.value=nm[1].trim();
+        if(wa)phoneEl.value=wa[1].trim();
+        if(mk&&isFinite(Number(mk[1])))autoEl.value=Number(mk[1]);
+        refresh();
+        renderRecord({studentName:nm?nm[1].trim():"",studentWhatsApp:wa?wa[1].trim():"",studentClass:cl?cl[1].trim():"",autoMark:(mk&&isFinite(Number(mk[1])))?Number(mk[1]):null,examTitle:"First Month Exam"});
+        showReview("<h4>Student result to check</h4><div>"+esc2(raw)+"</div>");
+        if(fb)fb.textContent="Student result loaded.";
+      }
+    };
+    reader.readAsText(f);
+  });
+  el("fTmSend").addEventListener("click",function(){
+    var d=refresh();
+    var fb=el("fTmFeedback");if(fb)fb.textContent="";
+    if(!d.name||d.name.length<2)return warn("Please write the student's full name.",nameEl);
+    if(!d.phoneRaw)return warn("Please write the student's WhatsApp number.",phoneEl);
+    var digits=normalizePhone(d.phoneRaw);
+    if(digits.length<7||digits.length>15)return warn("Please write a correct student WhatsApp number (with country code if you have it, e.g. 937xxxxxxxx).",phoneEl);
+    if(d.auto===null)return warn("Please type the Auto mark from the student's result (0 to 100), or load his result JSON.",autoEl);
+    if(d.auto<0||d.auto>100)return warn("Auto mark must be between 0 and 100.",autoEl);
+    if(d.trainer===null)return warn("Please give your Trainer mark after checking the student's answers.",trainerEl);
+    if(d.trainer<0)return warn("Trainer mark cannot be less than 0.",trainerEl);
+    var w=el("fTmWarn");if(w){w.className="tm-warn";w.textContent="";}
+    window.open("https://wa.me/"+digits+"?text="+encodeURIComponent(messageFor(d)),"_blank");
+    if(fb)fb.textContent="WhatsApp opening to "+d.name+" — Total "+fmt(totalOf(d))+".";
+  });
+  var exitBtn=el("fTmExit");
+  if(exitBtn)exitBtn.addEventListener("click",function(){
+    var box=el("firstTeacherMarking");if(box)box.hidden=true;
+    var gw=el("trainerGateFirstWrap");if(gw){gw.hidden=false;gw.scrollIntoView({behavior:"smooth",block:"center"});}
+  });
+  refresh();
 })();
 </script>
 </body>
