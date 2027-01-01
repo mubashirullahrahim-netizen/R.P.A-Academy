@@ -260,8 +260,14 @@ body.blank-mode{background:#fff}
 body.blank-mode nav{display:none!important}
 body.blank-mode .bento,body.blank-mode #installCard,body.blank-mode #about,body.blank-mode #book,body.blank-mode #library,body.blank-mode #grammar,body.blank-mode footer,body.blank-mode #backToTop{display:none!important}
 body.blank-mode .wrap{max-width:880px;padding-top:18px}
-body.blank-first #exam .sec-head,body.blank-first #exam .exam-grid,body.blank-first #month2Test,body.blank-first .trainer-gate-wrap{display:none!important}
-body.blank-m2 #exam .sec-head,body.blank-m2 #exam .exam-grid,body.blank-m2 #examPanel,body.blank-m2 #examResult,body.blank-m2 .trainer-gate-wrap,body.blank-m2 #m2StartCard,body.blank-m2 .m2-head{display:none!important}
+body.blank-first #exam .sec-head,body.blank-first #exam .exam-grid,body.blank-first #month2Test,body.blank-first #month2Final,body.blank-first .trainer-gate-wrap{display:none!important}
+body.blank-m2 #exam .sec-head,body.blank-m2 #exam .exam-grid,body.blank-m2 #examPanel,body.blank-m2 #examResult,body.blank-m2 #month2Final,body.blank-m2 .trainer-gate-wrap,body.blank-m2 #m2StartCard,body.blank-m2 .m2-head{display:none!important}
+body.blank-m2f #exam .sec-head,body.blank-m2f #exam .exam-grid,body.blank-m2f #examPanel,body.blank-m2f #examResult,body.blank-m2f .trainer-gate-wrap,body.blank-m2f #m2fStartCard,body.blank-m2f .m2f-head{display:none!important}
+.m2f-opts{display:grid;gap:9px;margin-top:12px}
+.m2f-opt{display:flex;gap:10px;align-items:flex-start;border:1.5px solid #CBD5E1;border-radius:12px;padding:11px 13px;font-weight:600;line-height:1.5;cursor:pointer;background:#fff}
+.m2f-opt input{margin-top:3px;width:18px;height:18px;flex:0 0 auto;accent-color:#0F766E}
+.m2f-opt:has(input:checked){border-color:#0F766E;background:#ECFDF5}
+.m2f-opt:focus-within{outline:3px solid #CCFBF1;outline-offset:1px}
 .pin-overlay{position:fixed;inset:0;background:rgba(17,17,17,.72);z-index:300;display:none;align-items:center;justify-content:center;padding:18px}
 .pin-overlay.show{display:flex}
 .pin-card{background:#fff;border:2px solid var(--ink);border-radius:20px;box-shadow:8px 8px 0 var(--ink);padding:26px;max-width:380px;width:100%}
@@ -969,6 +975,14 @@ body:has(#view-home.active):not(.blank-mode) .nav-in>.nav-cta:hover{background:l
        ============================================================ -->
   <div class="launch-grid" id="examCardGrid">
     <article class="card win-card launch-card">
+      <div class="win-icon rose"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M8.5 12.5 7 21l5-2.6L17 21l-1.5-8.5"/></svg></div>
+      <span class="tag pink">Month 2 · Final Exam · Latest</span>
+      <h3>Month 2 Final Speaking &amp; Vocabulary Exam (Weeks 3 &amp; 4 · 50 Questions)</h3>
+      <p>50 Questions · 100 Marks. Voice recording for Quotes 1–10 and Speaking 41–50, with auto-marked quote meanings, Pashto vocabulary and English words 11–40.</p>
+      <div class="win-meta"><span>50 Questions</span><span>100 Marks</span><span>Voice Answers</span></div>
+      <div class="row"><button class="btn pink" type="button" data-open-exam="m2f">Open Month 2 Final Exam →</button></div>
+    </article>
+    <article class="card win-card launch-card">
       <div class="win-icon rose"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg></div>
       <span class="tag pink">Monthly Exam</span>
       <h3>Speaking Class Monthly Exam</h3>
@@ -978,7 +992,7 @@ body:has(#view-home.active):not(.blank-mode) .nav-in>.nav-cta:hover{background:l
     </article>
     <article class="card win-card launch-card">
       <div class="win-icon teal"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2.3-2.9A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14.5h4.5"/></svg></div>
-      <span class="tag mint">Month 2 · Two-Week Test · Latest</span>
+      <span class="tag mint">Month 2 · Two-Week Test</span>
       <h3>Month 2 Speaking &amp; Vocabulary Test</h3>
       <p>30 Questions · 50 Marks. Voice recording for Quotes 1–10 and Speaking 21–30, with auto-marked Pashto vocabulary 11–20.</p>
       <div class="win-meta"><span>30 Questions</span><span>50 Marks</span><span>Voice Answers</span></div>
@@ -1245,6 +1259,185 @@ body:has(#view-home.active):not(.blank-mode) .nav-in>.nav-cta:hover{background:l
         <span class="feedback" id="tmFeedback" style="margin:0"></span>
       </div>
       
+    </div>
+  </div>
+  <div class="m2-wrap" id="month2Final">
+    <div class="m2-head m2f-head">
+      <span class="tag pink">New · Month 2 Final Exam</span>
+      <h3>Month 2 Final Speaking &amp; Vocabulary Exam (Weeks 3 &amp; 4 · 50 Questions)</h3>
+      <p class="muted" style="font-size:16px;margin:0">Weeks 3 &amp; 4 · Trainer: Eng. Mubashir Ullah Rahim</p>
+      <div class="m2-meta">
+        <div><b>Exam</b>Month 2 — Final Exam (Weeks 3 &amp; 4)</div>
+        <div><b>Total marks</b>100 marks · 50 questions</div>
+        <div><b>Voice — 40 marks</b>Quotes (1–10) + Speaking (41–50) · 2 marks each</div>
+        <div><b>Auto-marked — 60 marks</b>Quote meanings, Pashto words &amp; English words (11–40) · 2 marks each</div>
+      </div>
+    </div>
+
+    <form id="m2fForm" novalidate>
+      <div class="card" id="m2fStartCard" style="margin-top:18px">
+        <span class="tag blue">Take Your Exam</span>
+        <h3 style="font-family:'Archivo Black',sans-serif;font-size:22px;margin:10px 0 4px">Ready, student?</h3>
+        <div class="form-grid">
+          <label>Your full name<input id="m2fName" required placeholder="e.g. Ahmad Rahimi" autocomplete="name"></label>
+          <label>Your WhatsApp number<input id="m2fPhone" required placeholder="e.g. 07xx xxx xxx" autocomplete="tel"></label>
+          <label>Your class<select id="m2fClass"><option>Online Special Speaking Class</option><option>Online Special Grammar Class</option><option>Speaking + Grammar (both)</option></select></label>
+          <label>Date<input id="m2fDate" type="date"></label>
+        </div>
+        <div class="mic-box" id="m2fMicBox">
+          <div class="mic-row">
+            <span style="font-weight:900">🎤 Microphone</span>
+            <span class="mic-status" id="m2fMicStatus">Not allowed yet</span>
+          </div>
+          <div class="row" style="margin-top:10px">
+            <button class="btn blue small" id="m2fMicBtn" type="button">Allow microphone</button>
+          </div>
+          <p class="mic-msg" id="m2fMicMsg" role="alert"></p>
+        </div>
+        <div class="row">
+          <button class="btn pink" id="m2fStart" type="button" disabled>Start exam</button>
+          <span class="feedback" id="m2fStartFeedback" style="margin:0"></span>
+        </div>
+        <p style="font-weight:900;line-height:1.55;margin:14px 0 0" id="m2fStartedNote" hidden></p>
+      </div>
+
+      <div id="m2fTestBody" hidden>
+      <div class="card m2-part">
+        <span class="tag pink">Part 1 · 1–10</span>
+        <h3>Explain the quote — answer by voice <span class="marks-badge pink">2 marks each · 20 marks</span></h3>
+        <p class="muted">Explain each quote by voice in 2–4 sentences.</p>
+        <div class="m2-q"><label for="m2fq1"><span class="q-num">1</span><span class="quote">“A nation&#x27;s culture resides in the hearts and in the soul of its people.”</span> — Mahatma Gandhi</label><div class="voice-box" id="fVoiceBox1"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus1">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec1">● Record voice</button><button type="button" class="btn small" id="fVoiceStop1" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry1" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec1" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked1">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio1" controls hidden preload="metadata"></audio></div><textarea id="m2fq1" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq2"><span class="q-num">2</span><span class="quote">“There is no such thing as bad weather, only different kinds of good weather.”</span> — John Ruskin</label><div class="voice-box" id="fVoiceBox2"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus2">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec2">● Record voice</button><button type="button" class="btn small" id="fVoiceStop2" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry2" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec2" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked2">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio2" controls hidden preload="metadata"></audio></div><textarea id="m2fq2" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq3"><span class="q-num">3</span><span class="quote">“He who has health has hope, and he who has hope has everything.”</span> — Arabian Proverb</label><div class="voice-box" id="fVoiceBox3"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus3">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec3">● Record voice</button><button type="button" class="btn small" id="fVoiceStop3" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry3" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec3" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked3">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio3" controls hidden preload="metadata"></audio></div><textarea id="m2fq3" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq4"><span class="q-num">4</span><span class="quote">“May your choices reflect your hopes, not your fears.”</span> — Nelson Mandela</label><div class="voice-box" id="fVoiceBox4"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus4">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec4">● Record voice</button><button type="button" class="btn small" id="fVoiceStop4" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry4" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec4" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked4">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio4" controls hidden preload="metadata"></audio></div><textarea id="m2fq4" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq5"><span class="q-num">5</span><span class="quote">“Success is the sum of small efforts, repeated day in and day out.”</span> — Robert Collier</label><div class="voice-box" id="fVoiceBox5"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus5">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec5">● Record voice</button><button type="button" class="btn small" id="fVoiceStop5" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry5" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec5" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked5">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio5" controls hidden preload="metadata"></audio></div><textarea id="m2fq5" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq6"><span class="q-num">6</span><span class="quote">“Alone we can do so little; together we can do so much.”</span> — Helen Keller</label><div class="voice-box" id="fVoiceBox6"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus6">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec6">● Record voice</button><button type="button" class="btn small" id="fVoiceStop6" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry6" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec6" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked6">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio6" controls hidden preload="metadata"></audio></div><textarea id="m2fq6" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq7"><span class="q-num">7</span><span class="quote">“A room without books is like a body without a soul.”</span> — Marcus Tullius Cicero</label><div class="voice-box" id="fVoiceBox7"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus7">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec7">● Record voice</button><button type="button" class="btn small" id="fVoiceStop7" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry7" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec7" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked7">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio7" controls hidden preload="metadata"></audio></div><textarea id="m2fq7" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq8"><span class="q-num">8</span><span class="quote">“A smooth sea never made a skilled sailor.”</span> — Franklin D. Roosevelt</label><div class="voice-box" id="fVoiceBox8"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus8">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec8">● Record voice</button><button type="button" class="btn small" id="fVoiceStop8" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry8" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec8" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked8">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio8" controls hidden preload="metadata"></audio></div><textarea id="m2fq8" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq9"><span class="q-num">9</span><span class="quote">“Life is a matter of choices, and every choice you make makes you.”</span> — John C. Maxwell</label><div class="voice-box" id="fVoiceBox9"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus9">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec9">● Record voice</button><button type="button" class="btn small" id="fVoiceStop9" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry9" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec9" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked9">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio9" controls hidden preload="metadata"></audio></div><textarea id="m2fq9" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq10"><span class="q-num">10</span><span class="quote">“A goal without a plan is just a wish.”</span> — Review Quote</label><div class="voice-box" id="fVoiceBox10"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus10">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec10">● Record voice</button><button type="button" class="btn small" id="fVoiceStop10" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry10" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec10" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked10">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio10" controls hidden preload="metadata"></audio></div><textarea id="m2fq10" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+      </div>
+
+      <div class="card m2-part">
+        <span class="tag mint">Part 2 · 11–20</span>
+        <h3>Choose the correct meaning of each quote <span class="marks-badge mint">2 marks each · 20 marks · Auto-marked</span></h3>
+        <p class="muted">Choose A, B, C or D for each quote.</p>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">11</span><span class="quote">“A nation&#x27;s culture resides in the hearts and in the soul of its people.”</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 11 options"><label class="m2f-opt"><input type="radio" name="m2fq11" value="A"><span><b>A)</b> Culture is only found in old museums and traditional clothes.</span></label><label class="m2f-opt"><input type="radio" name="m2fq11" value="B"><span><b>B)</b> Culture is the kindness, values, and traditions people carry inside them every day.</span></label><label class="m2f-opt"><input type="radio" name="m2fq11" value="C"><span><b>C)</b> People forget their culture when they move to big cities.</span></label><label class="m2f-opt"><input type="radio" name="m2fq11" value="D"><span><b>D)</b> Culture means traveling to different countries every year.</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">12</span><span class="quote">“There is no such thing as bad weather, only different kinds of good weather.”</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 12 options"><label class="m2f-opt"><input type="radio" name="m2fq12" value="A"><span><b>A)</b> Rain and snow always ruin outdoor trips.</span></label><label class="m2f-opt"><input type="radio" name="m2fq12" value="B"><span><b>B)</b> Summer is the only pleasant season of the year.</span></label><label class="m2f-opt"><input type="radio" name="m2fq12" value="C"><span><b>C)</b> Every season and type of weather has its own beauty if we prepare for it.</span></label><label class="m2f-opt"><input type="radio" name="m2fq12" value="D"><span><b>D)</b> People should stay indoors whenever clouds appear.</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">13</span><span class="quote">“He who has health has hope, and he who has hope has everything.”</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 13 options"><label class="m2f-opt"><input type="radio" name="m2fq13" value="A"><span><b>A)</b> Money is more important than physical health.</span></label><label class="m2f-opt"><input type="radio" name="m2fq13" value="B"><span><b>B)</b> When our body and mind are healthy, we have the energy to achieve any goal.</span></label><label class="m2f-opt"><input type="radio" name="m2fq13" value="C"><span><b>C)</b> Doctors can cure every problem without healthy habits.</span></label><label class="m2f-opt"><input type="radio" name="m2fq13" value="D"><span><b>D)</b> Sleep is unnecessary when you are working hard.</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">14</span><span class="quote">“May your choices reflect your hopes, not your fears.”</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 14 options"><label class="m2f-opt"><input type="radio" name="m2fq14" value="A"><span><b>A)</b> Always choose the easiest option so you never make mistakes.</span></label><label class="m2f-opt"><input type="radio" name="m2fq14" value="B"><span><b>B)</b> Never ask family or teachers for advice before deciding.</span></label><label class="m2f-opt"><input type="radio" name="m2fq14" value="C"><span><b>C)</b> Choose what helps you grow instead of letting fear hold you back.</span></label><label class="m2f-opt"><input type="radio" name="m2fq14" value="D"><span><b>D)</b> Fear is the best guide when making life decisions.</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">15</span><span class="quote">“Success is the sum of small efforts, repeated day in and day out.”</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 15 options"><label class="m2f-opt"><input type="radio" name="m2fq15" value="A"><span><b>A)</b> Big achievements happen overnight with luck.</span></label><label class="m2f-opt"><input type="radio" name="m2fq15" value="B"><span><b>B)</b> Big achievements come from small, steady practice every single day.</span></label><label class="m2f-opt"><input type="radio" name="m2fq15" value="C"><span><b>C)</b> Studying once a week is enough to become fluent.</span></label><label class="m2f-opt"><input type="radio" name="m2fq15" value="D"><span><b>D)</b> Only naturally talented people can succeed.</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">16</span><span class="quote">“Alone we can do so little; together we can do so much.”</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 16 options"><label class="m2f-opt"><input type="radio" name="m2fq16" value="A"><span><b>A)</b> Working alone is always faster than working in a group.</span></label><label class="m2f-opt"><input type="radio" name="m2fq16" value="B"><span><b>B)</b> Teamwork always causes arguments and delays.</span></label><label class="m2f-opt"><input type="radio" name="m2fq16" value="C"><span><b>C)</b> When people cooperate and help each other, they accomplish much bigger tasks.</span></label><label class="m2f-opt"><input type="radio" name="m2fq16" value="D"><span><b>D)</b> Leaders should do every task by themselves.</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">17</span><span class="quote">“A room without books is like a body without a soul.”</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 17 options"><label class="m2f-opt"><input type="radio" name="m2fq17" value="A"><span><b>A)</b> Books, stories, and knowledge give life and depth to our minds and homes.</span></label><label class="m2f-opt"><input type="radio" name="m2fq17" value="B"><span><b>B)</b> Watching movies is better than reading any book.</span></label><label class="m2f-opt"><input type="radio" name="m2fq17" value="C"><span><b>C)</b> Libraries are only useful for school exams.</span></label><label class="m2f-opt"><input type="radio" name="m2fq17" value="D"><span><b>D)</b> Every house needs expensive furniture to look nice.</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">18</span><span class="quote">“A smooth sea never made a skilled sailor.”</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 18 options"><label class="m2f-opt"><input type="radio" name="m2fq18" value="A"><span><b>A)</b> Sailors should avoid traveling when the wind blows.</span></label><label class="m2f-opt"><input type="radio" name="m2fq18" value="B"><span><b>B)</b> Facing small problems and challenges makes us stronger and smarter.</span></label><label class="m2f-opt"><input type="radio" name="m2fq18" value="C"><span><b>C)</b> Life should never have any unexpected changes.</span></label><label class="m2f-opt"><input type="radio" name="m2fq18" value="D"><span><b>D)</b> Easy tasks teach us the most valuable lessons.</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">19</span><span class="quote">“Life is a matter of choices, and every choice you make makes you.”</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 19 options"><label class="m2f-opt"><input type="radio" name="m2fq19" value="A"><span><b>A)</b> Other people decide our future for us.</span></label><label class="m2f-opt"><input type="radio" name="m2fq19" value="B"><span><b>B)</b> Small daily habits do not affect our future.</span></label><label class="m2f-opt"><input type="radio" name="m2fq19" value="C"><span><b>C)</b> The small and big decisions we make every day shape our character and future.</span></label><label class="m2f-opt"><input type="radio" name="m2fq19" value="D"><span><b>D)</b> Once you make a mistake, you cannot change your path.</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">20</span><span class="quote">“Every expert was once a beginner.”</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 20 options"><label class="m2f-opt"><input type="radio" name="m2fq20" value="A"><span><b>A)</b> Nobody is born knowing everything; everyone starts slowly and improves with practice.</span></label><label class="m2f-opt"><input type="radio" name="m2fq20" value="B"><span><b>B)</b> Beginners should never speak until their grammar is perfect.</span></label><label class="m2f-opt"><input type="radio" name="m2fq20" value="C"><span><b>C)</b> Experts never make mistakes when speaking English.</span></label><label class="m2f-opt"><input type="radio" name="m2fq20" value="D"><span><b>D)</b> Learning a new skill takes only a few days.</span></label></div></div>
+      </div>
+
+      <div class="card m2-part">
+        <span class="tag mint">Part 3 · 21–30</span>
+        <h3>English word → Pashto meaning <span class="marks-badge mint">2 marks each · 20 marks · Auto-marked</span></h3>
+        <p class="muted">Write the Pashto meaning of each word.</p>
+        <div class="m2-q"><label for="m2fq21"><span class="q-num">21</span><span class="m2-word">Hospitality</span> <span class="marks-badge mint">2 marks</span></label><textarea id="m2fq21" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2fq22"><span class="q-num">22</span><span class="m2-word">Forecast</span> <span class="marks-badge mint">2 marks</span></label><textarea id="m2fq22" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2fq23"><span class="q-num">23</span><span class="m2-word">Symptom</span> <span class="marks-badge mint">2 marks</span></label><textarea id="m2fq23" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2fq24"><span class="q-num">24</span><span class="m2-word">Opportunity</span> <span class="marks-badge mint">2 marks</span></label><textarea id="m2fq24" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2fq25"><span class="q-num">25</span><span class="m2-word">Effort</span> <span class="marks-badge mint">2 marks</span></label><textarea id="m2fq25" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2fq26"><span class="q-num">26</span><span class="m2-word">Cooperate</span> <span class="marks-badge mint">2 marks</span></label><textarea id="m2fq26" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2fq27"><span class="q-num">27</span><span class="m2-word">Reliable</span> <span class="marks-badge mint">2 marks</span></label><textarea id="m2fq27" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2fq28"><span class="q-num">28</span><span class="m2-word">Alternative</span> <span class="marks-badge mint">2 marks</span></label><textarea id="m2fq28" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2fq29"><span class="q-num">29</span><span class="m2-word">Priority</span> <span class="marks-badge mint">2 marks</span></label><textarea id="m2fq29" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+        <div class="m2-q"><label for="m2fq30"><span class="q-num">30</span><span class="m2-word">Consistent</span> <span class="marks-badge mint">2 marks</span></label><textarea id="m2fq30" rows="2" dir="auto" placeholder="پښتو معنی ولیکئ… / Write the Pashto meaning…"></textarea></div>
+      </div>
+
+      <div class="card m2-part">
+        <span class="tag mint">Part 4 · 31–40</span>
+        <h3>Pashto meaning → Choose the correct English word <span class="marks-badge mint">2 marks each · 20 marks · Auto-marked</span></h3>
+        <p class="muted">Choose A, B, C or D for each Pashto meaning.</p>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">31</span><span dir="rtl" lang="ps">د راتلونکې هوا په اړه وړاندوینه</span> <span class="muted">(Predicting future weather)</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 31 options"><label class="m2f-opt"><input type="radio" name="m2fq31" value="A"><span><b>A)</b> Breeze</span></label><label class="m2f-opt"><input type="radio" name="m2fq31" value="B"><span><b>B)</b> Forecast</span></label><label class="m2f-opt"><input type="radio" name="m2fq31" value="C"><span><b>C)</b> Shelter</span></label><label class="m2f-opt"><input type="radio" name="m2fq31" value="D"><span><b>D)</b> Scenery</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">32</span><span dir="rtl" lang="ps">له ناروغۍ وروسته بېرته روغېدل</span> <span class="muted">(To become healthy again after illness)</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 32 options"><label class="m2f-opt"><input type="radio" name="m2fq32" value="A"><span><b>A)</b> Prevent</span></label><label class="m2f-opt"><input type="radio" name="m2fq32" value="B"><span><b>B)</b> Symptom</span></label><label class="m2f-opt"><input type="radio" name="m2fq32" value="C"><span><b>C)</b> Recover</span></label><label class="m2f-opt"><input type="radio" name="m2fq32" value="D"><span><b>D)</b> Prescription</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">33</span><span dir="rtl" lang="ps">پر تېره پرېکړه پښېماني کول</span> <span class="muted">(To feel sad or sorry about a past choice)</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 33 options"><label class="m2f-opt"><input type="radio" name="m2fq33" value="A"><span><b>A)</b> Advantage</span></label><label class="m2f-opt"><input type="radio" name="m2fq33" value="B"><span><b>B)</b> Option</span></label><label class="m2f-opt"><input type="radio" name="m2fq33" value="C"><span><b>C)</b> Regret</span></label><label class="m2f-opt"><input type="radio" name="m2fq33" value="D"><span><b>D)</b> Decision</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">34</span><span dir="rtl" lang="ps">پر خپل ځان باور لرل</span> <span class="muted">(Feeling sure about your own ability)</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 34 options"><label class="m2f-opt"><input type="radio" name="m2fq34" value="A"><span><b>A)</b> Confident</span></label><label class="m2f-opt"><input type="radio" name="m2fq34" value="B"><span><b>B)</b> Proud</span></label><label class="m2f-opt"><input type="radio" name="m2fq34" value="C"><span><b>C)</b> Patient</span></label><label class="m2f-opt"><input type="radio" name="m2fq34" value="D"><span><b>D)</b> Generous</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">35</span><span dir="rtl" lang="ps">یو بل ته لږ امتیاز ورکول تر څو هوکړې ته ورسېږو</span> <span class="muted">(An agreement where each side gives up a little)</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 35 options"><label class="m2f-opt"><input type="radio" name="m2fq35" value="A"><span><b>A)</b> Listener</span></label><label class="m2f-opt"><input type="radio" name="m2fq35" value="B"><span><b>B)</b> Misunderstand</span></label><label class="m2f-opt"><input type="radio" name="m2fq35" value="C"><span><b>C)</b> Encourage</span></label><label class="m2f-opt"><input type="radio" name="m2fq35" value="D"><span><b>D)</b> Compromise</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">36</span><span dir="rtl" lang="ps">په ذهن کې د نوو انځورونو او فکرونو جوړولو وړتیا</span> <span class="muted">(Ability to create new pictures or ideas in your mind)</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 36 options"><label class="m2f-opt"><input type="radio" name="m2fq36" value="A"><span><b>A)</b> Documentary</span></label><label class="m2f-opt"><input type="radio" name="m2fq36" value="B"><span><b>B)</b> Imagination</span></label><label class="m2f-opt"><input type="radio" name="m2fq36" value="C"><span><b>C)</b> Entertaining</span></label><label class="m2f-opt"><input type="radio" name="m2fq36" value="D"><span><b>D)</b> Inspire</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">37</span><span dir="rtl" lang="ps">په ادب او درناوي سره</span> <span class="muted">(In a respectful, calm, and well-mannered way)</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 37 options"><label class="m2f-opt"><input type="radio" name="m2fq37" value="A"><span><b>A)</b> Delayed</span></label><label class="m2f-opt"><input type="radio" name="m2fq37" value="B"><span><b>B)</b> Reservation</span></label><label class="m2f-opt"><input type="radio" name="m2fq37" value="C"><span><b>C)</b> Apologize</span></label><label class="m2f-opt"><input type="radio" name="m2fq37" value="D"><span><b>D)</b> Politely</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">38</span><span dir="rtl" lang="ps">مسوولیت یا دنده</span> <span class="muted">(A duty or job you are expected to take care of)</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 38 options"><label class="m2f-opt"><input type="radio" name="m2fq38" value="A"><span><b>A)</b> Responsibility</span></label><label class="m2f-opt"><input type="radio" name="m2fq38" value="B"><span><b>B)</b> Generous</span></label><label class="m2f-opt"><input type="radio" name="m2fq38" value="C"><span><b>C)</b> Priority</span></label><label class="m2f-opt"><input type="radio" name="m2fq38" value="D"><span><b>D)</b> Opportunity</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">39</span><span dir="rtl" lang="ps">په یوه ژبه کې روان او اسانه خبرې کول</span> <span class="muted">(Able to speak a language easily and smoothly)</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 39 options"><label class="m2f-opt"><input type="radio" name="m2fq39" value="A"><span><b>A)</b> Progress</span></label><label class="m2f-opt"><input type="radio" name="m2fq39" value="B"><span><b>B)</b> Achievement</span></label><label class="m2f-opt"><input type="radio" name="m2fq39" value="C"><span><b>C)</b> Fluent</span></label><label class="m2f-opt"><input type="radio" name="m2fq39" value="D"><span><b>D)</b> Consistent</span></label></div></div>
+        <div class="m2-q"><p style="font-size:16px;line-height:1.5;font-weight:800;margin:0"><span class="q-num">40</span><span dir="rtl" lang="ps">د یوې ټولنې دود او رواج</span> <span class="muted">(A traditional way of doing things in a society)</span> <span class="marks-badge mint">2 marks</span></p><div class="m2f-opts" role="radiogroup" aria-label="Question 40 options"><label class="m2f-opt"><input type="radio" name="m2fq40" value="A"><span><b>A)</b> Generation</span></label><label class="m2f-opt"><input type="radio" name="m2fq40" value="B"><span><b>B)</b> Respect</span></label><label class="m2f-opt"><input type="radio" name="m2fq40" value="C"><span><b>C)</b> Celebrate</span></label><label class="m2f-opt"><input type="radio" name="m2fq40" value="D"><span><b>D)</b> Custom</span></label></div></div>
+      </div>
+
+      <div class="card m2-part">
+        <span class="tag blue">Part 5 · 41–50</span>
+        <h3>Speaking questions — answer by voice in full detail <span class="marks-badge pink">2 marks each · 20 marks</span></h3>
+        <p class="muted">Answer each question by voice, in full detail, using reasons and examples.</p>
+        <div class="m2-q"><label for="m2fq41"><span class="q-num">41</span>How do people in your country show hospitality when a guest visits their home?</label><div class="voice-box" id="fVoiceBox41"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus41">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec41">● Record voice</button><button type="button" class="btn small" id="fVoiceStop41" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry41" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec41" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked41">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio41" controls hidden preload="metadata"></audio></div><textarea id="m2fq41" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq42"><span class="q-num">42</span>How have family traditions changed compared to your grandparents&#x27; generation?</label><div class="voice-box" id="fVoiceBox42"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus42">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec42">● Record voice</button><button type="button" class="btn small" id="fVoiceStop42" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry42" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec42" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked42">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio42" controls hidden preload="metadata"></audio></div><textarea id="m2fq42" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq43"><span class="q-num">43</span>Tell a detailed story about a time when sudden or bad weather changed your outdoor plans.</label><div class="voice-box" id="fVoiceBox43"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus43">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec43">● Record voice</button><button type="button" class="btn small" id="fVoiceStop43" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry43" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec43" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked43">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio43" controls hidden preload="metadata"></audio></div><textarea id="m2fq43" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq44"><span class="q-num">44</span>What are the three most important daily rules for preventing illness and staying strong?</label><div class="voice-box" id="fVoiceBox44"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus44">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec44">● Record voice</button><button type="button" class="btn small" id="fVoiceStop44" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry44" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec44" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked44">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio44" controls hidden preload="metadata"></audio></div><textarea id="m2fq44" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq45"><span class="q-num">45</span>If you were offered a high-paying job abroad or a medium-paying job near your family, which would you choose and why?</label><div class="voice-box" id="fVoiceBox45"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus45">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec45">● Record voice</button><button type="button" class="btn small" id="fVoiceStop45" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry45" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec45" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked45">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio45" controls hidden preload="metadata"></audio></div><textarea id="m2fq45" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq46"><span class="q-num">46</span>What has been your biggest challenge in learning English, and what daily effort helps you improve?</label><div class="voice-box" id="fVoiceBox46"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus46">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec46">● Record voice</button><button type="button" class="btn small" id="fVoiceStop46" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry46" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec46" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked46">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio46" controls hidden preload="metadata"></audio></div><textarea id="m2fq46" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq47"><span class="q-num">47</span>Is it more important to speak clearly or listen carefully to be a good communicator? Explain with an example.</label><div class="voice-box" id="fVoiceBox47"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus47">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec47">● Record voice</button><button type="button" class="btn small" id="fVoiceStop47" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry47" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec47" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked47">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio47" controls hidden preload="metadata"></audio></div><textarea id="m2fq47" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq48"><span class="q-num">48</span>Which is better: reading a story in a book or watching it as a movie? Explain why.</label><div class="voice-box" id="fVoiceBox48"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus48">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec48">● Record voice</button><button type="button" class="btn small" id="fVoiceStop48" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry48" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec48" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked48">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio48" controls hidden preload="metadata"></audio></div><textarea id="m2fq48" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq49"><span class="q-num">49</span>Why does speaking politely work better than getting angry when a hotel or travel mistake happens?</label><div class="voice-box" id="fVoiceBox49"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus49">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec49">● Record voice</button><button type="button" class="btn small" id="fVoiceStop49" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry49" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec49" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked49">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio49" controls hidden preload="metadata"></audio></div><textarea id="m2fq49" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+        <div class="m2-q"><label for="m2fq50"><span class="q-num">50</span>What would you tell your 14-year-old self if you could talk for five minutes today?</label><div class="voice-box" id="fVoiceBox50"><div class="voice-head"><span class="voice-badge">🎤 Voice answer · 2 marks</span><span class="voice-status" id="fVoiceStatus50">Not recorded yet</span></div><div class="voice-controls"><button type="button" class="btn small pink" id="fVoiceRec50">● Record voice</button><button type="button" class="btn small" id="fVoiceStop50" hidden>■ Stop recording</button><button type="button" class="btn small" id="fVoiceRetry50" hidden>Retry</button><button type="button" class="btn small mint" id="fVoiceSubmitRec50" hidden>Submit recording</button><span class="voice-locked" id="fVoiceLocked50">Submitted ✓ — final, cannot be changed</span></div><audio class="voice-audio" id="fVoiceAudio50" controls hidden preload="metadata"></audio></div><textarea id="m2fq50" rows="3" placeholder="Write your answer (optional)…"></textarea></div>
+      </div>
+
+      <div class="card" style="margin-top:18px;background:var(--blue-soft)">
+        <span class="tag">Submit Your Exam</span>
+        <h3 style="font-family:'Archivo Black',sans-serif;font-size:22px;margin:10px 0 6px">Send your answers to your teacher</h3>
+        <div class="exam-warn" id="m2fWarn"></div>
+        <div class="row">
+          <button class="btn pink" id="m2fSubmit" type="submit">Submit exam — Download JSON + WhatsApp</button>
+          <button class="btn mint" id="m2fWhatsApp" type="button">Send to Teacher on WhatsApp</button>
+          <button class="btn" id="m2fDownloadOnly" type="button">Download JSON only</button>
+          <button class="btn blue" id="m2fDownloadVoice" type="button">Download voice recordings</button>
+          <span class="feedback" id="m2fFeedback" style="margin:0"></span>
+        </div>
+        <div class="count-line" id="m2fCount" style="margin-top:12px">0 of 50 answered</div>
+        <div class="count-line" id="m2fVoiceCount" style="margin-top:4px">Voice: 0 of 20 submitted</div>
+        <div id="m2fLiveScore" aria-live="polite"></div>
+      </div>
+      </div>
+
+      <div class="card m2-success" id="m2fSuccess" aria-live="polite">
+        <span class="tag mint">Submitted</span>
+        <h3 style="font-family:'Archivo Black',sans-serif;font-size:22px;margin:10px 0 6px">Thank you — your exam is ready</h3>
+        <p style="font-weight:700;line-height:1.6;margin:0" id="m2fSuccessText">Your JSON file has been downloaded.</p>
+        <div class="score-box" id="m2fScoreBox"><div class="big-score" id="m2fAutoScoreLine">Auto-marked: — / 60</div><p style="margin:6px 0 0" id="m2fVoiceScoreLine">Voice: — / 40</p><div id="m2fAutoReview"></div></div>
+        <div class="row"><button class="btn mint" id="m2fSendAgain" type="button">Open WhatsApp again</button><button class="btn blue" id="m2fDownloadVoice2" type="button">Download voice recordings</button><span class="feedback" id="m2fVoiceFeedback" style="margin:0"></span></div>
+      </div>
+    </form>
+
+    <div class="trainer-gate-wrap" id="trainerGateFinalWrap"><button class="btn small" id="trainerModeBtnFinal" type="button">Trainer Mode</button></div>
+    <div class="tm-box" id="m2fTeacherMarking" hidden>
+      <span class="tag" style="background:var(--ink);color:#fff">For Teacher Only · Month 2 Final Marking</span>
+      <h3>Teacher Marking — Month 2 Final Exam</h3>
+      <label style="margin-top:14px">Select exam
+        <select id="m2fTmExamSelect">
+          <option value="m2f" selected>Month 2 Final Exam (50 Questions · 100 Marks)</option>
+          <option value="m2">Month 2 Two-Week Test (30 Questions · 50 Marks)</option>
+          <option value="first">First Month Exam (50 Questions · 100 Marks)</option>
+        </select>
+      </label>
+      <div class="tm-record" id="m2fTmRecord" hidden aria-live="polite"></div>
+      <div class="form-grid" style="margin-top:16px">
+        <label>Student name<input id="m2fTmName" placeholder="e.g. Ahmad Rahimi" autocomplete="off"></label>
+        <label>Student WhatsApp number<input id="m2fTmPhone" placeholder="e.g. 07xx xxx xxx" autocomplete="off" inputmode="tel"></label>
+        <label><span id="m2fTmAutoLabel">Auto-marked mark ( / 60)</span><input id="m2fTmAuto" type="number" min="0" max="60" step="0.5" placeholder="0 – 60" inputmode="decimal"></label>
+        <label><span id="m2fTmVoiceLabel">Voice mark ( / 40)</span><input id="m2fTmVoice" type="number" min="0" max="40" step="0.5" placeholder="0 – 40" inputmode="decimal"></label>
+      </div>
+      <label style="margin-top:14px">Student JSON
+        <input id="m2fTmJsonFile" type="file" accept=".json,application/json">
+      </label>
+      <div class="tm-review" id="m2fTmReview" hidden></div>
+      <div class="tm-total" aria-live="polite">Total mark<span class="big" id="m2fTmTotal">— / 100</span><span id="m2fTmBreakdown">Auto-marked — / 60 &nbsp;+&nbsp; Voice — / 40</span></div>
+      <div class="tm-warn" id="m2fTmWarn" role="alert"></div>
+      <div class="tm-preview" id="m2fTmPreview" aria-live="polite"></div>
+      <div class="row">
+        <button class="btn mint" id="m2fTmSend" type="button">Send total mark to student on WhatsApp</button>
+        <button class="btn" id="m2fTmExit" type="button">Exit Trainer Mode</button>
+        <span class="feedback" id="m2fTmFeedback" style="margin:0"></span>
+      </div>
     </div>
   </div>
 </section>
@@ -4224,18 +4417,18 @@ examEl("examRetake").addEventListener("click",function(){
   // Blank layout helpers (global for exam starters)
   window.enterBlankLayout=function(mode){
     document.body.classList.add("blank-mode");
-    document.body.classList.remove("blank-first","blank-m2");
-    document.body.classList.add(mode==="m2"?"blank-m2":"blank-first");
+    document.body.classList.remove("blank-first","blank-m2","blank-m2f");
+    document.body.classList.add(mode==="m2"?"blank-m2":mode==="m2f"?"blank-m2f":"blank-first");
     var bar=el("blankBar"); if(bar){bar.hidden=false;bar.classList.add("show");}
-    var title=el("blankBarTitle"); if(title)title.textContent=(mode==="m2"?"Month 2 Two-Week Test":"First Month Exam");
-    if(window.__rpaShowExamGroup)window.__rpaShowExamGroup(mode==="m2"?"m2":"first");
+    var title=el("blankBarTitle"); if(title)title.textContent=(mode==="m2"?"Month 2 Two-Week Test":mode==="m2f"?"Month 2 Final Exam":"First Month Exam");
+    if(window.__rpaShowExamGroup)window.__rpaShowExamGroup(mode==="m2"?"m2":mode==="m2f"?"m2f":"first");
     window.scrollTo({top:0,behavior:"smooth"});
   };
   window.exitBlankLayout=function(){
-    var wasM2=document.body.classList.contains("blank-m2");
-    document.body.classList.remove("blank-mode","blank-first","blank-m2");
+    var wasMode=document.body.classList.contains("blank-m2f")?"m2f":document.body.classList.contains("blank-m2")?"m2":"first";
+    document.body.classList.remove("blank-mode","blank-first","blank-m2","blank-m2f");
     var bar=el("blankBar"); if(bar){bar.hidden=true;bar.classList.remove("show");}
-    if(window.__rpaShowExamGroup)window.__rpaShowExamGroup(wasM2?"m2":"first");
+    if(window.__rpaShowExamGroup)window.__rpaShowExamGroup(wasMode);
     if(window.openView)window.openView("exams","exam");
     else{var exam=el("exam"); if(exam)exam.scrollIntoView({behavior:"smooth",block:"start"});}
   };
@@ -4245,6 +4438,7 @@ examEl("examRetake").addEventListener("click",function(){
   // Trainer Mode PIN gate (shared by Month 2 test and First Month exam)
   var gateBtn=el("trainerModeBtn"), overlay=el("pinOverlay"), pinInput=el("trainerPinInput"), pinError=el("pinError"), tmBox=el("m2TeacherMarking"), gateWrap=el("trainerGateWrap");
   var gateBtnFirst=el("trainerModeBtnFirst"), tmBoxFirst=el("firstTeacherMarking"), gateWrapFirst=el("trainerGateFirstWrap");
+  var gateBtnFinal=el("trainerModeBtnFinal"), tmBoxFinal=el("m2fTeacherMarking"), gateWrapFinal=el("trainerGateFinalWrap");
   var pinTarget="m2";
   function openPin(){
     if(!overlay)return;
@@ -4259,8 +4453,8 @@ examEl("examRetake").addEventListener("click",function(){
     var val=pinInput?pinInput.value.trim():"";
     if(val===TRAINER_PIN){
       closePin();
-      var box=pinTarget==="first"?tmBoxFirst:tmBox;
-      var gw=pinTarget==="first"?gateWrapFirst:gateWrap;
+      var box=pinTarget==="first"?tmBoxFirst:pinTarget==="m2f"?tmBoxFinal:tmBox;
+      var gw=pinTarget==="first"?gateWrapFirst:pinTarget==="m2f"?gateWrapFinal:gateWrap;
       if(box)box.hidden=false;
       if(gw)gw.hidden=true;
       if(box)box.scrollIntoView({behavior:"smooth",block:"start"});
@@ -4271,6 +4465,13 @@ examEl("examRetake").addEventListener("click",function(){
   }
   if(gateBtn)gateBtn.addEventListener("click",function(){openPinFor("m2");});
   if(gateBtnFirst)gateBtnFirst.addEventListener("click",function(){openPinFor("first");});
+  if(gateBtnFinal)gateBtnFinal.addEventListener("click",function(){openPinFor("m2f");});
+  var tmExitFinal=el("m2fTmExit");
+  if(tmExitFinal)tmExitFinal.addEventListener("click",function(){
+    if(tmBoxFinal)tmBoxFinal.hidden=true;
+    if(gateWrapFinal){gateWrapFinal.hidden=false;gateWrapFinal.scrollIntoView({behavior:"smooth",block:"center"});}
+    if(pinInput)pinInput.value="";
+  });
   var unlockBtn=el("pinUnlock"); if(unlockBtn)unlockBtn.addEventListener("click",unlock);
   var cancelBtn=el("pinCancel"); if(cancelBtn)cancelBtn.addEventListener("click",closePin);
   if(pinInput)pinInput.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();unlock();}});
@@ -4528,12 +4729,14 @@ examEl("examRetake").addEventListener("click",function(){
   var examSection=document.getElementById("exam");
   var firstWrap=document.getElementById("firstExamWrap");
   var m2Wrap=document.getElementById("month2Test");
+  var m2fWrap=document.getElementById("month2Final");
   function showExamGroup(which){
     if(!examSection)return;
     if(which==="none"){examSection.hidden=true;return;}
     examSection.hidden=false;
-    if(firstWrap)firstWrap.hidden=(which==="m2");
-    if(m2Wrap)m2Wrap.hidden=(which==="first");
+    if(firstWrap)firstWrap.hidden=!(which==="first"||which==="both");
+    if(m2Wrap)m2Wrap.hidden=!(which==="m2"||which==="both");
+    if(m2fWrap)m2fWrap.hidden=!(which==="m2f"||which==="both");
   }
   window.__rpaShowExamGroup=showExamGroup;
   showExamGroup("none");
@@ -4668,7 +4871,7 @@ examEl("examRetake").addEventListener("click",function(){
     });
   }
 
-  /* Footer Trainer Mode: open the hub and reveal both PIN gates */
+  /* Footer Trainer Mode: open the hub and reveal all PIN gates */
   var footTrainer=document.getElementById("footerTrainerBtn");
   if(footTrainer){
     footTrainer.addEventListener("click",function(){
@@ -4769,9 +4972,9 @@ examEl("examRetake").addEventListener("click",function(){
   var home=document.getElementById("view-home");
   if(!textEl||!badgeEl||!launchBtn||!home)return;
   var prompts=[
-    {text:"Explain quote: 'A smooth sea never made a skilled sailor.'",badge:"\uD83C\uDFA4 Voice Speaking Test \u00B7 2 Marks",exam:"m2"},
-    {text:"Translate to Pashto: 'Hospitality' & 'Forecast'",badge:"\u26A1 Auto-Graded Vocabulary \u00B7 Instant Score",exam:"m2"},
-    {text:"Start Month 2 Final Exam (50 Questions \u00B7 100 Marks)",badge:"\u23F1\uFE0F 60-Min Timer + Trainer Marking",exam:"first"},
+    {text:"Explain quote: 'A smooth sea never made a skilled sailor.'",badge:"\uD83C\uDFA4 Voice Speaking Test \u00B7 2 Marks",exam:"m2f"},
+    {text:"Translate to Pashto: 'Hospitality' & 'Forecast'",badge:"\u26A1 Auto-Graded Vocabulary \u00B7 Instant Score",exam:"m2f"},
+    {text:"Start Month 2 Final Exam (50 Questions \u00B7 100 Marks)",badge:"\uD83C\uDFA4 Voice + Auto-Graded \u00B7 Trainer Marking",exam:"m2f"},
     {text:"Practice 100 Spoken Structures & 12 English Tenses",badge:"\uD83D\uDCDA Free Self-Study Library",open:"library"},
     {text:"Book Live Google Meet Speaking Class with Teacher Mubashir",badge:"\uD83D\uDCC5 1-Click WhatsApp Seat Booking",open:"online",target:"bookingForm"}
   ];
@@ -4833,6 +5036,544 @@ examEl("examRetake").addEventListener("click",function(){
     textEl.textContent="";
     timer=setTimeout(typeStep,500);
   }
+})();
+</script>
+<script>
+/* Month 2 Final Speaking & Vocabulary Exam (Weeks 3 & 4 · 50 Questions · 100 Marks)
+   Voice (Q1-10 + Q41-50) = 40 marks, teacher-marked.
+   Auto-marked (Q11-40) = 60 marks. Same flow as the Month 2 Two-Week Test. */
+(function(){
+  var QUESTIONS=[{"n": 1, "part": "Part 1 - Explain the quote", "prompt": "\"A nation's culture resides in the hearts and in the soul of its people.\" — Mahatma Gandhi", "type": "voice"}, {"n": 2, "part": "Part 1 - Explain the quote", "prompt": "\"There is no such thing as bad weather, only different kinds of good weather.\" — John Ruskin", "type": "voice"}, {"n": 3, "part": "Part 1 - Explain the quote", "prompt": "\"He who has health has hope, and he who has hope has everything.\" — Arabian Proverb", "type": "voice"}, {"n": 4, "part": "Part 1 - Explain the quote", "prompt": "\"May your choices reflect your hopes, not your fears.\" — Nelson Mandela", "type": "voice"}, {"n": 5, "part": "Part 1 - Explain the quote", "prompt": "\"Success is the sum of small efforts, repeated day in and day out.\" — Robert Collier", "type": "voice"}, {"n": 6, "part": "Part 1 - Explain the quote", "prompt": "\"Alone we can do so little; together we can do so much.\" — Helen Keller", "type": "voice"}, {"n": 7, "part": "Part 1 - Explain the quote", "prompt": "\"A room without books is like a body without a soul.\" — Marcus Tullius Cicero", "type": "voice"}, {"n": 8, "part": "Part 1 - Explain the quote", "prompt": "\"A smooth sea never made a skilled sailor.\" — Franklin D. Roosevelt", "type": "voice"}, {"n": 9, "part": "Part 1 - Explain the quote", "prompt": "\"Life is a matter of choices, and every choice you make makes you.\" — John C. Maxwell", "type": "voice"}, {"n": 10, "part": "Part 1 - Explain the quote", "prompt": "\"A goal without a plan is just a wish.\" — Review Quote", "type": "voice"}, {"n": 11, "part": "Part 2 - Correct meaning of the quote", "prompt": "\"A nation's culture resides in the hearts and in the soul of its people.\"", "type": "mcq", "options": ["Culture is only found in old museums and traditional clothes.", "Culture is the kindness, values, and traditions people carry inside them every day.", "People forget their culture when they move to big cities.", "Culture means traveling to different countries every year."], "correct": "B"}, {"n": 12, "part": "Part 2 - Correct meaning of the quote", "prompt": "\"There is no such thing as bad weather, only different kinds of good weather.\"", "type": "mcq", "options": ["Rain and snow always ruin outdoor trips.", "Summer is the only pleasant season of the year.", "Every season and type of weather has its own beauty if we prepare for it.", "People should stay indoors whenever clouds appear."], "correct": "C"}, {"n": 13, "part": "Part 2 - Correct meaning of the quote", "prompt": "\"He who has health has hope, and he who has hope has everything.\"", "type": "mcq", "options": ["Money is more important than physical health.", "When our body and mind are healthy, we have the energy to achieve any goal.", "Doctors can cure every problem without healthy habits.", "Sleep is unnecessary when you are working hard."], "correct": "B"}, {"n": 14, "part": "Part 2 - Correct meaning of the quote", "prompt": "\"May your choices reflect your hopes, not your fears.\"", "type": "mcq", "options": ["Always choose the easiest option so you never make mistakes.", "Never ask family or teachers for advice before deciding.", "Choose what helps you grow instead of letting fear hold you back.", "Fear is the best guide when making life decisions."], "correct": "C"}, {"n": 15, "part": "Part 2 - Correct meaning of the quote", "prompt": "\"Success is the sum of small efforts, repeated day in and day out.\"", "type": "mcq", "options": ["Big achievements happen overnight with luck.", "Big achievements come from small, steady practice every single day.", "Studying once a week is enough to become fluent.", "Only naturally talented people can succeed."], "correct": "B"}, {"n": 16, "part": "Part 2 - Correct meaning of the quote", "prompt": "\"Alone we can do so little; together we can do so much.\"", "type": "mcq", "options": ["Working alone is always faster than working in a group.", "Teamwork always causes arguments and delays.", "When people cooperate and help each other, they accomplish much bigger tasks.", "Leaders should do every task by themselves."], "correct": "C"}, {"n": 17, "part": "Part 2 - Correct meaning of the quote", "prompt": "\"A room without books is like a body without a soul.\"", "type": "mcq", "options": ["Books, stories, and knowledge give life and depth to our minds and homes.", "Watching movies is better than reading any book.", "Libraries are only useful for school exams.", "Every house needs expensive furniture to look nice."], "correct": "A"}, {"n": 18, "part": "Part 2 - Correct meaning of the quote", "prompt": "\"A smooth sea never made a skilled sailor.\"", "type": "mcq", "options": ["Sailors should avoid traveling when the wind blows.", "Facing small problems and challenges makes us stronger and smarter.", "Life should never have any unexpected changes.", "Easy tasks teach us the most valuable lessons."], "correct": "B"}, {"n": 19, "part": "Part 2 - Correct meaning of the quote", "prompt": "\"Life is a matter of choices, and every choice you make makes you.\"", "type": "mcq", "options": ["Other people decide our future for us.", "Small daily habits do not affect our future.", "The small and big decisions we make every day shape our character and future.", "Once you make a mistake, you cannot change your path."], "correct": "C"}, {"n": 20, "part": "Part 2 - Correct meaning of the quote", "prompt": "\"Every expert was once a beginner.\"", "type": "mcq", "options": ["Nobody is born knowing everything; everyone starts slowly and improves with practice.", "Beginners should never speak until their grammar is perfect.", "Experts never make mistakes when speaking English.", "Learning a new skill takes only a few days."], "correct": "A"}, {"n": 21, "part": "Part 3 - English to Pashto meaning", "prompt": "Hospitality", "type": "text", "accepted": ["میلمه پالنه", "مېلمه پالنه"]}, {"n": 22, "part": "Part 3 - English to Pashto meaning", "prompt": "Forecast", "type": "text", "accepted": ["د هوا وړاندوینه", "وړاندوینه"]}, {"n": 23, "part": "Part 3 - English to Pashto meaning", "prompt": "Symptom", "type": "text", "accepted": ["علامه", "نښه", "د ناروغۍ نښه"]}, {"n": 24, "part": "Part 3 - English to Pashto meaning", "prompt": "Opportunity", "type": "text", "accepted": ["فرصت", "چانس", "موقع"]}, {"n": 25, "part": "Part 3 - English to Pashto meaning", "prompt": "Effort", "type": "text", "accepted": ["هڅه", "کوښښ"]}, {"n": 26, "part": "Part 3 - English to Pashto meaning", "prompt": "Cooperate", "type": "text", "accepted": ["همکاري کول", "مرسته کول"]}, {"n": 27, "part": "Part 3 - English to Pashto meaning", "prompt": "Reliable", "type": "text", "accepted": ["باوري", "د باور وړ"]}, {"n": 28, "part": "Part 3 - English to Pashto meaning", "prompt": "Alternative", "type": "text", "accepted": ["بدیل", "بله لاره", "انتخاب"]}, {"n": 29, "part": "Part 3 - English to Pashto meaning", "prompt": "Priority", "type": "text", "accepted": ["لومړیتوب"]}, {"n": 30, "part": "Part 3 - English to Pashto meaning", "prompt": "Consistent", "type": "text", "accepted": ["دوامداره", "پرله پسې", "ثابت"]}, {"n": 31, "part": "Part 4 - Pashto meaning to English word", "prompt": "د راتلونکې هوا په اړه وړاندوینه (Predicting future weather)", "type": "mcq", "options": ["Breeze", "Forecast", "Shelter", "Scenery"], "correct": "B"}, {"n": 32, "part": "Part 4 - Pashto meaning to English word", "prompt": "له ناروغۍ وروسته بېرته روغېدل (To become healthy again after illness)", "type": "mcq", "options": ["Prevent", "Symptom", "Recover", "Prescription"], "correct": "C"}, {"n": 33, "part": "Part 4 - Pashto meaning to English word", "prompt": "پر تېره پرېکړه پښېماني کول (To feel sad or sorry about a past choice)", "type": "mcq", "options": ["Advantage", "Option", "Regret", "Decision"], "correct": "C"}, {"n": 34, "part": "Part 4 - Pashto meaning to English word", "prompt": "پر خپل ځان باور لرل (Feeling sure about your own ability)", "type": "mcq", "options": ["Confident", "Proud", "Patient", "Generous"], "correct": "A"}, {"n": 35, "part": "Part 4 - Pashto meaning to English word", "prompt": "یو بل ته لږ امتیاز ورکول تر څو هوکړې ته ورسېږو (An agreement where each side gives up a little)", "type": "mcq", "options": ["Listener", "Misunderstand", "Encourage", "Compromise"], "correct": "D"}, {"n": 36, "part": "Part 4 - Pashto meaning to English word", "prompt": "په ذهن کې د نوو انځورونو او فکرونو جوړولو وړتیا (Ability to create new pictures or ideas in your mind)", "type": "mcq", "options": ["Documentary", "Imagination", "Entertaining", "Inspire"], "correct": "B"}, {"n": 37, "part": "Part 4 - Pashto meaning to English word", "prompt": "په ادب او درناوي سره (In a respectful, calm, and well-mannered way)", "type": "mcq", "options": ["Delayed", "Reservation", "Apologize", "Politely"], "correct": "D"}, {"n": 38, "part": "Part 4 - Pashto meaning to English word", "prompt": "مسوولیت یا دنده (A duty or job you are expected to take care of)", "type": "mcq", "options": ["Responsibility", "Generous", "Priority", "Opportunity"], "correct": "A"}, {"n": 39, "part": "Part 4 - Pashto meaning to English word", "prompt": "په یوه ژبه کې روان او اسانه خبرې کول (Able to speak a language easily and smoothly)", "type": "mcq", "options": ["Progress", "Achievement", "Fluent", "Consistent"], "correct": "C"}, {"n": 40, "part": "Part 4 - Pashto meaning to English word", "prompt": "د یوې ټولنې دود او رواج (A traditional way of doing things in a society)", "type": "mcq", "options": ["Generation", "Respect", "Celebrate", "Custom"], "correct": "D"}, {"n": 41, "part": "Part 5 - Speaking (full detail)", "prompt": "How do people in your country show hospitality when a guest visits their home?", "type": "voice"}, {"n": 42, "part": "Part 5 - Speaking (full detail)", "prompt": "How have family traditions changed compared to your grandparents' generation?", "type": "voice"}, {"n": 43, "part": "Part 5 - Speaking (full detail)", "prompt": "Tell a detailed story about a time when sudden or bad weather changed your outdoor plans.", "type": "voice"}, {"n": 44, "part": "Part 5 - Speaking (full detail)", "prompt": "What are the three most important daily rules for preventing illness and staying strong?", "type": "voice"}, {"n": 45, "part": "Part 5 - Speaking (full detail)", "prompt": "If you were offered a high-paying job abroad or a medium-paying job near your family, which would you choose and why?", "type": "voice"}, {"n": 46, "part": "Part 5 - Speaking (full detail)", "prompt": "What has been your biggest challenge in learning English, and what daily effort helps you improve?", "type": "voice"}, {"n": 47, "part": "Part 5 - Speaking (full detail)", "prompt": "Is it more important to speak clearly or listen carefully to be a good communicator? Explain with an example.", "type": "voice"}, {"n": 48, "part": "Part 5 - Speaking (full detail)", "prompt": "Which is better: reading a story in a book or watching it as a movie? Explain why.", "type": "voice"}, {"n": 49, "part": "Part 5 - Speaking (full detail)", "prompt": "Why does speaking politely work better than getting angry when a hotel or travel mistake happens?", "type": "voice"}, {"n": 50, "part": "Part 5 - Speaking (full detail)", "prompt": "What would you tell your 14-year-old self if you could talk for five minutes today?", "type": "voice"}];
+  function el(id){return document.getElementById(id);}
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  var VOICE_QS=QUESTIONS.filter(function(q){return q.type==="voice";}).map(function(q){return q.n;});
+  function normAns(s){return String(s||"").replace(/ـ/g,"").replace(/[‌‍]/g," ").replace(/\s+/g," ").trim().toLowerCase();}
+  function mcqChoice(n){var r=document.querySelector('input[name="m2fq'+n+'"]:checked');return r?r.value:"";}
+  function textAns(n){var f=el("m2fq"+n);return f?f.value.trim():"";}
+  function scoreAuto(){
+    var details=[],score=0;
+    QUESTIONS.forEach(function(q){
+      if(q.type==="voice")return;
+      var ok=false,student="",correctAnswer="";
+      if(q.type==="mcq"){
+        student=mcqChoice(q.n);
+        var ci=q.correct.charCodeAt(0)-65;
+        correctAnswer=q.correct+") "+q.options[ci];
+        ok=(student===q.correct);
+        if(student)student=student+") "+q.options[student.charCodeAt(0)-65];
+      }else{
+        student=textAns(q.n);
+        correctAnswer=(q.accepted||[]).join(" / ");
+        var na=normAns(student);
+        (q.accepted||[]).forEach(function(v){var nv=normAns(v);if(na&&nv&&(na===nv||na.indexOf(nv)>-1))ok=true;});
+      }
+      if(ok)score+=2;
+      details.push({number:q.n,part:q.part,question:q.prompt,word:q.prompt,studentAnswer:student,correct:ok,marks:ok?2:0,correctAnswer:correctAnswer,acceptedAnswers:q.accepted||[correctAnswer]});
+    });
+    return {autoScore:score,autoDetails:details};
+  }
+  var voiceData={};
+  var activeRec=null,activeQ=null,activeStream=null,activeChunks=null,recTimer=null,recStart=0;
+  function voiceExt(mime){if(mime&&mime.indexOf("mp4")>-1)return "mp4";if(mime&&mime.indexOf("ogg")>-1)return "ogg";if(mime&&mime.indexOf("wav")>-1)return "wav";return "webm";}
+  function safeName(s){return String(s||"student").replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-")||"student";}
+  function voiceFileName(n){
+    var nm=el("m2fName")?el("m2fName").value.trim():"";
+    return "Month2Final-Q"+n+"-"+safeName(nm)+"."+voiceExt(voiceData[n]?voiceData[n].mime:"");
+  }
+  function voiceCount(){var c=0;VOICE_QS.forEach(function(n){if(voiceData[n]&&voiceData[n].blob&&voiceData[n].submitted)c++;});return c;}
+  function recordedCount(){var c=0;VOICE_QS.forEach(function(n){if(voiceData[n]&&voiceData[n].blob)c++;});return c;}
+  function isSubmitted(n){return !!(voiceData[n]&&voiceData[n].submitted);}
+  function setVoiceStatus(n,msg,done){
+    var s=el("fVoiceStatus"+n);if(s){s.textContent=msg;s.className="voice-status"+(done?" done":"");}
+  }
+  function refreshVoiceCount(){
+    var node=el("m2fVoiceCount");
+    if(node)node.textContent="Voice: "+voiceCount()+" of 20 submitted";
+  }
+  function stopTracks(){if(activeStream){activeStream.getTracks().forEach(function(tr){try{tr.stop();}catch(e){}});activeStream=null;}}
+  function finishRecordingUI(n){
+    var box=el("fVoiceBox"+n);if(box)box.classList.remove("recording");
+    var rec=el("fVoiceRec"+n),stop=el("fVoiceStop"+n);
+    if(stop)stop.hidden=true;
+    if(rec)rec.hidden=false;
+    if(recTimer){clearInterval(recTimer);recTimer=null;}
+  }
+  function startRecording(n){
+    if(isSubmitted(n))return;
+    if(activeRec){try{activeRec.stop();}catch(e){}}
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||typeof MediaRecorder==="undefined"){
+      setVoiceStatus(n,"Microphone is not allowed.");
+      return;
+    }
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+      activeStream=stream;activeChunks=[];activeQ=n;
+      var mime="";
+      try{
+        if(MediaRecorder.isTypeSupported("audio/webm"))mime="audio/webm";
+        else if(MediaRecorder.isTypeSupported("audio/mp4"))mime="audio/mp4";
+        else if(MediaRecorder.isTypeSupported("audio/ogg"))mime="audio/ogg";
+      }catch(e){}
+      try{activeRec=mime?new MediaRecorder(stream,{mimeType:mime}):new MediaRecorder(stream);}
+      catch(e){activeRec=new MediaRecorder(stream);}
+      activeRec.ondataavailable=function(ev){if(ev.data&&ev.data.size)activeChunks.push(ev.data);};
+      activeRec.onstop=function(){
+        var type=activeRec&&activeRec.mimeType?activeRec.mimeType:(mime||"audio/webm");
+        var blob=new Blob(activeChunks,{type:type});
+        stopTracks();
+        var qn=activeQ;activeRec=null;activeQ=null;
+        finishRecordingUI(qn);
+        if(blob.size>0){
+          if(voiceData[qn]&&voiceData[qn].url){try{URL.revokeObjectURL(voiceData[qn].url);}catch(e){}}
+          var url=URL.createObjectURL(blob);
+          voiceData[qn]={blob:blob,url:url,mime:type};
+          var au=el("fVoiceAudio"+qn);if(au){au.src=url;au.hidden=false;}
+          var rt=el("fVoiceRetry"+qn);if(rt){rt.hidden=false;rt.disabled=false;}
+          var sb=el("fVoiceSubmitRec"+qn);if(sb){sb.hidden=false;sb.disabled=false;}
+          var recB=el("fVoiceRec"+qn);if(recB){recB.hidden=true;}
+          setVoiceStatus(qn,"Recorded",true);
+        }else{
+          setVoiceStatus(qn,"Nothing was recorded.");
+        }
+        refreshVoiceCount();updateCount();
+      };
+      activeRec.start(250);
+      var box=el("fVoiceBox"+n);if(box)box.classList.add("recording");
+      var recB=el("fVoiceRec"+n),stopB=el("fVoiceStop"+n);
+      if(recB)recB.hidden=true;if(stopB)stopB.hidden=false;
+      recStart=Date.now();
+      setVoiceStatus(n,"Recording… 0:00");
+      recTimer=setInterval(function(){
+        var s=Math.floor((Date.now()-recStart)/1000);
+        setVoiceStatus(n,"Recording… "+Math.floor(s/60)+":"+("0"+(s%60)).slice(-2));
+      },500);
+    }).catch(function(){
+      setVoiceStatus(n,"Microphone is not allowed.");
+    });
+  }
+  function deleteRecording(n){
+    if(isSubmitted(n))return;
+    if(activeQ===n&&activeRec){try{activeRec.onstop=null;activeRec.stop();}catch(e){}stopTracks();activeRec=null;activeQ=null;finishRecordingUI(n);}
+    if(voiceData[n]&&voiceData[n].url){try{URL.revokeObjectURL(voiceData[n].url);}catch(e){}}
+    delete voiceData[n];
+    var au=el("fVoiceAudio"+n);if(au){au.removeAttribute("src");au.hidden=true;try{au.load();}catch(e){}}
+    var rt=el("fVoiceRetry"+n);if(rt)rt.hidden=true;
+    var sb=el("fVoiceSubmitRec"+n);if(sb)sb.hidden=true;
+    var recB=el("fVoiceRec"+n);if(recB){recB.hidden=false;recB.disabled=false;recB.textContent="● Record voice";}
+    setVoiceStatus(n,"Not recorded yet");
+    refreshVoiceCount();updateCount();
+  }
+  function submitRecording(n){
+    if(!voiceData[n]||!voiceData[n].blob||isSubmitted(n))return;
+    voiceData[n].submitted=true;
+    var box=el("fVoiceBox"+n);if(box)box.classList.add("submitted");
+    var recB=el("fVoiceRec"+n);if(recB){recB.hidden=true;recB.disabled=true;}
+    var stopB=el("fVoiceStop"+n);if(stopB){stopB.hidden=true;stopB.disabled=true;}
+    var rt=el("fVoiceRetry"+n);if(rt){rt.hidden=true;rt.disabled=true;}
+    var sb=el("fVoiceSubmitRec"+n);if(sb){sb.hidden=true;sb.disabled=true;}
+    setVoiceStatus(n,"Submitted ✓",true);
+    refreshVoiceCount();updateCount();
+  }
+  VOICE_QS.forEach(function(n){
+    var recB=el("fVoiceRec"+n),stopB=el("fVoiceStop"+n),rtB=el("fVoiceRetry"+n),sbB=el("fVoiceSubmitRec"+n);
+    if(recB)recB.addEventListener("click",function(){startRecording(n);});
+    if(stopB)stopB.addEventListener("click",function(){if(activeRec&&activeQ===n){try{activeRec.stop();}catch(e){}}});
+    if(rtB)rtB.addEventListener("click",function(){deleteRecording(n);});
+    if(sbB)sbB.addEventListener("click",function(){submitRecording(n);});
+  });
+  function downloadVoiceRecordings(){
+    var nums=VOICE_QS.filter(function(n){return voiceData[n]&&voiceData[n].blob&&voiceData[n].submitted;});
+    var fb=el("m2fVoiceFeedback")||el("m2fFeedback");
+    if(!nums.length){if(fb)fb.textContent="No submitted recordings yet.";var fb2=el("m2fFeedback");if(fb2&&fb2!==fb)fb2.textContent="No submitted recordings yet.";return 0;}
+    nums.forEach(function(n,i){
+      setTimeout(function(){
+        var a=document.createElement("a");
+        a.href=voiceData[n].url;a.download=voiceFileName(n);
+        document.body.appendChild(a);a.click();
+        setTimeout(function(){a.remove();},400);
+      },i*450);
+    });
+    var msg="Downloading "+nums.length+" submitted voice file"+(nums.length===1?"":"s")+".";
+    if(fb)fb.textContent=msg;var fbb=el("m2fFeedback");if(fbb&&fbb!==fb)fbb.textContent=msg;
+    return nums.length;
+  }
+
+  var dateInput=el("m2fDate");
+  if(dateInput&&!dateInput.value){try{dateInput.value=new Date().toISOString().slice(0,10);}catch(e){}}
+  var started=false;
+  var micGranted=false;
+  function micMsgShow(msg){
+    var m=el("m2fMicMsg");if(m){m.textContent=msg;m.className="mic-msg show";}
+    var s=el("m2fMicStatus");if(s){s.textContent="Not allowed";s.className="mic-status err";}
+  }
+  function checkStartReady(){
+    var name=el("m2fName")?el("m2fName").value.trim():"";
+    var phoneRaw=el("m2fPhone")?el("m2fPhone").value.trim():"";
+    var digits=phoneRaw.replace(/\D/g,"");
+    var ok=micGranted&&name.length>=2&&digits.length>=7&&digits.length<=15;
+    var btn=el("m2fStart");if(btn)btn.disabled=!ok;
+    return ok;
+  }
+  function requestMic(){
+    var btn=el("m2fMicBtn");
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){
+      micGranted=false;micMsgShow("Microphone is not allowed.");checkStartReady();return;
+    }
+    if(btn){btn.disabled=true;btn.textContent="Checking…";}
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+      stream.getTracks().forEach(function(tr){try{tr.stop();}catch(e){}});
+      micGranted=true;
+      var s=el("m2fMicStatus");if(s){s.textContent="Allowed ✓";s.className="mic-status ok";}
+      var m=el("m2fMicMsg");if(m){m.textContent="";m.className="mic-msg";}
+      if(btn){btn.disabled=true;btn.textContent="Microphone allowed ✓";}
+      checkStartReady();
+    }).catch(function(){
+      micGranted=false;
+      if(btn){btn.disabled=false;btn.textContent="Allow microphone";}
+      micMsgShow("Microphone is not allowed.");
+      checkStartReady();
+    });
+  }
+  var micBtn=el("m2fMicBtn");if(micBtn)micBtn.addEventListener("click",requestMic);
+  ["m2fName","m2fPhone"].forEach(function(id){var f=el(id);if(f)f.addEventListener("input",checkStartReady);});
+  checkStartReady();
+  function startExam(){
+    if(!micGranted){micMsgShow("Microphone is not allowed.");var mb=el("m2fMicBtn");if(mb)mb.focus();return;}
+    var name=el("m2fName")?el("m2fName").value.trim():"";
+    var phoneRaw=el("m2fPhone")?el("m2fPhone").value.trim():"";
+    var digits=phoneRaw.replace(/\D/g,"");
+    var fb=el("m2fStartFeedback");
+    function fail(msg,field){if(fb)fb.textContent=msg;var f=el(field);if(f)f.focus();}
+    if(!name||name.length<2){fail("Please write your full name first.","m2fName");return;}
+    if(!phoneRaw){fail("Please write your WhatsApp number first.","m2fPhone");return;}
+    if(digits.length<7||digits.length>15){fail("Please write a correct WhatsApp number.","m2fPhone");return;}
+    if(fb)fb.textContent="";
+    started=true;
+    var body=el("m2fTestBody");if(body)body.hidden=false;
+    var startBtn=el("m2fStart");if(startBtn)startBtn.hidden=true;
+    var micBox=el("m2fMicBox");if(micBox)micBox.hidden=true;
+    var startedNote=el("m2fStartedNote");
+    if(startedNote){startedNote.hidden=false;startedNote.textContent="Exam started for "+name+".";}
+    if(el("m2fName"))el("m2fName").readOnly=true;
+    if(el("m2fPhone"))el("m2fPhone").readOnly=true;
+    if(window.enterBlankLayout)window.enterBlankLayout("m2f");
+    var firstPart=document.querySelector("#m2fTestBody .m2-part");
+    if(firstPart)firstPart.scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  var startBtn=el("m2fStart");
+  if(startBtn)startBtn.addEventListener("click",startExam);
+  function collect(){
+    var auto=scoreAuto();
+    var autoByNum={};auto.autoDetails.forEach(function(d){autoByNum[d.number]=d;});
+    var answers=QUESTIONS.map(function(q){
+      var isVoice=q.type==="voice";
+      var hasVoice=!!(isVoice&&voiceData[q.n]&&voiceData[q.n].blob&&voiceData[q.n].submitted);
+      var txt=isVoice||q.type==="text"?textAns(q.n):mcqChoice(q.n);
+      var ans={number:q.n,part:q.part,question:q.prompt,answer:txt,answerType:isVoice?"voice":q.type,marksPossible:2};
+      if(isVoice){ans.hasVoiceRecording=hasVoice;ans.voiceSubmitted=hasVoice;ans.voiceRecordedNotSubmitted=!!(voiceData[q.n]&&voiceData[q.n].blob&&!voiceData[q.n].submitted);ans.voiceFileName=hasVoice?voiceFileName(q.n):null;ans.voiceMarks="pending - teacher marks after listening (2 marks)";}
+      else{var d=autoByNum[q.n];ans.correct=d?d.correct:false;ans.marks=d?d.marks:0;ans.correctAnswer=d?d.correctAnswer:"";ans.studentAnswer=d?d.studentAnswer:"";}
+      return ans;
+    });
+    var vc=voiceCount();
+    return {
+      academy:"Rahim Online Professional Academy (RPA Academy)",
+      examId:"month2-final",
+      testTitle:"Month 2 Final Speaking & Vocabulary Exam",
+      testSubtitle:"Weeks 3 & 4",
+      trainer:"Eng. Mubashir Ullah Rahim",
+      studentName:el("m2fName")?el("m2fName").value.trim():"",
+      studentWhatsApp:el("m2fPhone")?el("m2fPhone").value.trim():"",
+      studentClass:el("m2fClass")?el("m2fClass").value:"",
+      date:el("m2fDate")?el("m2fDate").value:"",
+      submittedAt:new Date().toISOString(),
+      totalQuestions:50,
+      answeredCount:answers.filter(function(a){return a.answerType==="voice"?!!a.hasVoiceRecording:a.answer.length>0;}).length,
+      voiceAnsweredCount:vc,
+      autoScore:auto.autoScore,
+      autoMax:60,
+      voiceMax:40,
+      voiceMarksPending:40,
+      totalPossible:100,
+      scoring:{autoMarked:auto.autoScore+"/60",voicePending:"0/40 marked by teacher yet - 40 marks pending",totalPossible:100,note:"Part 1 (Q1-10) and Part 5 (Q41-50): 2 marks each by voice, marked by teacher after listening (40 marks). Parts 2, 3 and 4 (Q11-40): 2 marks each, marked automatically (60 marks). Total: 100 marks."},
+      autoResults:auto.autoDetails,
+      wordResults:auto.autoDetails.filter(function(d){return d.number>=21&&d.number<=30;}),
+      voiceRecordings:{submittedCount:vc,recordedCount:vc,totalVoiceQuestions:20,note:"Only submitted recordings are counted.",files:answers.filter(function(a){return a.hasVoiceRecording;}).map(function(a){return {number:a.number,voiceFileName:a.voiceFileName};})},
+      answers:answers
+    };
+  }
+  function updateCount(){
+    var c=collect();
+    var node=el("m2fCount");
+    if(node)node.textContent=c.answeredCount+" of 50 answered · Voice "+c.voiceAnsweredCount+" of 20 submitted";
+    refreshVoiceCount();
+    var live=el("m2fLiveScore");
+    if(live)live.innerHTML="<b>Auto-marked: "+c.autoScore+" / 60</b> · Voice: "+c.voiceAnsweredCount+" of 20 submitted · Total: 100 marks (60 auto-marked + 40 voice)";
+  }
+  QUESTIONS.forEach(function(q){
+    if(q.type==="mcq"){
+      Array.prototype.forEach.call(document.querySelectorAll('input[name="m2fq'+q.n+'"]'),function(r){r.addEventListener("change",updateCount);});
+    }else{
+      var f=el("m2fq"+q.n);
+      if(f)f.addEventListener("input",updateCount);
+    }
+  });
+  updateCount();
+  function validate(data,allowPartial){
+    var warn=el("m2fWarn");
+    function show(msg){if(warn){warn.innerHTML=msg;warn.className="exam-warn show";} }
+    if(!data.studentName){show("Please write your full name first.");if(el("m2fName"))el("m2fName").focus();return false;}
+    if(!data.studentWhatsApp){show("Please write your WhatsApp number.");if(el("m2fPhone"))el("m2fPhone").focus();return false;}
+    if(!allowPartial&&data.voiceAnsweredCount<20){
+      var vmiss=20-data.voiceAnsweredCount;
+      if(!(warn&&warn.dataset.m2fvwarned)){
+        show(vmiss+" voice question"+(vmiss===1?"":"s")+" not submitted yet. Tap <b>Submit exam</b> again to submit anyway.");
+        if(warn)warn.dataset.m2fvwarned="1";
+        return false;
+      }
+    }
+    if(!allowPartial&&data.answeredCount<50&&!(warn&&warn.dataset.m2fwarned)){
+      var missing=50-data.answeredCount;
+      if(!(warn&&warn.dataset.m2fvwarned)){
+        show(missing+" question"+(missing===1?"":"s")+" not answered. Tap <b>Submit exam</b> again to submit anyway.");
+        if(warn)warn.dataset.m2fwarned="1";
+        return false;
+      }
+    }
+    if(warn){warn.className="exam-warn";warn.innerHTML="";delete warn.dataset.m2fwarned;delete warn.dataset.m2fvwarned;}
+    return true;
+  }
+  function downloadJSON(data){
+    var safe=(data.studentName||"student").replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-")||"student";
+    var filename="RPA-Month2-Final-Exam-"+safe+".json";
+    var blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement("a");
+    a.href=url;a.download=filename;document.body.appendChild(a);a.click();
+    setTimeout(function(){URL.revokeObjectURL(url);a.remove();},600);
+    return filename;
+  }
+  function whatsappText(data){
+    var lines=[];
+    lines.push("Assalamu alaikum, Teacher Mubashir. I finished my Month 2 Final Speaking & Vocabulary Exam (Weeks 3 & 4) at RPA Academy.");
+    lines.push("Name: "+data.studentName);
+    lines.push("WhatsApp: "+data.studentWhatsApp);
+    lines.push("Class: "+data.studentClass);
+    lines.push("Date: "+(data.date||data.submittedAt.slice(0,10)));
+    lines.push("Answered: "+data.answeredCount+" of 50");
+    lines.push("Marks - Total possible: 100");
+    lines.push("Auto-marked score (Parts 2, 3 & 4): "+data.autoScore+" / 60");
+    lines.push("Voice: "+data.voiceAnsweredCount+" of 20 submitted - 40 marks pending, please mark my voice, Teacher.");
+    lines.push("I will send my voice recording files to you here on WhatsApp now (they cannot be attached to the JSON automatically).");
+    lines.push("");
+    lines.push("My answers:");
+    data.answers.forEach(function(a){
+      if(a.answerType==="voice"){
+        lines.push(a.number+". Voice: "+(a.hasVoiceRecording?("submitted - file "+a.voiceFileName):"not submitted")+(a.answer?" | Written too: "+a.answer:""));
+      }else{
+        lines.push(a.number+". "+(a.studentAnswer||"(no answer)")+(a.correct?" ✓ (2 marks)":" ✗ (0) - correct: "+a.correctAnswer));
+      }
+    });
+    lines.push("");
+    lines.push("I also downloaded my answers as a JSON file. Please check my exam. Thank you.");
+    return lines.join("\n");
+  }
+  function openWhatsApp(data){
+    window.open("https://wa.me/93783589828?text="+encodeURIComponent(whatsappText(data)),"_blank");
+  }
+  function showSuccess(data,filename){
+    var box=el("m2fSuccess");
+    if(box)box.className="card m2-success show";
+    var tx=el("m2fSuccessText");
+    if(tx)tx.textContent="Thank you, "+data.studentName+". Your answers ("+data.answeredCount+" of 50) were downloaded as "+filename+".";
+    var al=el("m2fAutoScoreLine");
+    if(al)al.textContent="Auto-marked: "+data.autoScore+" / 60 (Parts 2, 3 & 4)";
+    var vl=el("m2fVoiceScoreLine");
+    if(vl)vl.textContent="Voice: "+data.voiceAnsweredCount+" of 20 submitted · Voice mark: — / 40 · Total: — / 100";
+    var wr=el("m2fAutoReview");
+    if(wr){
+      wr.innerHTML=(data.autoResults||[]).map(function(w){
+        return '<div class="word-result">'+w.number+". "+esc(w.question)+" — "+(w.correct?"✓ Correct · 2 marks":"✗ Not correct · 0 marks · Correct answer: "+esc(w.correctAnswer))+'<br><span style="font-weight:600">Your answer: '+esc(w.studentAnswer||"(no answer)")+"</span></div>";
+      }).join("");
+    }
+    var fb=el("m2fFeedback");
+    if(fb)fb.textContent="JSON downloaded: "+filename+" · Auto-marked: "+data.autoScore+"/60 · Voice "+data.voiceAnsweredCount+"/20 submitted";
+    if(box)box.scrollIntoView({behavior:"smooth",block:"nearest"});
+  }
+  var form=el("m2fForm");
+  if(form){
+    form.addEventListener("submit",function(e){
+      e.preventDefault();
+      if(!started){
+        var fb=el("m2fStartFeedback");
+        if(fb)fb.textContent="Write your name and WhatsApp number, then tap Start exam.";
+        var card=el("m2fStartCard");
+        if(card)card.scrollIntoView({behavior:"smooth",block:"start"});
+        return;
+      }
+      var data=collect();
+      if(!validate(data,false))return;
+      var filename=downloadJSON(data);
+      showSuccess(data,filename);
+      setTimeout(function(){openWhatsApp(data);},350);
+    });
+  }
+  var waBtn=el("m2fWhatsApp");
+  if(waBtn)waBtn.addEventListener("click",function(){
+    var data=collect();
+    if(!validate(data,true))return;
+    openWhatsApp(data);
+  });
+  var dlBtn=el("m2fDownloadOnly");
+  if(dlBtn)dlBtn.addEventListener("click",function(){
+    var data=collect();
+    if(!validate(data,true))return;
+    var filename=downloadJSON(data);
+    var fb=el("m2fFeedback");if(fb)fb.textContent="JSON downloaded: "+filename;
+  });
+  var again=el("m2fSendAgain");
+  if(again)again.addEventListener("click",function(){openWhatsApp(collect());});
+  var dv1=el("m2fDownloadVoice");
+  if(dv1)dv1.addEventListener("click",function(){downloadVoiceRecordings();});
+  var dv2=el("m2fDownloadVoice2");
+  if(dv2)dv2.addEventListener("click",function(){downloadVoiceRecordings();});
+  refreshVoiceCount();
+})();
+
+/* Trainer Mode marking — Month 2 Final Exam (Auto 60 + Voice 40 = 100),
+   with an exam selector so the teacher can also mark the other exams here. */
+(function(){
+  function el(id){return document.getElementById(id);}
+  var nameEl=el("m2fTmName"),phoneEl=el("m2fTmPhone"),autoEl=el("m2fTmAuto"),voiceEl=el("m2fTmVoice"),selEl=el("m2fTmExamSelect");
+  if(!nameEl||!phoneEl||!autoEl||!voiceEl)return;
+  function esc2(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  var SCHEMES={
+    m2f:{title:"Month 2 Final Exam (50 Questions · 100 Marks)",resultName:"Month 2 Final Speaking & Vocabulary Exam",autoLabel:"Auto-marked mark ( / 60)",autoMax:60,autoName:"Auto-marked (Parts 2, 3 & 4)",voiceLabel:"Voice mark ( / 40)",voiceMax:40,voiceName:"Voice (Parts 1 & 5, marked by your teacher)",totalMax:100},
+    m2:{title:"Month 2 Two-Week Test (30 Questions · 50 Marks)",resultName:"Month 2 Two-Week Speaking & Vocabulary Test",autoLabel:"Words mark ( / 10)",autoMax:10,autoName:"Words (auto-marked)",voiceLabel:"Voice mark ( / 40)",voiceMax:40,voiceName:"Voice (marked by your teacher)",totalMax:50},
+    first:{title:"First Month Exam (50 Questions · 100 Marks)",resultName:"First Month Exam",autoLabel:"Auto mark ( / 100)",autoMax:100,autoName:"Auto-marked",voiceLabel:"Trainer mark — voice / speaking",voiceMax:null,voiceName:"Trainer mark (voice / speaking check)",totalMax:null}
+  };
+  function scheme(){return SCHEMES[selEl?selEl.value:"m2f"]||SCHEMES.m2f;}
+  function parseMark(v){if(v===null||v===undefined||String(v).trim()==="")return null;var n=Number(v);return isFinite(n)?n:null;}
+  function fmt(n){if(n===null)return "—";return (Math.round(n*10)/10).toString();}
+  function read(){return {name:nameEl.value.trim(),phoneRaw:phoneEl.value.trim(),auto:parseMark(autoEl.value),voice:parseMark(voiceEl.value)};}
+  function totalOf(d){if(d.auto===null||d.voice===null)return null;return Math.round((d.auto+d.voice)*10)/10;}
+  function messageFor(d){
+    var s=scheme(),total=totalOf(d),lines=[];
+    lines.push("Assalamu alaikum, "+d.name+".");
+    lines.push("");
+    lines.push("Your "+s.resultName+" result from RPA Academy is ready:");
+    lines.push("");
+    lines.push(s.autoName+": "+fmt(d.auto)+" / "+s.autoMax);
+    lines.push(s.voiceName+": "+fmt(d.voice)+(s.voiceMax?" / "+s.voiceMax:""));
+    lines.push("Total: "+fmt(total)+(s.totalMax?" / "+s.totalMax:""));
+    lines.push("");
+    var ratio=(total!==null&&s.totalMax)?total/s.totalMax:null;
+    lines.push(ratio!==null&&ratio>=0.8?"Excellent work — I am proud of you. Keep practising your speaking every day.":ratio!==null&&ratio>=0.5?"Good work. Keep practising your speaking every day and you will improve more.":"Thank you for your effort. Do not give up — practise a little every day and your next result will be better.");
+    lines.push("");
+    lines.push("— Eng. Mubashir Ullah Rahim, RPA Academy");
+    return lines.join("\n");
+  }
+  function refresh(){
+    var s=scheme(),d=read(),total=totalOf(d);
+    var al=el("m2fTmAutoLabel");if(al)al.textContent=s.autoLabel;
+    var vl=el("m2fTmVoiceLabel");if(vl)vl.textContent=s.voiceLabel;
+    autoEl.max=s.autoMax;autoEl.placeholder="0 – "+s.autoMax;
+    if(s.voiceMax){voiceEl.max=s.voiceMax;voiceEl.placeholder="0 – "+s.voiceMax;}
+    else{voiceEl.removeAttribute("max");voiceEl.placeholder="Mark you give";}
+    var tot=el("m2fTmTotal");if(tot)tot.textContent=fmt(total)+(s.totalMax?" / "+s.totalMax:"");
+    var br=el("m2fTmBreakdown");if(br)br.textContent=s.autoName.split(" (")[0]+" "+fmt(d.auto)+" / "+s.autoMax+"  +  Voice "+fmt(d.voice)+(s.voiceMax?" / "+s.voiceMax:"");
+    var pv=el("m2fTmPreview");
+    if(pv){
+      if(d.name&&total!==null){pv.textContent=messageFor(d);pv.className="tm-preview show";}
+      else{pv.textContent="";pv.className="tm-preview";}
+    }
+    return d;
+  }
+  [nameEl,phoneEl,autoEl,voiceEl].forEach(function(f){f.addEventListener("input",function(){var w=el("m2fTmWarn");if(w){w.className="tm-warn";w.textContent="";}refresh();});});
+  if(selEl)selEl.addEventListener("change",refresh);
+  function normalizePhone(raw){
+    var digits=String(raw||"").replace(/\D/g,"");
+    if(digits.indexOf("00")===0)digits=digits.slice(2);
+    if(digits.charAt(0)==="0")digits="93"+digits.slice(1);
+    else if(digits.length===9&&digits.charAt(0)==="7")digits="93"+digits;
+    return digits;
+  }
+  function warn(msg,field){
+    var w=el("m2fTmWarn");if(w){w.textContent=msg;w.className="tm-warn show";}
+    if(field)field.focus();
+    return false;
+  }
+  var fileEl=el("m2fTmJsonFile");
+  if(fileEl)fileEl.addEventListener("change",function(){
+    var f=fileEl.files&&fileEl.files[0];if(!f)return;
+    var fb=el("m2fTmFeedback");
+    var reader=new FileReader();
+    reader.onload=function(){
+      try{
+        var data=JSON.parse(String(reader.result||""));
+        var title=String(data.testTitle||data.examTitle||"");
+        var detected=null,autoVal=null;
+        if(data.examId==="month2-final"||data.autoMax===60||/Final/i.test(title)){detected="m2f";autoVal=(data.autoScore!=null?data.autoScore:null);}
+        else if(data.totalPossible===50||(data.wordScore!=null&&data.wordMax===10)){detected="m2";autoVal=(data.wordScore!=null?data.wordScore:null);}
+        else if(data.autoScore!=null||data.autoMark!=null){detected="first";autoVal=(data.autoScore!=null?data.autoScore:data.autoMark);}
+        if(detected&&selEl)selEl.value=detected;
+        if(data.studentName)nameEl.value=String(data.studentName);
+        if(data.studentWhatsApp)phoneEl.value=String(data.studentWhatsApp);
+        if(autoVal!==null&&autoVal!==undefined&&isFinite(Number(autoVal)))autoEl.value=Number(autoVal);
+        var s=scheme();
+        var rec=el("m2fTmRecord");
+        if(rec){
+          var testName=(title||s.resultName)+(data.testSubtitle?" · "+data.testSubtitle:"");
+          var date2=data.date||(data.submittedAt?String(data.submittedAt).slice(0,10):"—");
+          var subHtml="";
+          var results=data.autoResults||data.wordResults;
+          if(results&&results.length){
+            var corr=results.filter(function(w){return w.correct;}).length;
+            subHtml+="<span class='rec-auto-sub'>Correct: "+esc2(corr)+" of "+esc2(results.length)+" auto-marked questions</span>";
+          }
+          if(data.voiceAnsweredCount!=null)subHtml+="<span class='rec-auto-sub'>Voice submitted: "+esc2(data.voiceAnsweredCount)+" / 20</span>";
+          rec.innerHTML="<span class='tag mint'>Student Record — from JSON file</span>"
+            +"<div class='rec-name'>"+esc2(data.studentName||"—")+"</div>"
+            +"<div class='rec-test'>"+esc2(testName)+"</div>"
+            +"<div class='rec-auto'><span class='rec-auto-label'>Automatic Marks — "+esc2(s.autoName)+"</span><span class='rec-auto-big'>"+esc2(autoVal!=null?autoVal:"—")+" / "+esc2(s.autoMax)+"</span>"+subHtml+"</div>"
+            +"<div class='rec-grid'><div><b>WhatsApp number</b>"+esc2(data.studentWhatsApp||"—")+"</div><div><b>Class</b>"+esc2(data.studentClass||"—")+"</div><div><b>Date</b>"+esc2(date2)+"</div><div><b>Test / Exam</b>"+esc2(testName)+"</div></div>";
+          rec.hidden=false;
+        }
+        var review=el("m2fTmReview");
+        if(review){
+          var html="<h4>Student answers to check</h4>";
+          html+="<div><b>"+esc2(data.studentName||"")+"</b> &middot; "+esc2(data.studentClass||"")+" &middot; "+esc2(data.date||"")+"<br>WhatsApp: "+esc2(data.studentWhatsApp||"")+"<br>"+esc2(s.autoName)+": <b>"+esc2(autoVal!=null?autoVal:"-")+" / "+esc2(s.autoMax)+"</b> &middot; Voice submitted: <b>"+esc2(data.voiceAnsweredCount!=null?data.voiceAnsweredCount:0)+" / 20</b></div>";
+          if(data.answers&&data.answers.length){
+            html+=data.answers.map(function(a){
+              var ans;
+              if(a.answerType==="voice")ans="Voice: "+(a.hasVoiceRecording?"submitted ("+esc2(a.voiceFileName||"file")+")":"not submitted")+(a.answer?" &middot; Written: "+esc2(a.answer):"");
+              else ans=esc2(a.studentAnswer||a.answer||"(no answer)")+(a.correctAnswer?(" &middot; "+(a.correct?"Correct ✓ (2)":"Wrong ✗ (0) — correct: "+esc2(a.correctAnswer))):"");
+              return "<div class='tm-ans'><b>"+esc2(a.number)+". "+esc2(a.question)+"</b><br>"+ans+"</div>";
+            }).join("");
+          }
+          review.innerHTML=html;review.hidden=false;
+        }
+        refresh();
+        if(fb)fb.textContent="Student JSON loaded — "+s.title+".";
+      }catch(e){if(fb)fb.textContent="That file could not be read.";}
+    };
+    reader.readAsText(f);
+  });
+  var sendBtn=el("m2fTmSend");
+  if(sendBtn)sendBtn.addEventListener("click",function(){
+    var s=scheme(),d=refresh();
+    var fb=el("m2fTmFeedback");if(fb)fb.textContent="";
+    if(!d.name||d.name.length<2)return warn("Please write the student's full name.",nameEl);
+    if(!d.phoneRaw)return warn("Please write the student's WhatsApp number.",phoneEl);
+    var digits=normalizePhone(d.phoneRaw);
+    if(digits.length<7||digits.length>15)return warn("Please write a correct student WhatsApp number (with country code if you have it, e.g. 937xxxxxxxx).",phoneEl);
+    if(d.auto===null)return warn("Please type the "+s.autoName+" mark from the student's JSON (0 to "+s.autoMax+").",autoEl);
+    if(d.auto<0||d.auto>s.autoMax)return warn(s.autoName+" mark must be between 0 and "+s.autoMax+".",autoEl);
+    if(d.voice===null)return warn("Please give your Voice mark after listening to the student's voice answers"+(s.voiceMax?" (0 to "+s.voiceMax+")":"")+".",voiceEl);
+    if(d.voice<0||(s.voiceMax&&d.voice>s.voiceMax))return warn("Voice mark must be between 0 and "+s.voiceMax+".",voiceEl);
+    var w=el("m2fTmWarn");if(w){w.className="tm-warn";w.textContent="";}
+    window.open("https://wa.me/"+digits+"?text="+encodeURIComponent(messageFor(d)),"_blank");
+    if(fb)fb.textContent="WhatsApp opening to "+d.name+" — Total "+fmt(totalOf(d))+(s.totalMax?" / "+s.totalMax:"")+".";
+  });
+  refresh();
 })();
 </script>
 </body>
