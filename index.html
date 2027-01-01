@@ -1412,6 +1412,15 @@ body:has(#view-home.active):not(.blank-mode) .nav-in>.nav-cta:hover{background:l
   </div>
 </footer>
 </main>
+<div class="pin-overlay" id="pinOverlay" role="dialog" aria-modal="true" aria-labelledby="pinTitle">
+  <div class="pin-card">
+    <h3 id="pinTitle">Trainer Mode</h3>
+    <p class="muted" style="margin:0">Enter the Trainer PIN to open Trainer Mode.</p>
+    <label style="margin-top:16px">Trainer PIN<input id="trainerPinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN"></label>
+    <div class="pin-error" id="pinError" role="alert">Wrong PIN. Please try again.</div>
+    <div class="row"><button class="btn blue" id="pinUnlock" type="button">Unlock</button><button class="btn" id="pinCancel" type="button">Cancel</button></div>
+  </div>
+</div>
 <button id="backToTop" type="button" aria-label="Back to top" title="Back to top" hidden>↑</button>
 <script>
 "use strict";
@@ -3577,8 +3586,54 @@ function renderMenu(){
     btn.addEventListener("click",function(){startExam(Number(btn.getAttribute("data-ex-start")));});
   });
 }
-window.__rpaShowExamMenu=function(){renderMenu();showScreen("menu");};
-window.__rpaShowTrainer=function(){renderManage();showScreen("trainer");};
+/* Trainer Mode PIN gate: every Trainer Mode button (Exam Menu, Home, footer)
+   goes through __rpaShowTrainer, so the PIN is asked on every entry.
+   Only the SHA-256 hash of the PIN is stored, never the PIN itself. */
+var TRAINER_PIN_HASH="5313e5bf17148de844ff74be3663d47c6e361ca469b30a36337701233c89a15e";
+var trainerUnlocked=false;
+window.__rpaShowExamMenu=function(){trainerUnlocked=false;renderMenu();showScreen("menu");};
+if(window.MutationObserver){
+  new MutationObserver(function(){
+    if(!trainerUnlocked&&!screens.trainer.hidden)screens.trainer.hidden=true;
+  }).observe(screens.trainer,{attributes:true,attributeFilter:["hidden"]});
+}
+function openPin(){
+  var overlay=el("pinOverlay"),pinInput=el("trainerPinInput"),pinError=el("pinError");
+  trainerUnlocked=false;
+  if(!screens.trainer.hidden){renderMenu();showScreen("menu");}
+  if(pinInput)pinInput.value="";
+  if(pinError){pinError.className="pin-error";pinError.textContent="Wrong PIN. Please try again.";}
+  overlay.classList.add("show");
+  setTimeout(function(){if(pinInput)pinInput.focus();},50);
+}
+function closePin(){el("pinOverlay").classList.remove("show");}
+function pinWrong(){
+  var pinInput=el("trainerPinInput"),pinError=el("pinError");
+  if(pinError)pinError.className="pin-error show";
+  if(pinInput){pinInput.value="";pinInput.focus();}
+}
+function unlockTrainer(){
+  var pinInput=el("trainerPinInput");
+  var val=pinInput?pinInput.value.trim():"";
+  if(!val||!(window.crypto&&crypto.subtle&&crypto.subtle.digest)){pinWrong();return;}
+  crypto.subtle.digest("SHA-256",new TextEncoder().encode(val)).then(function(buf){
+    var hash=Array.prototype.map.call(new Uint8Array(buf),function(b){
+      return ("0"+b.toString(16)).slice(-2);
+    }).join("");
+    if(hash===TRAINER_PIN_HASH){
+      pinInput.value="";
+      trainerUnlocked=true;
+      closePin();
+      renderManage();showScreen("trainer");
+    }else pinWrong();
+  }).catch(pinWrong);
+}
+window.__rpaShowTrainer=function(){openPin();};
+el("pinUnlock").addEventListener("click",unlockTrainer);
+el("pinCancel").addEventListener("click",closePin);
+el("trainerPinInput").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();unlockTrainer();}});
+el("pinOverlay").addEventListener("click",function(e){if(e.target===el("pinOverlay"))closePin();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&el("pinOverlay").classList.contains("show"))closePin();});
 renderMenu(); /* populate the menu even when the page loads straight at #exams */
 el("exStudentName").addEventListener("input",function(){showError("exMenuError","");});
 el("exTrainerBtn").addEventListener("click",function(){window.__rpaShowTrainer();});
